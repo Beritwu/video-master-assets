@@ -1,0 +1,202 @@
+{
+  "pin": {
+    "id": "scene.deepseek-mascot",
+    "version": "1.0.0",
+    "digest": "sha256:26075badc31177cec8b3644a8d8346071b9c9fb436f9610fdfbd4f9814139337"
+  },
+  "kind": "character",
+  "title": "DeepSeek Community Mascot",
+  "description": "Fan-made ocean blue whale mascot inspired by DeepSeek workflows.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "deepseek",
+    "mascot"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/mascots/deepseek-mascot.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@deepseek-mascot",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 120,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 36,
+            "ry": 7.5,
+            "cx": 60,
+            "cy": 104,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "path-3",
+                "kind": "path",
+                "d": "M18 68c-6-8-10-18-4-24 6 4 10 14 14 22Z"
+              },
+              {
+                "id": "path-4",
+                "kind": "path",
+                "d": "M18 70c-8 6-12 16-6 22 7-4 11-14 16-20Z"
+              },
+              {
+                "id": "path-5",
+                "kind": "path",
+                "d": "M42 74c-8 4-14 11-10 16 6 1 14-6 18-12Z",
+                "opacity": 0.8
+              },
+              {
+                "id": "path-6",
+                "kind": "path",
+                "d": "M24 68c0-23 18-36 44-36 24 0 36 16 36 36 0 16-16 26-42 26-24 0-38-9-38-26"
+              },
+              {
+                "id": "path-7",
+                "kind": "path",
+                "d": "M36 76c6 10 24 16 42 12 12-4 20-12 18-18-4 8-18 14-34 14-14 0-24-6-26-8",
+                "fill": "#dbeafe",
+                "opacity": 0.45
+              },
+              {
+                "id": "path-8",
+                "kind": "path",
+                "d": "M38 42c12-7 34-7 50 2-12-5-32-5-46 2Z",
+                "fill": "#e0f2fe",
+                "opacity": 0.4
+              },
+              {
+                "id": "g-9",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "path-10",
+                    "kind": "path",
+                    "d": "M60 32c-2-8-8-14-14-16 6 4 11 10 13 15Z"
+                  },
+                  {
+                    "id": "path-11",
+                    "kind": "path",
+                    "d": "M60 32c2-8 8-14 14-16-6 4-11 10-13 15Z"
+                  },
+                  {
+                    "id": "circle-12",
+                    "kind": "circle",
+                    "cx": 60,
+                    "cy": 14,
+                    "r": 2.5,
+                    "fill": "#e0f2fe"
+                  }
+                ]
+              },
+              {
+                "id": "g-13",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "ellipse-14",
+                    "kind": "ellipse",
+                    "rx": 5.5,
+                    "ry": 7,
+                    "cx": 68,
+                    "cy": 56,
+                    "fill": "#0f172a"
+                  },
+                  {
+                    "id": "circle-15",
+                    "kind": "circle",
+                    "cx": 66.5,
+                    "cy": 53.8,
+                    "r": 1.8,
+                    "fill": "#fff"
+                  }
+                ]
+              },
+              {
+                "id": "path-16",
+                "kind": "path",
+                "d": "M72 68c4 4 10 4 14 0",
+                "fill": "none",
+                "stroke": "#1e3a8a",
+                "strokeWidth": 2.6
+              },
+              {
+                "id": "g-17",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "path-18",
+                    "kind": "path",
+                    "d": "M78 72c10 6 18 12 14 18-7 3-18-5-22-14Z"
+                  }
+                ]
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "mascot",
+      "upstreamCategory": "deepseek",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 18
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:26075badc31177cec8b3644a8d8346071b9c9fb436f9610fdfbd4f9814139337",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.361Z"
+  }
+}

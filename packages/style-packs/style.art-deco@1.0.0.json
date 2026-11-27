@@ -1,0 +1,172 @@
+{
+  "pin": {
+    "id": "style.art-deco",
+    "version": "1.0.0",
+    "digest": "sha256:aed019bc7c29227bb085a05663b33b5d7b645ccd841a9bde424500e459312048"
+  },
+  "kind": "style-pack",
+  "title": "Art deco (Print and craft)",
+  "description": "Gold lines, stepped frames and sunrays on deep teal, like a 1920s poster.",
+  "tags": [
+    "style-pack",
+    "remotion",
+    "fable-5.2",
+    "art-deco",
+    "print-and-craft"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/print-and-abstract/craft.tsx",
+    "upstreamRef": "deenukhan/animation-styles@34-art-deco",
+    "license": "MIT",
+    "attribution": "deenukhan/animation-styles (MIT) — Remotion code-drawn animation style"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1280,
+        "viewBoxHeight": 720,
+        "background": "#fff6d8",
+        "nodes": [
+          {
+            "id": "backdrop-accents",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-1",
+                "kind": "rect",
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 720,
+                "fill": "#fff6d8"
+              },
+              {
+                "id": "rect-2",
+                "kind": "rect",
+                "x": 64,
+                "y": 64,
+                "width": 1152,
+                "height": 592,
+                "rx": 24,
+                "fill": "#101014",
+                "opacity": 0.48
+              },
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 1080,
+                "cy": 160,
+                "r": 110,
+                "fill": "#f4b63a",
+                "opacity": 0.28
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 190,
+                "cy": 580,
+                "r": 90,
+                "fill": "#f7e6a8",
+                "opacity": 0.24
+              }
+            ]
+          },
+          {
+            "id": "focal-motif",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-5",
+                "kind": "rect",
+                "x": 160,
+                "y": 180,
+                "width": 960,
+                "height": 360,
+                "rx": 20,
+                "fill": "#101014",
+                "stroke": "#f7e6a8",
+                "strokeWidth": 4
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 260,
+                "cy": 255,
+                "r": 22,
+                "fill": "#f4b63a"
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 320,
+                "cy": 255,
+                "r": 22,
+                "fill": "#f7e6a8"
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 380,
+                "cy": 255,
+                "r": 22,
+                "fill": "#f3dc9a"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 84,
+                "phase": 0.4
+              }
+            ]
+          }
+        ],
+        "id": "style.art-deco"
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "style-packs",
+      "modelOrigin": "claude-fable-5.2",
+      "styleFamily": "Print and craft",
+      "styleNumber": "34",
+      "look": "Gold lines, stepped frames and sunrays on deep teal, like a 1920s poster.",
+      "palette": {
+        "background": "#fff6d8",
+        "surface": "#101014",
+        "primary": "#f7e6a8",
+        "secondary": "#f3dc9a",
+        "accent": "#f4b63a",
+        "text": "#0b0b0e"
+      },
+      "upstreamCodeUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/print-and-abstract/craft.tsx",
+      "elementCount": 8
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:aed019bc7c29227bb085a05663b33b5d7b645ccd841a9bde424500e459312048",
+    "passed": true,
+    "checks": [
+      "remotion-style-extractor",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:51.070Z"
+  }
+}

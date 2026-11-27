@@ -1,0 +1,219 @@
+{
+  "pin": {
+    "id": "scene.claude-code-victory-dance",
+    "version": "1.0.0",
+    "digest": "sha256:d576c6bd43d1a9f2f2b32cb8d7f0393e4669fe5ead5f67dd48e437a2c62b3cce"
+  },
+  "kind": "recipe",
+  "title": "Claude Code Victory Dance",
+  "description": "Community-created physics-driven scene using the supplied Claude Code mark. Claude Code performs a sampled jump with velocity-linked squash, rotation, responsive shadowing, an impact ring, and confetti that falls entirely within the frame.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "claude-code",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/scenes/claude-code-victory-dance.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@claude-code-victory-dance",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 360,
+        "viewBoxHeight": 240,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "claude-code-victory-dance-mascot",
+            "kind": "path",
+            "d": "M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z",
+            "fill": "#d97757",
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 14,
+                "periodFrames": 48,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 50,
+            "ry": 7,
+            "cx": 96,
+            "cy": 214,
+            "opacity": 0.22,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "circle-2",
+            "kind": "circle",
+            "cx": 96,
+            "cy": 184,
+            "r": 46,
+            "fill": "none",
+            "strokeWidth": 6,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "rect-3",
+            "kind": "rect",
+            "x": 190,
+            "y": 28,
+            "width": 8,
+            "height": 14,
+            "rx": 2,
+            "fill": "#c65a4c",
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          },
+          {
+            "id": "rect-4",
+            "kind": "rect",
+            "x": 218,
+            "y": 28,
+            "width": 8,
+            "height": 14,
+            "rx": 2,
+            "fill": "#e7b85c"
+          },
+          {
+            "id": "rect-5",
+            "kind": "rect",
+            "x": 248,
+            "y": 28,
+            "width": 8,
+            "height": 14,
+            "rx": 2,
+            "fill": "#6b8fb8"
+          },
+          {
+            "id": "rect-6",
+            "kind": "rect",
+            "x": 278,
+            "y": 28,
+            "width": 8,
+            "height": 14,
+            "rx": 2,
+            "fill": "#4d9a73"
+          },
+          {
+            "id": "rect-7",
+            "kind": "rect",
+            "x": 307,
+            "y": 28,
+            "width": 8,
+            "height": 14,
+            "rx": 2,
+            "fill": "#c65a4c"
+          },
+          {
+            "id": "rect-8",
+            "kind": "rect",
+            "x": 333,
+            "y": 28,
+            "width": 8,
+            "height": 14,
+            "rx": 2,
+            "fill": "#e7b85c"
+          },
+          {
+            "id": "g-9",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-10",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-11",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "g-12",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "g-13",
+                            "kind": "group",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "claude-code",
+      "strippedTags": [
+        "style",
+        "use"
+      ],
+      "elementCount": 14
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:d576c6bd43d1a9f2f2b32cb8d7f0393e4669fe5ead5f67dd48e437a2c62b3cce",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:08:00.463Z"
+  }
+}

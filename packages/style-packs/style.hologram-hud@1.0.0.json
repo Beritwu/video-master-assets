@@ -1,0 +1,172 @@
+{
+  "pin": {
+    "id": "style.hologram-hud",
+    "version": "1.0.0",
+    "digest": "sha256:082cc74114952a87ffbb918497e454e399d8791ccf7306b1059e28362283f0bb"
+  },
+  "kind": "style-pack",
+  "title": "Hologram HUD (Screens and science)",
+  "description": "A cyan sci-fi hologram with wireframes, readouts and a fill gauge.",
+  "tags": [
+    "style-pack",
+    "remotion",
+    "fable-5.2",
+    "hologram-hud",
+    "screens-and-science"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/screens/hologram.tsx",
+    "upstreamRef": "deenukhan/animation-styles@84-hologram-hud",
+    "license": "MIT",
+    "attribution": "deenukhan/animation-styles (MIT) — Remotion code-drawn animation style"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1280,
+        "viewBoxHeight": 720,
+        "background": "#01060b",
+        "nodes": [
+          {
+            "id": "backdrop-accents",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-1",
+                "kind": "rect",
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 720,
+                "fill": "#01060b"
+              },
+              {
+                "id": "rect-2",
+                "kind": "rect",
+                "x": 64,
+                "y": 64,
+                "width": 1152,
+                "height": 592,
+                "rx": 24,
+                "fill": "#49e8ff",
+                "opacity": 0.48
+              },
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 1080,
+                "cy": 160,
+                "r": 110,
+                "fill": "#020910",
+                "opacity": 0.28
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 190,
+                "cy": 580,
+                "r": 90,
+                "fill": "#1b89a6",
+                "opacity": 0.24
+              }
+            ]
+          },
+          {
+            "id": "focal-motif",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-5",
+                "kind": "rect",
+                "x": 160,
+                "y": 180,
+                "width": 960,
+                "height": 360,
+                "rx": 20,
+                "fill": "#49e8ff",
+                "stroke": "#1b89a6",
+                "strokeWidth": 4
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 260,
+                "cy": 255,
+                "r": 22,
+                "fill": "#020910"
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 320,
+                "cy": 255,
+                "r": 22,
+                "fill": "#1b89a6"
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 380,
+                "cy": 255,
+                "r": 22,
+                "fill": "#ffb03a"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 84,
+                "phase": 0.4
+              }
+            ]
+          }
+        ],
+        "id": "style.hologram-hud"
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "style-packs",
+      "modelOrigin": "claude-fable-5.2",
+      "styleFamily": "Screens and science",
+      "styleNumber": "84",
+      "look": "A cyan sci-fi hologram with wireframes, readouts and a fill gauge.",
+      "palette": {
+        "background": "#01060b",
+        "surface": "#49e8ff",
+        "primary": "#1b89a6",
+        "secondary": "#ffb03a",
+        "accent": "#020910",
+        "text": "#ffe7b0"
+      },
+      "upstreamCodeUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/screens/hologram.tsx",
+      "elementCount": 8
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:082cc74114952a87ffbb918497e454e399d8791ccf7306b1059e28362283f0bb",
+    "passed": true,
+    "checks": [
+      "remotion-style-extractor",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:54.561Z"
+  }
+}

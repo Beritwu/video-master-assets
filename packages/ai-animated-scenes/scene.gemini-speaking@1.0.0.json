@@ -1,0 +1,249 @@
+{
+  "pin": {
+    "id": "scene.gemini-speaking",
+    "version": "1.0.0",
+    "digest": "sha256:9d7eb88a45fbe944562a77a8a7b4f50bc5ae50b43037ba363f7a84782e7d2ba3"
+  },
+  "kind": "recipe",
+  "title": "Gemini Speaking Scene",
+  "description": "Fan-made speaking scene with animated sparkle talk bubble.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "gemini",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/mascots/gemini-speaking.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@gemini-speaking",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 120,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 33,
+            "ry": 6.5,
+            "cx": 60,
+            "cy": 106,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 8,
+                "periodFrames": 64,
+                "phase": 0
+              },
+              {
+                "property": "scale",
+                "waveform": "cos",
+                "amplitude": 0.025,
+                "periodFrames": 64,
+                "phase": 0.5
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-3",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "path-4",
+                    "kind": "path",
+                    "d": "M40 82c-2 8-1 16 4 20 4 3 9 0 9-5l-1-15Z"
+                  },
+                  {
+                    "id": "ellipse-5",
+                    "kind": "ellipse",
+                    "rx": 8.5,
+                    "ry": 4,
+                    "cx": 47,
+                    "cy": 100,
+                    "fill": "#1e1b4b"
+                  },
+                  {
+                    "id": "path-6",
+                    "kind": "path",
+                    "d": "m68 82-1 15c0 5 5 8 9 5 6-4 6-13 3-20Z"
+                  },
+                  {
+                    "id": "ellipse-7",
+                    "kind": "ellipse",
+                    "rx": 8.5,
+                    "ry": 4,
+                    "cx": 74,
+                    "cy": 100,
+                    "fill": "#1e1b4b"
+                  }
+                ]
+              },
+              {
+                "id": "path-8",
+                "kind": "path",
+                "d": "M34 56c-10 4-12 14-4 20 6 4 12-2 8-10Z"
+              },
+              {
+                "id": "path-9",
+                "kind": "path",
+                "d": "M86 56c10-6 18-2 14 8-4 6-10 8-16 0Z"
+              },
+              {
+                "id": "rect-10",
+                "kind": "rect",
+                "x": 28,
+                "y": 30,
+                "width": 64,
+                "height": 60,
+                "rx": 24
+              },
+              {
+                "id": "path-11",
+                "kind": "path",
+                "d": "M34 40c11-10 37-12 52-1-12-4-31-2-44 6-4 3-8 2-8-5",
+                "fill": "#f0abfc",
+                "opacity": 0.35
+              },
+              {
+                "id": "ellipse-12",
+                "kind": "ellipse",
+                "rx": 5.6,
+                "ry": 7,
+                "cx": 49,
+                "cy": 53,
+                "fill": "#0f172a"
+              },
+              {
+                "id": "ellipse-13",
+                "kind": "ellipse",
+                "rx": 5.6,
+                "ry": 7,
+                "cx": 71,
+                "cy": 53,
+                "fill": "#0f172a"
+              },
+              {
+                "id": "circle-14",
+                "kind": "circle",
+                "cx": 47.4,
+                "cy": 50.8,
+                "r": 1.8,
+                "fill": "#f472b6"
+              },
+              {
+                "id": "circle-15",
+                "kind": "circle",
+                "cx": 69.4,
+                "cy": 50.8,
+                "r": 1.8,
+                "fill": "#f472b6"
+              },
+              {
+                "id": "path-16",
+                "kind": "path",
+                "d": "M52 66c4 7 12 7 16 0Z",
+                "fill": "#0f172a"
+              },
+              {
+                "id": "path-17",
+                "kind": "path",
+                "d": "M60 74q0 3 3 3-3 0-3 3 0-3-3-3 3 0 3-3",
+                "fill": "#fff"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "g-18",
+            "kind": "group",
+            "children": [
+              {
+                "id": "path-19",
+                "kind": "path",
+                "d": "M65 32c0-10 10-16 20-16s20 6 20 16c0 8-8 14-18 14-3 0-6 2-9 5 1-4-1-5-3-6-6-2-10-7-10-13Z",
+                "fill": "#fff",
+                "stroke": "#8b5cf6",
+                "strokeWidth": 2.5
+              },
+              {
+                "id": "path-20",
+                "kind": "path",
+                "d": "M77 27q0 4 3 4-3 0-3 4 0-4-3-4 3 0 3-4",
+                "fill": "#8b5cf6"
+              },
+              {
+                "id": "path-21",
+                "kind": "path",
+                "d": "M90 27q0 4 3 4-3 0-3 4 0-4-3-4 3 0 3-4",
+                "fill": "#ec4899"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "gemini",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 21
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:9d7eb88a45fbe944562a77a8a7b4f50bc5ae50b43037ba363f7a84782e7d2ba3",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.280Z"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "pin": {
+    "id": "style.cel-line-boil",
+    "version": "1.0.0",
+    "digest": "sha256:6abd4905ef6b6bcfef3162cd1f0901f98785d3abc695ea990aa0af7386a5a97a"
+  },
+  "kind": "style-pack",
+  "title": "Cel line boil (Hand-drawn and painted)",
+  "description": "Classic frame-by-frame cel look: ink outlines that jitter (boil) every few frames.",
+  "tags": [
+    "style-pack",
+    "remotion",
+    "fable-5.2",
+    "cel-line-boil",
+    "hand-drawn-and-painted"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/drawn/line.tsx",
+    "upstreamRef": "deenukhan/animation-styles@16-cel-line-boil",
+    "license": "MIT",
+    "attribution": "deenukhan/animation-styles (MIT) — Remotion code-drawn animation style"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1280,
+        "viewBoxHeight": 720,
+        "background": "#fbfbf2",
+        "nodes": [
+          {
+            "id": "backdrop-accents",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-1",
+                "kind": "rect",
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 720,
+                "fill": "#fbfbf2"
+              },
+              {
+                "id": "rect-2",
+                "kind": "rect",
+                "x": 64,
+                "y": 64,
+                "width": 1152,
+                "height": 592,
+                "rx": 24,
+                "fill": "#fff4dd",
+                "opacity": 0.48
+              },
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 1080,
+                "cy": 160,
+                "r": 110,
+                "fill": "#c8574a",
+                "opacity": 0.28
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 190,
+                "cy": 580,
+                "r": 90,
+                "fill": "#a5d3d6",
+                "opacity": 0.24
+              }
+            ]
+          },
+          {
+            "id": "focal-motif",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-5",
+                "kind": "rect",
+                "x": 160,
+                "y": 180,
+                "width": 960,
+                "height": 360,
+                "rx": 20,
+                "fill": "#fff4dd",
+                "stroke": "#a5d3d6",
+                "strokeWidth": 4
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 260,
+                "cy": 255,
+                "r": 22,
+                "fill": "#c8574a"
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 320,
+                "cy": 255,
+                "r": 22,
+                "fill": "#a5d3d6"
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 380,
+                "cy": 255,
+                "r": 22,
+                "fill": "#bfdfdd"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 84,
+                "phase": 0.4
+              }
+            ]
+          }
+        ],
+        "id": "style.cel-line-boil"
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "style-packs",
+      "modelOrigin": "claude-fable-5.2",
+      "styleFamily": "Hand-drawn and painted",
+      "styleNumber": "16",
+      "look": "Classic frame-by-frame cel look: ink outlines that jitter (boil) every few frames.",
+      "palette": {
+        "background": "#fbfbf2",
+        "surface": "#fff4dd",
+        "primary": "#a5d3d6",
+        "secondary": "#bfdfdd",
+        "accent": "#c8574a",
+        "text": "#100d14"
+      },
+      "upstreamCodeUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/drawn/line.tsx",
+      "elementCount": 8
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:6abd4905ef6b6bcfef3162cd1f0901f98785d3abc695ea990aa0af7386a5a97a",
+    "passed": true,
+    "checks": [
+      "remotion-style-extractor",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:50.003Z"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "pin": {
+    "id": "style.glass-product",
+    "version": "1.0.0",
+    "digest": "sha256:cee2d1015f2a308e5bd55f1b04774e02a32a97dbfb0aeb09ccd0ee50c629dbca"
+  },
+  "kind": "style-pack",
+  "title": "Glass product (3D look)",
+  "description": "A clear glass kettle and cup lit like a product shot, with refraction and glow.",
+  "tags": [
+    "style-pack",
+    "remotion",
+    "fable-5.2",
+    "glass-product",
+    "3d-look"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/3d/glass.ts",
+    "upstreamRef": "deenukhan/animation-styles@59-glass-product",
+    "license": "MIT",
+    "attribution": "deenukhan/animation-styles (MIT) — Remotion code-drawn animation style"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1280,
+        "viewBoxHeight": 720,
+        "background": "#0f172a",
+        "nodes": [
+          {
+            "id": "backdrop-accents",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-1",
+                "kind": "rect",
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 720,
+                "fill": "#0f172a"
+              },
+              {
+                "id": "rect-2",
+                "kind": "rect",
+                "x": 64,
+                "y": 64,
+                "width": 1152,
+                "height": 592,
+                "rx": 24,
+                "fill": "#1e293b",
+                "opacity": 0.48
+              },
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 1080,
+                "cy": 160,
+                "r": 110,
+                "fill": "#f59e0b",
+                "opacity": 0.28
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 190,
+                "cy": 580,
+                "r": 90,
+                "fill": "#38bdf8",
+                "opacity": 0.24
+              }
+            ]
+          },
+          {
+            "id": "focal-motif",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-5",
+                "kind": "rect",
+                "x": 160,
+                "y": 180,
+                "width": 960,
+                "height": 360,
+                "rx": 20,
+                "fill": "#1e293b",
+                "stroke": "#38bdf8",
+                "strokeWidth": 4
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 260,
+                "cy": 255,
+                "r": 22,
+                "fill": "#f59e0b"
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 320,
+                "cy": 255,
+                "r": 22,
+                "fill": "#38bdf8"
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 380,
+                "cy": 255,
+                "r": 22,
+                "fill": "#a78bfa"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 84,
+                "phase": 0.4
+              }
+            ]
+          }
+        ],
+        "id": "style.glass-product"
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "style-packs",
+      "modelOrigin": "claude-fable-5.2",
+      "styleFamily": "3D look",
+      "styleNumber": "59",
+      "look": "A clear glass kettle and cup lit like a product shot, with refraction and glow.",
+      "palette": {
+        "background": "#0f172a",
+        "surface": "#1e293b",
+        "primary": "#38bdf8",
+        "secondary": "#a78bfa",
+        "accent": "#f59e0b",
+        "text": "#f8fafc"
+      },
+      "upstreamCodeUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/3d/glass.ts",
+      "elementCount": 8
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:cee2d1015f2a308e5bd55f1b04774e02a32a97dbfb0aeb09ccd0ee50c629dbca",
+    "passed": true,
+    "checks": [
+      "remotion-style-extractor",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:52.301Z"
+  }
+}

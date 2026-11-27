@@ -1,0 +1,172 @@
+{
+  "pin": {
+    "id": "style.generative-abstract",
+    "version": "1.0.0",
+    "digest": "sha256:3b5d43e207318a35e5eacf46ae8ff16058b8ee6955dbd2fd8cbc85e8da755562"
+  },
+  "kind": "style-pack",
+  "title": "Generative abstract (Abstract)",
+  "description": "Thousands of tiny strokes in a flow field that form the kettle, pour and cup.",
+  "tags": [
+    "style-pack",
+    "remotion",
+    "fable-5.2",
+    "generative-abstract",
+    "abstract"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/print-and-abstract/abstract.tsx",
+    "upstreamRef": "deenukhan/animation-styles@89-generative-abstract",
+    "license": "MIT",
+    "attribution": "deenukhan/animation-styles (MIT) — Remotion code-drawn animation style"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1280,
+        "viewBoxHeight": 720,
+        "background": "#04050b",
+        "nodes": [
+          {
+            "id": "backdrop-accents",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-1",
+                "kind": "rect",
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 720,
+                "fill": "#04050b"
+              },
+              {
+                "id": "rect-2",
+                "kind": "rect",
+                "x": 64,
+                "y": 64,
+                "width": 1152,
+                "height": 592,
+                "rx": 24,
+                "fill": "#7fe6d0",
+                "opacity": 0.48
+              },
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 1080,
+                "cy": 160,
+                "r": 110,
+                "fill": "#170a2e",
+                "opacity": 0.28
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 190,
+                "cy": 580,
+                "r": 90,
+                "fill": "#f0a02a",
+                "opacity": 0.24
+              }
+            ]
+          },
+          {
+            "id": "focal-motif",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-5",
+                "kind": "rect",
+                "x": 160,
+                "y": 180,
+                "width": 960,
+                "height": 360,
+                "rx": 20,
+                "fill": "#7fe6d0",
+                "stroke": "#f0a02a",
+                "strokeWidth": 4
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 260,
+                "cy": 255,
+                "r": 22,
+                "fill": "#170a2e"
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 320,
+                "cy": 255,
+                "r": 22,
+                "fill": "#f0a02a"
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 380,
+                "cy": 255,
+                "r": 22,
+                "fill": "#e7774a"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 84,
+                "phase": 0.4
+              }
+            ]
+          }
+        ],
+        "id": "style.generative-abstract"
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "style-packs",
+      "modelOrigin": "claude-fable-5.2",
+      "styleFamily": "Abstract",
+      "styleNumber": "89",
+      "look": "Thousands of tiny strokes in a flow field that form the kettle, pour and cup.",
+      "palette": {
+        "background": "#04050b",
+        "surface": "#7fe6d0",
+        "primary": "#f0a02a",
+        "secondary": "#e7774a",
+        "accent": "#170a2e",
+        "text": "#ffffff"
+      },
+      "upstreamCodeUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/print-and-abstract/abstract.tsx",
+      "elementCount": 8
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:3b5d43e207318a35e5eacf46ae8ff16058b8ee6955dbd2fd8cbc85e8da755562",
+    "passed": true,
+    "checks": [
+      "remotion-style-extractor",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:55.119Z"
+  }
+}

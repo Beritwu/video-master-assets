@@ -1,0 +1,215 @@
+{
+  "pin": {
+    "id": "scene.gemini-levitating",
+    "version": "1.0.0",
+    "digest": "sha256:39b49c9e6c845b34c87ded5adbb963ec9eb16559795e79d43a7ed43ab2d29b88"
+  },
+  "kind": "recipe",
+  "title": "Gemini Levitating Scene",
+  "description": "Fan-made zero-gravity levitation scene with floating sparkle core.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "gemini",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/mascots/gemini-levitating.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@gemini-levitating",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 120,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 32,
+            "ry": 6,
+            "cx": 60,
+            "cy": 106,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-3",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "path-4",
+                    "kind": "path",
+                    "d": "M40 82c-2 8 1 16 6 19 4 3 8-1 7-6l-1-13Z"
+                  },
+                  {
+                    "id": "ellipse-5",
+                    "kind": "ellipse",
+                    "rx": 7.5,
+                    "ry": 3.8,
+                    "cx": 47,
+                    "cy": 99,
+                    "fill": "#1e1b4b"
+                  },
+                  {
+                    "id": "path-6",
+                    "kind": "path",
+                    "d": "m68 82-1 13c-1 5 3 9 7 6 5-3 8-11 5-19Z"
+                  },
+                  {
+                    "id": "ellipse-7",
+                    "kind": "ellipse",
+                    "rx": 7.5,
+                    "ry": 3.8,
+                    "cx": 73,
+                    "cy": 99,
+                    "fill": "#1e1b4b"
+                  }
+                ]
+              },
+              {
+                "id": "path-8",
+                "kind": "path",
+                "d": "M34 56c-12-4-20 2-18 10 2 6 10 8 18 2Z"
+              },
+              {
+                "id": "path-9",
+                "kind": "path",
+                "d": "M86 56c12-4 20 2 18 10-2 6-10 8-18 2Z"
+              },
+              {
+                "id": "rect-10",
+                "kind": "rect",
+                "x": 28,
+                "y": 30,
+                "width": 64,
+                "height": 60,
+                "rx": 24
+              },
+              {
+                "id": "path-11",
+                "kind": "path",
+                "d": "M34 40c11-10 37-12 52-1-12-4-31-2-44 6-4 3-8 2-8-5",
+                "fill": "#f0abfc",
+                "opacity": 0.35
+              },
+              {
+                "id": "ellipse-12",
+                "kind": "ellipse",
+                "rx": 5.6,
+                "ry": 7,
+                "cx": 49,
+                "cy": 53,
+                "fill": "#0f172a"
+              },
+              {
+                "id": "ellipse-13",
+                "kind": "ellipse",
+                "rx": 5.6,
+                "ry": 7,
+                "cx": 71,
+                "cy": 53,
+                "fill": "#0f172a"
+              },
+              {
+                "id": "circle-14",
+                "kind": "circle",
+                "cx": 47.4,
+                "cy": 50.8,
+                "r": 1.8,
+                "fill": "#f472b6"
+              },
+              {
+                "id": "circle-15",
+                "kind": "circle",
+                "cx": 69.4,
+                "cy": 50.8,
+                "r": 1.8,
+                "fill": "#f472b6"
+              },
+              {
+                "id": "path-16",
+                "kind": "path",
+                "d": "M53 64c4 3 10 3 14 0",
+                "fill": "none",
+                "stroke": "#f0abfc",
+                "strokeWidth": 2.5
+              },
+              {
+                "id": "g-17",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "path-18",
+                    "kind": "path",
+                    "d": "M60 67q0 6 6 6-6 0-6 6 0-6-6-6 6 0 6-6",
+                    "fill": "#fff"
+                  }
+                ]
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "gemini",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 18
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:39b49c9e6c845b34c87ded5adbb963ec9eb16559795e79d43a7ed43ab2d29b88",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.256Z"
+  }
+}

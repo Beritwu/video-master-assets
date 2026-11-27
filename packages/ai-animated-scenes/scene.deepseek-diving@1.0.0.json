@@ -1,0 +1,179 @@
+{
+  "pin": {
+    "id": "scene.deepseek-diving",
+    "version": "1.0.0",
+    "digest": "sha256:02ce1e1f0ccbcc6c0d0c0372f283e0b7e23de37a8655f1c46c5c60ac727b57bd"
+  },
+  "kind": "recipe",
+  "title": "DeepSeek Diving Scene",
+  "description": "Fan-made deep reasoning diving whale scene with ocean bubbles.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "deepseek",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/mascots/deepseek-diving.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@deepseek-diving",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 120,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 35,
+            "ry": 6,
+            "cx": 60,
+            "cy": 106,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "path-3",
+                "kind": "path",
+                "d": "M20 54c0-24 30-29 62-20 18 6 24 20 18 34-8 14-42 16-66 10-10-3-14-12-14-24"
+              },
+              {
+                "id": "path-4",
+                "kind": "path",
+                "d": "M34 65c10 11 42 12 58-1-6 9-26 16-52 12-10-2-13-8-6-11"
+              },
+              {
+                "id": "path-5",
+                "kind": "path",
+                "d": "M22 50c-8-8-12-18-8-24 6 8 11 16 12 22Z"
+              },
+              {
+                "id": "path-6",
+                "kind": "path",
+                "d": "M48 64c-6 10-10 18-2 20 6-2 10-10 8-18Z"
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 78,
+                "cy": 50,
+                "r": 5,
+                "fill": "#0f172a"
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 76.5,
+                "cy": 48.5,
+                "r": 1.6,
+                "fill": "#fff"
+              },
+              {
+                "id": "path-9",
+                "kind": "path",
+                "d": "M58 28q0-8 4-8-4 0-4-8 0 8-4 8 4 0 4 8",
+                "fill": "#60a5fa"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "circle-10",
+            "kind": "circle",
+            "cx": 30,
+            "cy": 70,
+            "r": 4,
+            "fill": "#93c5fd",
+            "opacity": 0.8,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "circle-11",
+            "kind": "circle",
+            "cx": 90,
+            "cy": 65,
+            "r": 3,
+            "fill": "#93c5fd",
+            "opacity": 0.8,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "deepseek",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 11
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:02ce1e1f0ccbcc6c0d0c0372f283e0b7e23de37a8655f1c46c5c60ac727b57bd",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.424Z"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "pin": {
+    "id": "scene.claude-code-branch-swing",
+    "version": "1.0.0",
+    "digest": "sha256:4db3de2449bd298c4f6d4cebf394e23571a02197423a7db3c1d997daf0817432"
+  },
+  "kind": "recipe",
+  "title": "Claude Code Branch Swing",
+  "description": "Community-created physics-driven scene using the supplied Claude Code mark. Claude Code swings from a branch with a pendulum-derived period of 4.28 seconds, counter-rotation for balance, and a shadow driven by arc position.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "claude-code",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/scenes/claude-code-branch-swing.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@claude-code-branch-swing",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 360,
+        "viewBoxHeight": 240,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "claude-code-branch-swing-mascot",
+            "kind": "path",
+            "d": "M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z",
+            "fill": "#d97757",
+            "waves": [
+              {
+                "property": "rotateDeg",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M42 30h276",
+            "strokeWidth": 8,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "circle-2",
+            "kind": "circle",
+            "cx": 220,
+            "cy": 30,
+            "r": 10,
+            "strokeWidth": 3,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "ellipse-3",
+            "kind": "ellipse",
+            "rx": 52,
+            "ry": 7,
+            "cx": 220,
+            "cy": 219,
+            "opacity": 0.22,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          },
+          {
+            "id": "g-4",
+            "kind": "group",
+            "children": [
+              {
+                "id": "path-5",
+                "kind": "path",
+                "d": "M220 30v94",
+                "strokeWidth": 5
+              },
+              {
+                "id": "g-6",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-7",
+                    "kind": "group",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "claude-code",
+      "strippedTags": [
+        "style",
+        "use"
+      ],
+      "elementCount": 8
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:4db3de2449bd298c4f6d4cebf394e23571a02197423a7db3c1d997daf0817432",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:08:00.207Z"
+  }
+}

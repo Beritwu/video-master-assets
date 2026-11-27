@@ -1,0 +1,430 @@
+{
+  "pin": {
+    "id": "scene.codex-hallucinating",
+    "version": "1.0.0",
+    "digest": "sha256:a5c381abdcb18745aaddbb6acf15253ed7fc4eb177a425a1e876321c04851c0a"
+  },
+  "kind": "recipe",
+  "title": "Codex Hallucination Scene",
+  "description": "Fan-made comedy scene with floating unsupported equations.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "openai",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/mascots/codex-hallucinating.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@codex-hallucinating",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 170,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 31,
+            "ry": 6.5,
+            "cx": 58,
+            "cy": 108,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 8,
+                "periodFrames": 64,
+                "phase": 0
+              },
+              {
+                "property": "scale",
+                "waveform": "cos",
+                "amplitude": 0.025,
+                "periodFrames": 64,
+                "phase": 0.5
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-3",
+                "kind": "rect",
+                "x": 111,
+                "y": 47,
+                "width": 40,
+                "height": 25,
+                "rx": 8,
+                "fill": "#17152e",
+                "stroke": "#8cf5ff",
+                "strokeWidth": 1.5,
+                "opacity": 0.92
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 119,
+                "cy": 57,
+                "r": 2.4,
+                "fill": "#b99aff"
+              },
+              {
+                "id": "circle-5",
+                "kind": "circle",
+                "cx": 125,
+                "cy": 57,
+                "r": 2.4,
+                "fill": "#b99aff"
+              },
+              {
+                "id": "path-6",
+                "kind": "path",
+                "d": "M130 57h6m-3-3v6",
+                "stroke": "#8cf5ff",
+                "strokeWidth": 1.5
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 141,
+                "cy": 57,
+                "r": 2.4,
+                "fill": "#67ddeb"
+              },
+              {
+                "id": "path-8",
+                "kind": "path",
+                "d": "M117 65h8m7 0h8",
+                "stroke": "#eef9ff",
+                "strokeWidth": 1.5
+              },
+              {
+                "id": "circle-9",
+                "kind": "circle",
+                "cx": 145,
+                "cy": 65,
+                "r": 1.7,
+                "fill": "#ff81c8"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "g-10",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-11",
+                "kind": "rect",
+                "x": 132,
+                "y": 79,
+                "width": 31,
+                "height": 22,
+                "rx": 7,
+                "fill": "#17152e",
+                "stroke": "#b99aff",
+                "strokeWidth": 1.4,
+                "opacity": 0.9
+              },
+              {
+                "id": "path-12",
+                "kind": "path",
+                "d": "M140 90c3-6 8-6 11 0-3 6-8 6-11 0Z",
+                "fill": "none",
+                "stroke": "#8cf5ff",
+                "strokeWidth": 1.5
+              },
+              {
+                "id": "path-13",
+                "kind": "path",
+                "d": "M154 87h5m-5 6h5",
+                "stroke": "#ff81c8",
+                "strokeWidth": 1.5
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "g-14",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-15",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-16",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "g-17",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "path-18",
+                            "kind": "path",
+                            "d": "M37 84c-2 8-1 17 4 20 4 3 9 0 9-4V84Z"
+                          },
+                          {
+                            "id": "path-19",
+                            "kind": "path",
+                            "d": "M66 84v16c0 5 5 7 9 4 5-4 6-13 3-20Z"
+                          },
+                          {
+                            "id": "ellipse-20",
+                            "kind": "ellipse",
+                            "rx": 8.5,
+                            "ry": 4.2,
+                            "cx": 44,
+                            "cy": 102,
+                            "fill": "#31578d"
+                          },
+                          {
+                            "id": "ellipse-21",
+                            "kind": "ellipse",
+                            "rx": 8.5,
+                            "ry": 4.2,
+                            "cx": 73,
+                            "cy": 102,
+                            "fill": "#27647f"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "g-22",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "path-23",
+                            "kind": "path",
+                            "d": "M32 56c-12 0-18 8-15 17 2 6 9 8 15 2l6-7Z"
+                          },
+                          {
+                            "id": "circle-24",
+                            "kind": "circle",
+                            "cx": 19,
+                            "cy": 72,
+                            "r": 5.3,
+                            "fill": "#6c65d8"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "g-25",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "path-26",
+                            "kind": "path",
+                            "d": "M84 56c12 0 18 8 15 17-2 6-9 8-15 2l-6-7Z"
+                          },
+                          {
+                            "id": "circle-27",
+                            "kind": "circle",
+                            "cx": 97,
+                            "cy": 72,
+                            "r": 5.3,
+                            "fill": "#37a8c3"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "path-28",
+                        "kind": "path",
+                        "d": "M35 31c5-6 13-8 20-6 6-5 17-3 21 3 9 1 16 9 14 18 7 7 4 19-3 24 2 11-7 20-18 20H43c-11 0-19-8-17-18-8-5-10-16-4-23-3-9 4-17 13-18"
+                      },
+                      {
+                        "id": "path-29",
+                        "kind": "path",
+                        "d": "M34 37c12-11 33-10 46 1-14-5-32-3-43 5-4 3-6 0-3-6",
+                        "fill": "#e9deff",
+                        "opacity": 0.34
+                      },
+                      {
+                        "id": "path-30",
+                        "kind": "path",
+                        "d": "M29 70c12 13 44 20 59-2-2 14-10 22-21 23H44c-9-1-15-8-15-21",
+                        "fill": "#243d88",
+                        "opacity": 0.2
+                      },
+                      {
+                        "id": "g-31",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "path-32",
+                            "kind": "path",
+                            "d": "M58 10 43 31h30Z",
+                            "stroke": "#ff9dd8",
+                            "strokeWidth": 1.4
+                          },
+                          {
+                            "id": "path-33",
+                            "kind": "path",
+                            "d": "M48 24h20",
+                            "stroke": "#ffd166",
+                            "strokeWidth": 3
+                          },
+                          {
+                            "id": "circle-34",
+                            "kind": "circle",
+                            "cx": 58,
+                            "cy": 8,
+                            "r": 4,
+                            "fill": "#ffd166"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "rect-35",
+                        "kind": "rect",
+                        "x": 36,
+                        "y": 43,
+                        "width": 44,
+                        "height": 30,
+                        "rx": 14,
+                        "fill": "#17152e",
+                        "opacity": 0.94
+                      },
+                      {
+                        "id": "rect-36",
+                        "kind": "rect",
+                        "x": 41,
+                        "y": 48,
+                        "width": 34,
+                        "height": 4,
+                        "rx": 2,
+                        "fill": "#76f2ff",
+                        "opacity": 0.78
+                      },
+                      {
+                        "id": "g-37",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "circle-38",
+                            "kind": "circle",
+                            "cx": 48,
+                            "cy": 59,
+                            "r": 6.2,
+                            "fill": "#edf9ff"
+                          },
+                          {
+                            "id": "path-39",
+                            "kind": "path",
+                            "d": "M48 55c5 0 5 8 0 8-4 0-4-6 0-6 2 0 2 4 0 4",
+                            "fill": "none",
+                            "stroke": "#7257e8",
+                            "strokeWidth": 1.6
+                          }
+                        ]
+                      },
+                      {
+                        "id": "g-40",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "circle-41",
+                            "kind": "circle",
+                            "cx": 68,
+                            "cy": 59,
+                            "r": 6.2,
+                            "fill": "#edf9ff"
+                          },
+                          {
+                            "id": "path-42",
+                            "kind": "path",
+                            "d": "M68 55c5 0 5 8 0 8-4 0-4-6 0-6 2 0 2 4 0 4",
+                            "fill": "none",
+                            "stroke": "#27b7cf",
+                            "strokeWidth": 1.6
+                          }
+                        ]
+                      },
+                      {
+                        "id": "path-43",
+                        "kind": "path",
+                        "d": "M47 70c6 7 17 7 23 0",
+                        "fill": "none",
+                        "stroke": "#8cf5ff",
+                        "strokeWidth": 2.5
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "openai",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 43
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:a5c381abdcb18745aaddbb6acf15253ed7fc4eb177a425a1e876321c04851c0a",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.056Z"
+  }
+}

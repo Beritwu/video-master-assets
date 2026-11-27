@@ -1,0 +1,140 @@
+{
+  "pin": {
+    "id": "scene.banner-arena",
+    "version": "1.0.0",
+    "digest": "sha256:ac15d46d5f2582cd57a29c47dc594fbb8b510a90e1e0a53b21cbe8d865190929"
+  },
+  "kind": "recipe",
+  "title": "Vibe Coding Arena Banner",
+  "description": "Community-created animated dashboard scene.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "banners",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/banners/banner-vibe-coding-arena.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@banner-arena",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 500,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "width": 500,
+            "height": 120,
+            "rx": 14,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 3,
+            "y": 3,
+            "width": 494,
+            "height": 114,
+            "rx": 12,
+            "fill": "none",
+            "stroke": "#6366f1",
+            "strokeWidth": 1.5,
+            "opacity": 0.35,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "g-3",
+            "kind": "group",
+            "children": [
+              {
+                "id": "text-4",
+                "kind": "text",
+                "x": 250,
+                "y": 52,
+                "text": "VIBE CODING ARENA",
+                "fontSize": 22,
+                "fill": "#38bdf8"
+              },
+              {
+                "id": "text-5",
+                "kind": "text",
+                "x": 250,
+                "y": 78,
+                "text": "Multi-Agent Vector Ecosystem &amp; Community Mascots",
+                "fontSize": 13,
+                "fill": "#c084fc"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "banner",
+      "upstreamCategory": "banners",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 5
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:ac15d46d5f2582cd57a29c47dc594fbb8b510a90e1e0a53b21cbe8d865190929",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.544Z"
+  }
+}

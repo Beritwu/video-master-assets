@@ -1,0 +1,193 @@
+{
+  "pin": {
+    "id": "scene.claude-code-balloon-float",
+    "version": "1.0.0",
+    "digest": "sha256:abe3273327823756599eec745797bc35f45f44c240a0c5b1254c2828fef0c6e5"
+  },
+  "kind": "recipe",
+  "title": "Claude Code Balloon Float",
+  "description": "Community-created physics-driven scene using the supplied Claude Code mark. Claude Code mascot floats buoyantly upward holding code balloons, kicking feet gently before landing smoothly.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "claude-code",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/scenes/claude-code-balloon-float.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@claude-code-balloon-float",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 360,
+        "viewBoxHeight": 240,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "claude-code-balloon-float-mascot",
+            "kind": "path",
+            "d": "M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z",
+            "fill": "#d97757",
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 8,
+                "periodFrames": 64,
+                "phase": 0
+              },
+              {
+                "property": "scale",
+                "waveform": "cos",
+                "amplitude": 0.025,
+                "periodFrames": 64,
+                "phase": 0.5
+              }
+            ]
+          },
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 50,
+            "ry": 7,
+            "cx": 180,
+            "cy": 214,
+            "opacity": 0.22,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "path-3",
+                "kind": "path",
+                "d": "M180 140L160 70M180 140L180 60M180 140L200 70",
+                "strokeWidth": 2
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 160,
+                "cy": 55,
+                "r": 18,
+                "strokeWidth": 3
+              },
+              {
+                "id": "circle-5",
+                "kind": "circle",
+                "cx": 180,
+                "cy": 45,
+                "r": 20,
+                "strokeWidth": 3
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 200,
+                "cy": 55,
+                "r": 18,
+                "strokeWidth": 3
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "g-7",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-8",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-9",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "g-10",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "g-11",
+                            "kind": "group",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "claude-code",
+      "strippedTags": [
+        "style",
+        "use"
+      ],
+      "elementCount": 12
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:abe3273327823756599eec745797bc35f45f44c240a0c5b1254c2828fef0c6e5",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:08:00.758Z"
+  }
+}

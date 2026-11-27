@@ -1,0 +1,172 @@
+{
+  "pin": {
+    "id": "style.blueprint",
+    "version": "1.0.0",
+    "digest": "sha256:0200deb60905d4cf8deb32ed41a4848d1f76fcf371e2c86e6d82d091f4a5f6d3"
+  },
+  "kind": "style-pack",
+  "title": "Blueprint (Drawn on a board)",
+  "description": "White technical drawing on blueprint blue, with grid, dimensions and a title block.",
+  "tags": [
+    "style-pack",
+    "remotion",
+    "fable-5.2",
+    "blueprint",
+    "drawn-on-a-board"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/drawn/boards.tsx",
+    "upstreamRef": "deenukhan/animation-styles@06-blueprint",
+    "license": "MIT",
+    "attribution": "deenukhan/animation-styles (MIT) — Remotion code-drawn animation style"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1280,
+        "viewBoxHeight": 720,
+        "background": "#fbf9f0",
+        "nodes": [
+          {
+            "id": "backdrop-accents",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-1",
+                "kind": "rect",
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 720,
+                "fill": "#fbf9f0"
+              },
+              {
+                "id": "rect-2",
+                "kind": "rect",
+                "x": 64,
+                "y": 64,
+                "width": 1152,
+                "height": 592,
+                "rx": 24,
+                "fill": "#f4c04e",
+                "opacity": 0.48
+              },
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 1080,
+                "cy": 160,
+                "r": 110,
+                "fill": "#f6f2e6",
+                "opacity": 0.28
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 190,
+                "cy": 580,
+                "r": 90,
+                "fill": "#2243b8",
+                "opacity": 0.24
+              }
+            ]
+          },
+          {
+            "id": "focal-motif",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-5",
+                "kind": "rect",
+                "x": 160,
+                "y": 180,
+                "width": 960,
+                "height": 360,
+                "rx": 20,
+                "fill": "#f4c04e",
+                "stroke": "#2243b8",
+                "strokeWidth": 4
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 260,
+                "cy": 255,
+                "r": 22,
+                "fill": "#f6f2e6"
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 320,
+                "cy": 255,
+                "r": 22,
+                "fill": "#2243b8"
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 380,
+                "cy": 255,
+                "r": 22,
+                "fill": "#123f7f"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 84,
+                "phase": 0.4
+              }
+            ]
+          }
+        ],
+        "id": "style.blueprint"
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "style-packs",
+      "modelOrigin": "claude-fable-5.2",
+      "styleFamily": "Drawn on a board",
+      "styleNumber": "06",
+      "look": "White technical drawing on blueprint blue, with grid, dimensions and a title block.",
+      "palette": {
+        "background": "#fbf9f0",
+        "surface": "#f4c04e",
+        "primary": "#2243b8",
+        "secondary": "#123f7f",
+        "accent": "#f6f2e6",
+        "text": "#2a1a0d"
+      },
+      "upstreamCodeUrl": "https://raw.githubusercontent.com/deenukhan/animation-styles/main/src/styles/drawn/boards.tsx",
+      "elementCount": 8
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:0200deb60905d4cf8deb32ed41a4848d1f76fcf371e2c86e6d82d091f4a5f6d3",
+    "passed": true,
+    "checks": [
+      "remotion-style-extractor",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:49.600Z"
+  }
+}

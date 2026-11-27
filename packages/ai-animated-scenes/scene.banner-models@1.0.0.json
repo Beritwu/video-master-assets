@@ -1,0 +1,118 @@
+{
+  "pin": {
+    "id": "scene.banner-models",
+    "version": "1.0.0",
+    "digest": "sha256:74863a8678896707772c8c68a2ff5267e936632bd826a148a59eb69c6e0b7447"
+  },
+  "kind": "recipe",
+  "title": "AI Models Banner",
+  "description": "Community-created banner presenting model names.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "banners",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/banners/banner-models.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@banner-models",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 500,
+        "viewBoxHeight": 100,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "width": 500,
+            "height": 100,
+            "rx": 12,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "text-3",
+                "kind": "text",
+                "x": 250,
+                "y": 45,
+                "text": "LLM &amp; REASONING MODELS",
+                "fontSize": 18,
+                "fill": "#f472b6"
+              },
+              {
+                "id": "text-4",
+                "kind": "text",
+                "x": 250,
+                "y": 68,
+                "text": "Claude 3.7 • Gemini 2.5 • DeepSeek R1 • GPT-4o",
+                "fontSize": 12,
+                "fill": "#a7f3d0"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "banner",
+      "upstreamCategory": "banners",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 4
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:74863a8678896707772c8c68a2ff5267e936632bd826a148a59eb69c6e0b7447",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.515Z"
+  }
+}

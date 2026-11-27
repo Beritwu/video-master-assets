@@ -1,0 +1,306 @@
+{
+  "pin": {
+    "id": "scene.claude-code-review",
+    "version": "1.0.0",
+    "digest": "sha256:e0ec3133e99ce103e1ec345613423c500d17c12ed31a530b74e13194a14ecd48"
+  },
+  "kind": "recipe",
+  "title": "Claude Code Review Story",
+  "description": "Fan-made Claude review scene scanning a diff and applying an approval check.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "claude",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/scenes/claude-code-review.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@claude-code-review",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 160,
+        "viewBoxHeight": 140,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 35,
+            "ry": 7,
+            "cx": 74,
+            "cy": 123,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 8,
+                "periodFrames": 64,
+                "phase": 0
+              },
+              {
+                "property": "scale",
+                "waveform": "cos",
+                "amplitude": 0.025,
+                "periodFrames": 64,
+                "phase": 0.5
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-3",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-4",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "path-5",
+                        "kind": "path",
+                        "d": "M59 92c-2 9-1 17 4 21 4 3 9 0 9-5l-1-16Z"
+                      },
+                      {
+                        "id": "ellipse-6",
+                        "kind": "ellipse",
+                        "rx": 8.5,
+                        "ry": 4,
+                        "cx": 66,
+                        "cy": 111,
+                        "fill": "#8d3921"
+                      },
+                      {
+                        "id": "path-7",
+                        "kind": "path",
+                        "d": "m87 92-1 16c0 5 5 8 9 5 6-4 6-13 3-21Z"
+                      },
+                      {
+                        "id": "ellipse-8",
+                        "kind": "ellipse",
+                        "rx": 8.5,
+                        "ry": 4,
+                        "cx": 93,
+                        "cy": 111,
+                        "fill": "#8d3921"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "path-9",
+                    "kind": "path",
+                    "d": "M54 62c-10 2-15 10-11 18 3 5 9 4 13-1l8-10Z"
+                  },
+                  {
+                    "id": "g-10",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "path-11",
+                        "kind": "path",
+                        "d": "M106 62c10 2 15 10 11 18-3 5-9 4-13-1l-8-10Z"
+                      },
+                      {
+                        "id": "circle-12",
+                        "kind": "circle",
+                        "cx": 115,
+                        "cy": 82,
+                        "r": 5,
+                        "fill": "#d86d43"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "rect-13",
+                    "kind": "rect",
+                    "x": 48,
+                    "y": 38,
+                    "width": 64,
+                    "height": 62,
+                    "rx": 24
+                  },
+                  {
+                    "id": "path-14",
+                    "kind": "path",
+                    "d": "M54 48c11-10 35-12 49-1-12-4-30-2-42 6-4 3-7 2-7-5",
+                    "fill": "#ffd2b7",
+                    "opacity": 0.34
+                  },
+                  {
+                    "id": "path-15",
+                    "kind": "path",
+                    "d": "M50 78c13 13 43 20 60-2v10c-6 10-17 14-31 14-15 0-25-5-29-14Z",
+                    "fill": "#8f3a20",
+                    "opacity": 0.18
+                  },
+                  {
+                    "id": "ellipse-16",
+                    "kind": "ellipse",
+                    "rx": 5.6,
+                    "ry": 7,
+                    "cx": 68,
+                    "cy": 62,
+                    "fill": "#21150f"
+                  },
+                  {
+                    "id": "ellipse-17",
+                    "kind": "ellipse",
+                    "rx": 5.6,
+                    "ry": 7,
+                    "cx": 91,
+                    "cy": 62,
+                    "fill": "#21150f"
+                  },
+                  {
+                    "id": "circle-18",
+                    "kind": "circle",
+                    "cx": 66.4,
+                    "cy": 59.8,
+                    "r": 1.7,
+                    "fill": "#fff",
+                    "opacity": 0.92
+                  },
+                  {
+                    "id": "circle-19",
+                    "kind": "circle",
+                    "cx": 89.4,
+                    "cy": 59.8,
+                    "r": 1.7,
+                    "fill": "#fff",
+                    "opacity": 0.92
+                  },
+                  {
+                    "id": "path-20",
+                    "kind": "path",
+                    "d": "M72 80h13",
+                    "fill": "none",
+                    "stroke": "#71311d",
+                    "strokeWidth": 2.5
+                  },
+                  {
+                    "id": "path-21",
+                    "kind": "path",
+                    "d": "m80 45 2.4 7.5 7.6-2.3-5.6 5.8 5.6 5.8-7.6-2.3L80 67l-2.4-7.5-7.6 2.3 5.6-5.8-5.6-5.8 7.6 2.3Z",
+                    "fill": "#fff3ea",
+                    "opacity": 0.12
+                  }
+                ]
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "g-22",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-23",
+                "kind": "rect",
+                "x": 113,
+                "y": 28,
+                "width": 40,
+                "height": 72,
+                "rx": 8,
+                "fill": "#fcfaf8",
+                "stroke": "#8b5e4b",
+                "strokeWidth": 2
+              },
+              {
+                "id": "path-24",
+                "kind": "path",
+                "d": "M121 41h24m-24 10h17",
+                "stroke": "#5d7a67",
+                "strokeWidth": 3
+              },
+              {
+                "id": "path-25",
+                "kind": "path",
+                "d": "M121 63h22m-22 10h14",
+                "stroke": "#b85d57",
+                "strokeWidth": 3
+              },
+              {
+                "id": "rect-26",
+                "kind": "rect",
+                "x": 119,
+                "y": 32,
+                "width": 28,
+                "height": 10,
+                "rx": 5,
+                "fill": "#d97757",
+                "opacity": 0.12
+              },
+              {
+                "id": "path-27",
+                "kind": "path",
+                "d": "m124 88 6 6 12-14",
+                "fill": "none",
+                "stroke": "#4f8a62",
+                "strokeWidth": 4
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "claude",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 27
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:e0ec3133e99ce103e1ec345613423c500d17c12ed31a530b74e13194a14ecd48",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:58.857Z"
+  }
+}

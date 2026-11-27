@@ -1,0 +1,176 @@
+{
+  "pin": {
+    "id": "scene.banner-pills",
+    "version": "1.0.0",
+    "digest": "sha256:1f734241c5323cc10db595233510d1eda2e2e6536e3852dadf19cb173e5a1bab"
+  },
+  "kind": "recipe",
+  "title": "AI Coding Tools Banner",
+  "description": "Community-created banner presenting AI coding product names.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "banners",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/banners/banner-pills.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@banner-pills",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 500,
+        "viewBoxHeight": 100,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "width": 500,
+            "height": 100,
+            "rx": 12,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-3",
+                "kind": "rect",
+                "x": 30,
+                "y": 32,
+                "width": 90,
+                "height": 36,
+                "rx": 18,
+                "fill": "#ea8f5e"
+              },
+              {
+                "id": "text-4",
+                "kind": "text",
+                "x": 75,
+                "y": 55,
+                "text": "Claude",
+                "fontSize": 13,
+                "fill": "#fff"
+              },
+              {
+                "id": "rect-5",
+                "kind": "rect",
+                "x": 140,
+                "y": 32,
+                "width": 90,
+                "height": 36,
+                "rx": 18,
+                "fill": "#6366f1"
+              },
+              {
+                "id": "text-6",
+                "kind": "text",
+                "x": 185,
+                "y": 55,
+                "text": "Codex",
+                "fontSize": 13,
+                "fill": "#fff"
+              },
+              {
+                "id": "rect-7",
+                "kind": "rect",
+                "x": 250,
+                "y": 32,
+                "width": 90,
+                "height": 36,
+                "rx": 18,
+                "fill": "#06b6d4"
+              },
+              {
+                "id": "text-8",
+                "kind": "text",
+                "x": 295,
+                "y": 55,
+                "text": "Cursor",
+                "fontSize": 13,
+                "fill": "#0f172a"
+              },
+              {
+                "id": "rect-9",
+                "kind": "rect",
+                "x": 360,
+                "y": 32,
+                "width": 90,
+                "height": 36,
+                "rx": 18,
+                "fill": "#a855f7"
+              },
+              {
+                "id": "text-10",
+                "kind": "text",
+                "x": 405,
+                "y": 55,
+                "text": "Gemini",
+                "fontSize": 13,
+                "fill": "#fff"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "banner",
+      "upstreamCategory": "banners",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 10
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:1f734241c5323cc10db595233510d1eda2e2e6536e3852dadf19cb173e5a1bab",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.480Z"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "pin": {
+    "id": "scene.claude-code-jack-in-the-box",
+    "version": "1.0.0",
+    "digest": "sha256:28aae1da3fe164460ef1daeb2df4bef67fc52fba445590ba91e0710d8742c2a5"
+  },
+  "kind": "recipe",
+  "title": "Claude Code Jack-In-The-Box",
+  "description": "Community-created physics-driven scene using the supplied Claude Code mark. Claude Code mascot springs out of a cranked prompt box on a coiled spring with joyous wobbles.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "claude-code",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/scenes/claude-code-jack-in-the-box.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@claude-code-jack-in-the-box",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 360,
+        "viewBoxHeight": 240,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "claude-code-jack-in-the-box-mascot",
+            "kind": "path",
+            "d": "M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z",
+            "fill": "#d97757",
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 8,
+                "periodFrames": 64,
+                "phase": 0
+              },
+              {
+                "property": "scale",
+                "waveform": "cos",
+                "amplitude": 0.025,
+                "periodFrames": 64,
+                "phase": 0.5
+              }
+            ]
+          },
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 48,
+            "ry": 7,
+            "cx": 180,
+            "cy": 215,
+            "opacity": 0.22,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 140,
+            "y": 150,
+            "width": 80,
+            "height": 60,
+            "rx": 8,
+            "strokeWidth": 4,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "g-3",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-4",
+                "kind": "rect",
+                "x": 136,
+                "y": 142,
+                "width": 88,
+                "height": 12,
+                "rx": 4,
+                "strokeWidth": 3
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          },
+          {
+            "id": "g-5",
+            "kind": "group",
+            "children": [
+              {
+                "id": "path-6",
+                "kind": "path",
+                "d": "M220 175h12v12",
+                "fill": "none",
+                "strokeWidth": 4
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 232,
+                "cy": 187,
+                "r": 5
+              }
+            ]
+          },
+          {
+            "id": "g-8",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-9",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-10",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "g-11",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "g-12",
+                            "kind": "group",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "claude-code",
+      "strippedTags": [
+        "style",
+        "use"
+      ],
+      "elementCount": 13
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:28aae1da3fe164460ef1daeb2df4bef67fc52fba445590ba91e0710d8742c2a5",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:08:00.634Z"
+  }
+}

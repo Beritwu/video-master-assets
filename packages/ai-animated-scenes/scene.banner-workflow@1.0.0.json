@@ -1,0 +1,177 @@
+{
+  "pin": {
+    "id": "scene.banner-workflow",
+    "version": "1.0.0",
+    "digest": "sha256:490a87e1d03030ed7205e04a39d4a3cfe1c003cce4619827a973330d088c1be3"
+  },
+  "kind": "recipe",
+  "title": "Agentic Workflow Banner",
+  "description": "Community-created humorous workflow diagram.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "banners",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/banners/banner-agentic-workflow.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@banner-workflow",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 500,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "width": 500,
+            "height": 120,
+            "rx": 14,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-3",
+                "kind": "rect",
+                "x": 30,
+                "y": 38,
+                "width": 110,
+                "height": 44,
+                "rx": 8,
+                "fill": "#27272a",
+                "stroke": "#a1a1aa",
+                "strokeWidth": 1.5
+              },
+              {
+                "id": "text-4",
+                "kind": "text",
+                "x": 85,
+                "y": 65,
+                "text": "1. Prompt",
+                "fontSize": 12,
+                "fill": "#f4f4f5"
+              },
+              {
+                "id": "path-5",
+                "kind": "path",
+                "d": "M145 60h25",
+                "stroke": "#e4e4e7",
+                "strokeWidth": 2
+              },
+              {
+                "id": "rect-6",
+                "kind": "rect",
+                "x": 175,
+                "y": 38,
+                "width": 150,
+                "height": 44,
+                "rx": 8,
+                "fill": "#27272a",
+                "stroke": "#6366f1",
+                "strokeWidth": 1.5
+              },
+              {
+                "id": "text-7",
+                "kind": "text",
+                "x": 250,
+                "y": 65,
+                "text": "2. Autonomous Agent",
+                "fontSize": 12,
+                "fill": "#818cf8"
+              },
+              {
+                "id": "path-8",
+                "kind": "path",
+                "d": "M330 60h25",
+                "stroke": "#e4e4e7",
+                "strokeWidth": 2
+              },
+              {
+                "id": "rect-9",
+                "kind": "rect",
+                "x": 360,
+                "y": 38,
+                "width": 110,
+                "height": 44,
+                "rx": 8,
+                "fill": "#27272a",
+                "stroke": "#10b981",
+                "strokeWidth": 1.5
+              },
+              {
+                "id": "text-10",
+                "kind": "text",
+                "x": 415,
+                "y": 65,
+                "text": "3. Green PR",
+                "fontSize": 12,
+                "fill": "#34d399"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "banner",
+      "upstreamCategory": "banners",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 10
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:490a87e1d03030ed7205e04a39d4a3cfe1c003cce4619827a973330d088c1be3",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.610Z"
+  }
+}

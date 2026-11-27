@@ -1,0 +1,118 @@
+{
+  "pin": {
+    "id": "scene.prompt-pray",
+    "version": "1.0.0",
+    "digest": "sha256:987a57034485f6f0f062dfa378a3fce9bcb58fa8d990b63bdbc54fc84373cb40"
+  },
+  "kind": "recipe",
+  "title": "Prompt and Pray Badge",
+  "description": "Community-created humorous project badge.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "badges",
+    "badge"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/badges/prompt-and-pray.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@prompt-pray",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 200,
+        "viewBoxHeight": 40,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "g-1",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-2",
+                "kind": "rect",
+                "width": 90,
+                "height": 40,
+                "rx": 6,
+                "fill": "#1e293b"
+              },
+              {
+                "id": "text-3",
+                "kind": "text",
+                "x": 45,
+                "y": 25,
+                "text": "METHOD",
+                "fontSize": 11,
+                "fill": "#94a3b8"
+              },
+              {
+                "id": "rect-4",
+                "kind": "rect",
+                "x": 90,
+                "width": 110,
+                "height": 40,
+                "rx": 6
+              },
+              {
+                "id": "text-5",
+                "kind": "text",
+                "x": 145,
+                "y": 25,
+                "text": "PROMPT &amp; PRAY",
+                "fontSize": 11,
+                "fill": "#fff"
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "badge",
+      "upstreamCategory": "badges",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 5
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:987a57034485f6f0f062dfa378a3fce9bcb58fa8d990b63bdbc54fc84373cb40",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.677Z"
+  }
+}

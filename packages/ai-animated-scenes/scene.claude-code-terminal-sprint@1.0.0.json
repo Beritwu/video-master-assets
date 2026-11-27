@@ -1,0 +1,273 @@
+{
+  "pin": {
+    "id": "scene.claude-code-terminal-sprint",
+    "version": "1.0.0",
+    "digest": "sha256:146d0e1ec4fd96b9ef5ecf1443de5edec5aca3ee6578e50da72b8b12a68bb47d"
+  },
+  "kind": "recipe",
+  "title": "Claude Code Terminal Sprint",
+  "description": "Community-created physics-driven scene using the supplied Claude Code mark. Claude Code makes a short physically sampled hop while rapid key presses, cursor timing, landing squash, and contact shadow remain synchronized inside the frame.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "claude-code",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/scenes/claude-code-terminal-sprint.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@claude-code-terminal-sprint",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 360,
+        "viewBoxHeight": 240,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "claude-code-terminal-sprint-mascot",
+            "kind": "path",
+            "d": "M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z",
+            "fill": "#d97757",
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 8,
+                "periodFrames": 64,
+                "phase": 0
+              },
+              {
+                "property": "scale",
+                "waveform": "cos",
+                "amplitude": 0.025,
+                "periodFrames": 64,
+                "phase": 0.5
+              }
+            ]
+          },
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 50,
+            "ry": 7,
+            "cx": 96,
+            "cy": 214,
+            "opacity": 0.22,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 184,
+            "y": 42,
+            "width": 146,
+            "height": 112,
+            "rx": 14,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "circle-3",
+            "kind": "circle",
+            "cx": 202,
+            "cy": 60,
+            "r": 4,
+            "fill": "#c65a4c",
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          },
+          {
+            "id": "circle-4",
+            "kind": "circle",
+            "cx": 216,
+            "cy": 60,
+            "r": 4
+          },
+          {
+            "id": "circle-5",
+            "kind": "circle",
+            "cx": 230,
+            "cy": 60,
+            "r": 4
+          },
+          {
+            "id": "g-6",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-7",
+                "kind": "rect",
+                "x": 202,
+                "y": 82,
+                "width": 88,
+                "height": 6,
+                "rx": 3
+              },
+              {
+                "id": "rect-8",
+                "kind": "rect",
+                "x": 202,
+                "y": 101,
+                "width": 66,
+                "height": 6,
+                "rx": 3
+              },
+              {
+                "id": "rect-9",
+                "kind": "rect",
+                "x": 202,
+                "y": 120,
+                "width": 96,
+                "height": 6,
+                "rx": 3
+              },
+              {
+                "id": "rect-10",
+                "kind": "rect",
+                "x": 305,
+                "y": 117,
+                "width": 5,
+                "height": 10,
+                "rx": 1
+              }
+            ]
+          },
+          {
+            "id": "g-11",
+            "kind": "group",
+            "strokeWidth": 2,
+            "children": [
+              {
+                "id": "rect-12",
+                "kind": "rect",
+                "x": 172,
+                "y": 174,
+                "width": 166,
+                "height": 34,
+                "rx": 8
+              },
+              {
+                "id": "rect-13",
+                "kind": "rect",
+                "x": 190,
+                "y": 183,
+                "width": 32,
+                "height": 16,
+                "rx": 4
+              },
+              {
+                "id": "rect-14",
+                "kind": "rect",
+                "x": 239,
+                "y": 183,
+                "width": 32,
+                "height": 16,
+                "rx": 4
+              },
+              {
+                "id": "rect-15",
+                "kind": "rect",
+                "x": 288,
+                "y": 183,
+                "width": 32,
+                "height": 16,
+                "rx": 4
+              }
+            ]
+          },
+          {
+            "id": "g-16",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-17",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-18",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "g-19",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "g-20",
+                            "kind": "group",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "claude-code",
+      "strippedTags": [
+        "style",
+        "use"
+      ],
+      "elementCount": 21
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:146d0e1ec4fd96b9ef5ecf1443de5edec5aca3ee6578e50da72b8b12a68bb47d",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:08:00.455Z"
+  }
+}

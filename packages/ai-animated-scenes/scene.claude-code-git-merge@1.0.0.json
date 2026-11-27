@@ -1,0 +1,218 @@
+{
+  "pin": {
+    "id": "scene.claude-code-git-merge",
+    "version": "1.0.0",
+    "digest": "sha256:daeb8aec37a57e2414ef1c7c80393cda4459a57369bfb7a59c606c1ed89a3f97"
+  },
+  "kind": "recipe",
+  "title": "Claude Code Git Merge",
+  "description": "Community-created physics-driven scene using the supplied Claude Code mark. Claude Code braces and transfers force into two Git branches that converge with overshoot and settle entirely inside the safe area.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "claude-code",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/scenes/claude-code-git-merge.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@claude-code-git-merge",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 360,
+        "viewBoxHeight": 240,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "claude-code-git-merge-mascot",
+            "kind": "path",
+            "d": "M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z",
+            "fill": "#d97757",
+            "waves": [
+              {
+                "property": "rotateDeg",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 50,
+            "ry": 7,
+            "cx": 96,
+            "cy": 214,
+            "opacity": 0.22,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M140 184h58",
+            "strokeWidth": 6,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "g-3",
+            "kind": "group",
+            "children": [
+              {
+                "id": "path-4",
+                "kind": "path",
+                "d": "M198 118h42c28 0 26 38 55 38h29",
+                "fill": "none",
+                "strokeWidth": 7
+              },
+              {
+                "id": "circle-5",
+                "kind": "circle",
+                "cx": 198,
+                "cy": 118,
+                "r": 8
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 324,
+                "cy": 156,
+                "r": 8
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          },
+          {
+            "id": "g-7",
+            "kind": "group",
+            "children": [
+              {
+                "id": "path-8",
+                "kind": "path",
+                "d": "M198 156h42c28 0 26-38 55-38h29",
+                "fill": "none",
+                "strokeWidth": 7
+              },
+              {
+                "id": "circle-9",
+                "kind": "circle",
+                "cx": 198,
+                "cy": 156,
+                "r": 8
+              },
+              {
+                "id": "circle-10",
+                "kind": "circle",
+                "cx": 324,
+                "cy": 118,
+                "r": 8
+              }
+            ]
+          },
+          {
+            "id": "circle-11",
+            "kind": "circle",
+            "cx": 267,
+            "cy": 137,
+            "r": 11,
+            "strokeWidth": 3
+          },
+          {
+            "id": "g-12",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-13",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-14",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "g-15",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "g-16",
+                            "kind": "group",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "claude-code",
+      "strippedTags": [
+        "style",
+        "use"
+      ],
+      "elementCount": 17
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:daeb8aec37a57e2414ef1c7c80393cda4459a57369bfb7a59c606c1ed89a3f97",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.850Z"
+  }
+}

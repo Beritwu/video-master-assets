@@ -1,0 +1,231 @@
+{
+  "pin": {
+    "id": "scene.copilot-ninja",
+    "version": "1.0.0",
+    "digest": "sha256:3050bd471c731343eb553c9c9a6ce773c59a0e53000ee893c8c2bb146a0577d0"
+  },
+  "kind": "recipe",
+  "title": "Copilot Ninja Scene",
+  "description": "Fan-made stealth coding scene awaiting Phase 3 migration.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "copilot",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/mascots/copilot-ninja.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@copilot-ninja",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 120,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 34,
+            "ry": 7,
+            "cx": 60,
+            "cy": 106,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-3",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "path-4",
+                    "kind": "path",
+                    "d": "M40 82c-2 8-1 16 4 20 4 3 9 0 9-5l-1-15Z"
+                  },
+                  {
+                    "id": "ellipse-5",
+                    "kind": "ellipse",
+                    "rx": 8.5,
+                    "ry": 4,
+                    "cx": 47,
+                    "cy": 100,
+                    "fill": "#020617"
+                  },
+                  {
+                    "id": "path-6",
+                    "kind": "path",
+                    "d": "m68 82-1 15c0 5 5 8 9 5 6-4 6-13 3-20Z"
+                  },
+                  {
+                    "id": "ellipse-7",
+                    "kind": "ellipse",
+                    "rx": 8.5,
+                    "ry": 4,
+                    "cx": 74,
+                    "cy": 100,
+                    "fill": "#020617"
+                  }
+                ]
+              },
+              {
+                "id": "path-8",
+                "kind": "path",
+                "d": "M34 56c-10 6-16 14-6 20 8 2 12-6 8-12Z"
+              },
+              {
+                "id": "path-9",
+                "kind": "path",
+                "d": "M86 56c10-4 18 2 14 10-4 6-10 6-16-2Z"
+              },
+              {
+                "id": "rect-10",
+                "kind": "rect",
+                "x": 28,
+                "y": 30,
+                "width": 64,
+                "height": 60,
+                "rx": 24
+              },
+              {
+                "id": "path-11",
+                "kind": "path",
+                "d": "M34 40c11-10 37-12 52-1-12-4-31-2-44 6-4 3-8 2-8-5",
+                "fill": "#94a3b8",
+                "opacity": 0.3
+              },
+              {
+                "id": "rect-12",
+                "kind": "rect",
+                "x": 26,
+                "y": 44,
+                "width": 68,
+                "height": 9,
+                "rx": 3,
+                "fill": "#ef4444"
+              },
+              {
+                "id": "path-13",
+                "kind": "path",
+                "d": "M26 48c-10 0-14 8-12 16",
+                "fill": "none",
+                "stroke": "#ef4444",
+                "strokeWidth": 4
+              },
+              {
+                "id": "rect-14",
+                "kind": "rect",
+                "x": 36,
+                "y": 45,
+                "width": 48,
+                "height": 7,
+                "rx": 3.5,
+                "fill": "#06b6d4"
+              },
+              {
+                "id": "rect-15",
+                "kind": "rect",
+                "x": 39,
+                "y": 46.5,
+                "width": 42,
+                "height": 4,
+                "rx": 2,
+                "fill": "#67e8f9"
+              },
+              {
+                "id": "circle-16",
+                "kind": "circle",
+                "cx": 60,
+                "cy": 24,
+                "r": 3.5,
+                "fill": "#06b6d4"
+              },
+              {
+                "id": "path-17",
+                "kind": "path",
+                "d": "M60 27v3",
+                "stroke": "#06b6d4",
+                "strokeWidth": 2
+              }
+            ],
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "path-18",
+            "kind": "path",
+            "d": "m15 85 90-50",
+            "fill": "none",
+            "stroke": "#22d3ee",
+            "strokeWidth": 3,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "scene",
+      "upstreamCategory": "copilot",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 18
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:3050bd471c731343eb553c9c9a6ce773c59a0e53000ee893c8c2bb146a0577d0",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:59.478Z"
+  }
+}

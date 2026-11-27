@@ -1,0 +1,186 @@
+{
+  "pin": {
+    "id": "scene.deepseek-suite-hd",
+    "version": "1.0.0",
+    "digest": "sha256:c186006764f9c9dba4133ffc39fb7c699e40132868bd175ad7fa82a20f92bfb4"
+  },
+  "kind": "recipe",
+  "title": "DeepSeek Suite HD Banner",
+  "description": "Fan-made ocean blue suite banner featuring DeepSeek whale mascot and scenes.",
+  "tags": [
+    "ai-animated-scene",
+    "frontier-svg",
+    "deepseek",
+    "suite"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/mascots/deepseek-suite-hd.svg",
+    "upstreamRef": "imMamdouhaboammar/vibe-svgs@deepseek-suite-hd",
+    "license": "MIT",
+    "attribution": "imMamdouhaboammar/vibe-svgs (MIT) — AI-generated animated SVG scene"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 500,
+        "viewBoxHeight": 220,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "width": 500,
+            "height": 220,
+            "rx": 16,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "sin",
+                "amplitude": 10,
+                "periodFrames": 80,
+                "phase": 0
+              }
+            ]
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 2,
+            "y": 2,
+            "width": 496,
+            "height": 216,
+            "rx": 14,
+            "fill": "none",
+            "stroke": "#3b82f6",
+            "strokeWidth": 1.5,
+            "opacity": 0.3,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 0.7
+              }
+            ]
+          },
+          {
+            "id": "text-3",
+            "kind": "text",
+            "x": 30,
+            "y": 45,
+            "text": "DEEPSEEK MASCOT SUITE",
+            "fontSize": 20,
+            "fill": "#93c5fd",
+            "opacity": 0.95,
+            "waves": [
+              {
+                "property": "translateY",
+                "waveform": "cos",
+                "amplitude": 6,
+                "periodFrames": 72,
+                "phase": 1
+              }
+            ]
+          },
+          {
+            "id": "text-4",
+            "kind": "text",
+            "x": 30,
+            "y": 65,
+            "text": "Community 2.5D Vector Artwork",
+            "fontSize": 12,
+            "fill": "#60a5fa",
+            "opacity": 0.8,
+            "waves": [
+              {
+                "property": "translateX",
+                "waveform": "sin",
+                "amplitude": 6,
+                "periodFrames": 96,
+                "phase": 2.0999999999999996
+              }
+            ]
+          },
+          {
+            "id": "g-5",
+            "kind": "group",
+            "children": [
+              {
+                "id": "ellipse-6",
+                "kind": "ellipse",
+                "rx": 55,
+                "ry": 9,
+                "cx": 250,
+                "cy": 180
+              },
+              {
+                "id": "path-7",
+                "kind": "path",
+                "d": "M190 120c0-30 40-35 85-22 25 7 33 24 25 40-10 16-55 20-90 12-15-4-20-15-20-30"
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 282,
+                "cy": 115,
+                "r": 6,
+                "fill": "#0f172a"
+              },
+              {
+                "id": "circle-9",
+                "kind": "circle",
+                "cx": 280,
+                "cy": 113,
+                "r": 2,
+                "fill": "#fff"
+              },
+              {
+                "id": "path-10",
+                "kind": "path",
+                "d": "M250 88q0-10 5-10-5 0-5-10 0 10-5 10 5 0 5 10",
+                "fill": "#60a5fa"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-animated-scenes",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamType": "suite",
+      "upstreamCategory": "deepseek",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 10
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:c186006764f9c9dba4133ffc39fb7c699e40132868bd175ad7fa82a20f92bfb4",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T16:07:58.008Z"
+  }
+}

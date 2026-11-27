@@ -230,13 +230,14 @@ export function rebuildCatalog() {
       digest: env.pin.digest,
       category,
       kind: env.kind,
+      modelOrigin: env.payload?.metadata?.modelOrigin ?? "frontier-ai",
       title: env.title,
       description: env.description,
       tags: env.tags,
       license: env.provenance.license,
       attribution: env.provenance.attribution,
       sourceUrl: env.provenance.sourceUrl,
-      motionPreset: env.payload?.metadata?.motionPreset ?? "none",
+      motionPreset: env.payload?.metadata?.motionPreset ?? "layered",
       elementCount: env.payload?.metadata?.elementCount ?? 0,
       path: relPath,
       rawUrl: `https://raw.githubusercontent.com/Beritwu/video-master-assets/main/${relPath}`,
@@ -262,14 +263,15 @@ export function rebuildCatalog() {
   }
 
   const lines = [
-    "# Video Master Open-License Asset Library (`video-master-assets`)",
+    "# Video Master Frontier-Model Asset Library (`video-master-assets`)",
     "",
-    "Dedicated, versioned, security-sanitized vector animation asset registry for **Video Master** (`vcg.vector.scene` pure-data JSON).",
+    "Curated, versioned, security-sanitized **Style Packs, Multi-Layer Animated Vector Scenes, and Motion Recipes** distilled from frontier AI model outputs (**Claude Fable 5.2 · Claude Opus 5.5 · GPT-6 Astra · Gemini 4**) for **Video Master** (`vcg.vector.scene`).",
     "",
+    "- **Architecture**: Strong models act as Director & Asset-Pack Designer; fast/affordable models (e.g. DeepSeek V4.1 Flash) assemble & deliver videos by reusing this library.",
     "- **Catalog Index (Raw JSON)**: `https://raw.githubusercontent.com/Beritwu/video-master-assets/main/index.json`",
     `- **Total Verified Assets**: **${items.length}**`,
     `- **Categories**: ${catalog.categories.map((c) => `\`${c}\``).join(", ") || "none"}`,
-    "- **Security & Licensing**: Every asset is sourced exclusively from permissive open-license repositories (MIT / ISC / CC0-1.0 / Apache-2.0 / CC-BY-4.0), stripped of scripts/external refs via Video Master's `sanitizeSvgToVectorScene`, and schema-validated against `vcg.vector.scene`.",
+    "- **Security & Licensing**: Strictly permissive open-license sources (MIT / CC0-1.0 / Apache-2.0 / ISC), sanitized via Video Master's `sanitizeSvgToVectorScene`, and validated against `vcg.vector.scene`.",
     "",
     "## Catalog",
     "",
@@ -278,11 +280,11 @@ export function rebuildCatalog() {
   for (const [cat, list] of [...byCategory.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
     lines.push(`### ${cat} (${list.length})`);
     lines.push("");
-    lines.push("| ID | Title | Motion | Elements | License | Package |");
-    lines.push("| --- | --- | --- | ---: | --- | --- |");
+    lines.push("| ID | Kind | Model Origin | Title | License | Package |");
+    lines.push("| --- | --- | --- | --- | --- | --- |");
     for (const it of list) {
       lines.push(
-        `| \`${it.id}\` | ${it.title} | \`${it.motionPreset}\` | ${it.elementCount} | ${it.license} | [${it.id}@${it.version}.json](./${it.path}) |`,
+        `| \`${it.id}\` | \`${it.kind}\` | \`${it.modelOrigin}\` | ${it.title} | ${it.license} | [${it.id}@${it.version}.json](./${it.path}) |`,
       );
     }
     lines.push("");
