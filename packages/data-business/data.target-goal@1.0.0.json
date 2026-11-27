@@ -1,0 +1,85 @@
+{
+  "pin": {
+    "id": "data.target-goal",
+    "version": "1.0.0",
+    "digest": "sha256:d0a7391660dd516d1dee03f2e1b5b814ce3cc42a4bc53030d1f1f89f925ef580"
+  },
+  "kind": "recipe",
+  "title": "Target Goal",
+  "description": "Target with bullseye for goals and objectives.",
+  "tags": [
+    "data",
+    "goal",
+    "target",
+    "strategy"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/target.svg",
+    "upstreamRef": "data.target-goal@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "circle-1",
+            "kind": "circle",
+            "cx": 12,
+            "cy": 12,
+            "r": 10
+          },
+          {
+            "id": "circle-2",
+            "kind": "circle",
+            "cx": 12,
+            "cy": 12,
+            "r": 6
+          },
+          {
+            "id": "circle-3",
+            "kind": "circle",
+            "cx": 12,
+            "cy": 12,
+            "r": 2
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:d0a7391660dd516d1dee03f2e1b5b814ce3cc42a4bc53030d1f1f89f925ef580",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:39.087Z"
+  }
+}

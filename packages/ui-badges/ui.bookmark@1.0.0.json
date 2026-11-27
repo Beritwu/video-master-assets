@@ -1,0 +1,69 @@
+{
+  "pin": {
+    "id": "ui.bookmark",
+    "version": "1.0.0",
+    "digest": "sha256:aa10846e8d8ee0a358e3318aa2e17ec464126c406ebda5dcd6ccc0208d2f401f"
+  },
+  "kind": "recipe",
+  "title": "Bookmark",
+  "description": "Bookmark ribbon for saved and featured items.",
+  "tags": [
+    "ui",
+    "badge",
+    "bookmark",
+    "save"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/bookmark.svg",
+    "upstreamRef": "ui.bookmark@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ui-badges",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:aa10846e8d8ee0a358e3318aa2e17ec464126c406ebda5dcd6ccc0208d2f401f",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:44.863Z"
+  }
+}

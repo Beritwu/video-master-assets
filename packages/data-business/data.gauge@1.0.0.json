@@ -1,0 +1,74 @@
+{
+  "pin": {
+    "id": "data.gauge",
+    "version": "1.0.0",
+    "digest": "sha256:8205e2f2e1fb0387cb0abe37d86ec615c1d84fbfefe035a317b21ee0fb1286e5"
+  },
+  "kind": "recipe",
+  "title": "Gauge",
+  "description": "Speedometer gauge for performance and capacity.",
+  "tags": [
+    "data",
+    "gauge",
+    "performance",
+    "dashboard"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/gauge.svg",
+    "upstreamRef": "data.gauge@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "m12 14 4-4"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M3.34 19a10 10 0 1 1 17.32 0"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:8205e2f2e1fb0387cb0abe37d86ec615c1d84fbfefe035a317b21ee0fb1286e5",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:39.737Z"
+  }
+}

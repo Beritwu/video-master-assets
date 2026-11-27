@@ -1,0 +1,69 @@
+{
+  "pin": {
+    "id": "ui.tabler-badge",
+    "version": "1.0.0",
+    "digest": "sha256:ff3b45609a0e23d4101ef293554f4e5f42d4304910aa39cb882359ad4ffaef21"
+  },
+  "kind": "recipe",
+  "title": "Tabler Badge",
+  "description": "Outline badge emblem for labels and tiers.",
+  "tags": [
+    "ui",
+    "badge",
+    "emblem",
+    "label"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/badge.svg",
+    "upstreamRef": "ui.tabler-badge@1.0.0",
+    "license": "MIT",
+    "attribution": "Tabler Icons contributors, MIT License - https://github.com/tabler/tabler-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M17 17v-13l-5 3l-5 -3v13l5 3l5 -3"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ui-badges",
+      "motionPreset": "pulse",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:ff3b45609a0e23d4101ef293554f4e5f42d4304910aa39cb882359ad4ffaef21",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:45.291Z"
+  }
+}

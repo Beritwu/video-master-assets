@@ -1,0 +1,74 @@
+{
+  "pin": {
+    "id": "tech.terminal-shell",
+    "version": "1.0.0",
+    "digest": "sha256:956b00b0b465a0833f3c0efc4226dc4fe84e107aacd5cc94e9d399a87b54a27e"
+  },
+  "kind": "recipe",
+  "title": "Terminal Shell",
+  "description": "Command-line terminal for developer and DevOps scenes.",
+  "tags": [
+    "tech",
+    "terminal",
+    "cli",
+    "devops"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/terminal.svg",
+    "upstreamRef": "tech.terminal-shell@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M12 19h8"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "m4 17 6-6-6-6"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "tech-architecture",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:956b00b0b465a0833f3c0efc4226dc4fe84e107aacd5cc94e9d399a87b54a27e",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:34.947Z"
+  }
+}

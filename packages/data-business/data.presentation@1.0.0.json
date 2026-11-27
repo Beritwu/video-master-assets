@@ -1,0 +1,79 @@
+{
+  "pin": {
+    "id": "data.presentation",
+    "version": "1.0.0",
+    "digest": "sha256:1d3e1f5b159b023979ec95b21261049e4fd14298d04818bd880b78544d5045e0"
+  },
+  "kind": "recipe",
+  "title": "Presentation",
+  "description": "Presentation board for reports and business decks.",
+  "tags": [
+    "data",
+    "presentation",
+    "report",
+    "meeting"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/presentation.svg",
+    "upstreamRef": "data.presentation@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M2 3h20"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "m7 21 5-5 5 5"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:1d3e1f5b159b023979ec95b21261049e4fd14298d04818bd880b78544d5045e0",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:39.954Z"
+  }
+}

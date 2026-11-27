@@ -1,0 +1,84 @@
+{
+  "pin": {
+    "id": "tech.server-rack",
+    "version": "1.0.0",
+    "digest": "sha256:6b459f383f5718006b5847d9479a04c7255e8c43b6902e27b409548db1bf2fe2"
+  },
+  "kind": "recipe",
+  "title": "Server Rack",
+  "description": "Server stack icon for datacenter and hosting diagrams.",
+  "tags": [
+    "tech",
+    "server",
+    "datacenter",
+    "hosting"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/server.svg",
+    "upstreamRef": "tech.server-rack@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "x": 2,
+            "y": 2,
+            "width": 20,
+            "height": 8,
+            "rx": 2,
+            "ry": 2
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 2,
+            "y": 14,
+            "width": 20,
+            "height": 8,
+            "rx": 2,
+            "ry": 2
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "tech-architecture",
+      "motionPreset": "pulse",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:6b459f383f5718006b5847d9479a04c7255e8c43b6902e27b409548db1bf2fe2",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:35.161Z"
+  }
+}

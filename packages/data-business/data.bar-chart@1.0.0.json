@@ -1,0 +1,84 @@
+{
+  "pin": {
+    "id": "data.bar-chart",
+    "version": "1.0.0",
+    "digest": "sha256:de1d06f0a67e45c036e52d966a7ffa2fb96d1bebdb5ced23821d97952353e93f"
+  },
+  "kind": "recipe",
+  "title": "Bar Chart",
+  "description": "Vertical bar chart for comparison and KPI scenes.",
+  "tags": [
+    "data",
+    "chart",
+    "bar",
+    "analytics"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-bar.svg",
+    "upstreamRef": "data.bar-chart@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M3 3v16a2 2 0 0 0 2 2h16"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M7 16h8"
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M7 11h12"
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M7 6h3"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:de1d06f0a67e45c036e52d966a7ffa2fb96d1bebdb5ced23821d97952353e93f",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:36.894Z"
+  }
+}

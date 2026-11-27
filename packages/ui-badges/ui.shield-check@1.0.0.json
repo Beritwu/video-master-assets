@@ -1,0 +1,74 @@
+{
+  "pin": {
+    "id": "ui.shield-check",
+    "version": "1.0.0",
+    "digest": "sha256:fb5a26b9cebb00661561f08fc9fad34dbdda76ef20266a5f1161b1593c7671a9"
+  },
+  "kind": "recipe",
+  "title": "Shield Check",
+  "description": "Security shield with check for trust badges.",
+  "tags": [
+    "ui",
+    "badge",
+    "security",
+    "trust"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/shield-check.svg",
+    "upstreamRef": "ui.shield-check@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "m9 12 2 2 4-4"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ui-badges",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:fb5a26b9cebb00661561f08fc9fad34dbdda76ef20266a5f1161b1593c7671a9",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:42.733Z"
+  }
+}

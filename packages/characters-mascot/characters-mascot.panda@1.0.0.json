@@ -1,0 +1,148 @@
+{
+  "pin": {
+    "id": "characters-mascot.panda",
+    "version": "1.0.0",
+    "digest": "sha256:80466aaa2d26baa1daf721323cefa988e9d20de9d2ea63d326d1dba01c17688a"
+  },
+  "kind": "recipe",
+  "title": "Panda",
+  "description": "Cute panda mascot for friendly explainer videos.",
+  "tags": [
+    "characters",
+    "mascot",
+    "panda",
+    "animal"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f43c.svg",
+    "upstreamRef": "characters-mascot.panda@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "circle-1",
+            "kind": "circle",
+            "cx": 7,
+            "cy": 6,
+            "r": 6,
+            "fill": "#272B2B"
+          },
+          {
+            "id": "circle-2",
+            "kind": "circle",
+            "cx": 29,
+            "cy": 6,
+            "r": 6,
+            "fill": "#272B2B"
+          },
+          {
+            "id": "circle-3",
+            "kind": "circle",
+            "cx": 7,
+            "cy": 6,
+            "r": 4,
+            "fill": "#66757F"
+          },
+          {
+            "id": "circle-4",
+            "kind": "circle",
+            "cx": 29,
+            "cy": 6,
+            "r": 4,
+            "fill": "#66757F"
+          },
+          {
+            "id": "path-5",
+            "kind": "path",
+            "d": "M35 22c0 7-6.375 12-17 12S1 29 1 22C1 22 2.308 0 18 0s17 22 17 22z",
+            "fill": "#EEE"
+          },
+          {
+            "id": "circle-6",
+            "kind": "circle",
+            "cx": 18,
+            "cy": 30,
+            "r": 6,
+            "fill": "#CCD6DD"
+          },
+          {
+            "id": "circle-7",
+            "kind": "circle",
+            "cx": 18,
+            "cy": 30,
+            "r": 4,
+            "fill": "#DD2E44"
+          },
+          {
+            "id": "path-8",
+            "kind": "path",
+            "d": "M20.709 12.654C25.163 9.878 32 17 26.952 22.67 23.463 26.591 20 25 20 25s-2.636-10.26.709-12.346zm-5.442.011C10.813 9.888 3.976 17.01 9.023 22.681c3.49 3.92 6.953 2.329 6.953 2.329s2.636-10.26-.709-12.345z",
+            "fill": "#272B2B"
+          },
+          {
+            "id": "path-9",
+            "kind": "path",
+            "d": "M11 17s0-2 2-2 2 2 2 2v2s0 2-2 2-2-2-2-2v-2z",
+            "fill": "#66757F"
+          },
+          {
+            "id": "path-10",
+            "kind": "path",
+            "d": "M18 20S7 23.687 7 27s2.687 6 6 6c2.088 0 3.925-1.067 5-2.685C19.074 31.933 20.912 33 23 33c3.313 0 6-2.687 6-6s-11-7-11-7z",
+            "fill": "#FFF"
+          },
+          {
+            "id": "path-11",
+            "kind": "path",
+            "d": "M21 17s0-2 2-2 2 2 2 2v2s0 2-2 2-2-2-2-2v-2z",
+            "fill": "#66757F"
+          },
+          {
+            "id": "path-12",
+            "kind": "path",
+            "d": "M13.125 25c-1.624 1 3.25 4 4.875 4s6.499-3 4.874-4-8.124-1-9.749 0z",
+            "fill": "#272B2B"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "characters-mascot",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:80466aaa2d26baa1daf721323cefa988e9d20de9d2ea63d326d1dba01c17688a",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:33.006Z"
+  }
+}

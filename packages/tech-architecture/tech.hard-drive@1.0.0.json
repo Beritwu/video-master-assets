@@ -1,0 +1,84 @@
+{
+  "pin": {
+    "id": "tech.hard-drive",
+    "version": "1.0.0",
+    "digest": "sha256:745bc9dc7245cd901073890c08f4c09e8cee47ba6f217baf9e61f821d636e4df"
+  },
+  "kind": "recipe",
+  "title": "Hard Drive",
+  "description": "Disk drive icon for storage and backup topics.",
+  "tags": [
+    "tech",
+    "storage",
+    "disk",
+    "backup"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/hard-drive.svg",
+    "upstreamRef": "tech.hard-drive@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M10 16h.01"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M21.946 12.013H2.054"
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M6 16h.01"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "tech-architecture",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:745bc9dc7245cd901073890c08f4c09e8cee47ba6f217baf9e61f821d636e4df",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:36.237Z"
+  }
+}

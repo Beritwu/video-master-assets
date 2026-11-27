@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "storybook.theater-masks",
+    "category": "storybook",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Theater Masks",
+    "description": "Comedy and tragedy masks for drama and performance scenes.",
+    "tags": [
+      "storybook",
+      "drama",
+      "theater",
+      "curtain"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f3ad.svg",
+    "motion": "float"
+  },
+  {
+    "id": "storybook.circus-tent",
+    "category": "storybook",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Circus Tent",
+    "description": "Big-top circus tent scene for playful storytelling.",
+    "tags": [
+      "storybook",
+      "circus",
+      "carnival",
+      "tent"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f3aa.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "storybook.mage",
+    "category": "storybook",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Mage",
+    "description": "Robed mage character for fantasy storybook scenes.",
+    "tags": [
+      "storybook",
+      "fantasy",
+      "wizard",
+      "magic"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f9d9.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "storybook.dragon",
+    "category": "storybook",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Dragon",
+    "description": "Friendly dragon for myth and adventure stories.",
+    "tags": [
+      "storybook",
+      "fantasy",
+      "dragon",
+      "myth"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f409.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "storybook.crystal-ball",
+    "category": "storybook",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Crystal Ball",
+    "description": "Glowing crystal ball for mystery and fortune-telling.",
+    "tags": [
+      "storybook",
+      "magic",
+      "mystery",
+      "prophecy"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f52e.svg",
+    "motion": "float"
+  },
+  {
+    "id": "storybook.castle",
+    "category": "storybook",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Castle",
+    "description": "Fairytale castle for kingdom and adventure scenes.",
+    "tags": [
+      "storybook",
+      "fairytale",
+      "castle",
+      "kingdom"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f3f0.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "storybook.fairy",
+    "category": "storybook",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Fairy",
+    "description": "Winged fairy for enchanted storybook moments.",
+    "tags": [
+      "storybook",
+      "fairy",
+      "magic",
+      "enchanted"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f9da.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "storybook.story-books",
+    "category": "storybook",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Story Books",
+    "description": "Stack of colorful books for reading and narrative scenes.",
+    "tags": [
+      "storybook",
+      "books",
+      "reading",
+      "library"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f4da.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "characters-mascot.twemoji-fox",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Red Fox",
+    "description": "Bright orange fox mascot for friendly character scenes.",
+    "tags": [
+      "characters",
+      "mascot",
+      "fox",
+      "animal"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f98a.svg",
+    "motion": "float"
+  },
+  {
+    "id": "characters-mascot.unicorn",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Unicorn",
+    "description": "Magical unicorn mascot with a rainbow horn.",
+    "tags": [
+      "characters",
+      "mascot",
+      "unicorn",
+      "fantasy"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f984.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "characters-mascot.t-rex",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "T-Rex",
+    "description": "Playful Tyrannosaurus rex mascot character.",
+    "tags": [
+      "characters",
+      "mascot",
+      "dinosaur",
+      "t-rex"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f996.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "characters-mascot.panda",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Panda",
+    "description": "Cute panda mascot for friendly explainer videos.",
+    "tags": [
+      "characters",
+      "mascot",
+      "panda",
+      "animal"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f43c.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "characters-mascot.penguin",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Penguin",
+    "description": "Cheerful penguin mascot character.",
+    "tags": [
+      "characters",
+      "mascot",
+      "penguin",
+      "animal"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f427.svg",
+    "motion": "float"
+  },
+  {
+    "id": "characters-mascot.alien",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Alien",
+    "description": "Friendly alien mascot for sci-fi and tech stories.",
+    "tags": [
+      "characters",
+      "mascot",
+      "alien",
+      "sci-fi"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f47e.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "characters-mascot.fluent-fox",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Fluent Fox",
+    "description": "Fluent-styled fox mascot with soft flat shading.",
+    "tags": [
+      "characters",
+      "mascot",
+      "fox",
+      "fluent"
+    ],
+    "license": "MIT",
+    "attribution": "Microsoft Fluent UI Emoji, MIT License - https://github.com/microsoft/fluentui-emoji",
+    "sourceUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Fox/Flat/fox_flat.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "characters-mascot.fluent-robot",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Fluent Robot",
+    "description": "Friendly robot mascot built from clean flat shapes.",
+    "tags": [
+      "characters",
+      "mascot",
+      "robot",
+      "ai"
+    ],
+    "license": "MIT",
+    "attribution": "Microsoft Fluent UI Emoji, MIT License - https://github.com/microsoft/fluentui-emoji",
+    "sourceUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/Flat/robot_flat.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "characters-mascot.fluent-owl",
+    "category": "characters-mascot",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Fluent Owl",
+    "description": "Wise owl mascot for learning and knowledge scenes.",
+    "tags": [
+      "characters",
+      "mascot",
+      "owl",
+      "wisdom"
+    ],
+    "license": "MIT",
+    "attribution": "Microsoft Fluent UI Emoji, MIT License - https://github.com/microsoft/fluentui-emoji",
+    "sourceUrl": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Owl/Flat/owl_flat.svg",
+    "motion": "float"
+  },
+  {
+    "id": "tech.cpu-core",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "CPU Core",
+    "description": "Processor chip icon for compute and hardware architecture.",
+    "tags": [
+      "tech",
+      "cpu",
+      "hardware",
+      "compute"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/cpu.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "tech.database-cluster",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Database Cluster",
+    "description": "Stacked database cylinders for storage and persistence.",
+    "tags": [
+      "tech",
+      "database",
+      "storage",
+      "backend"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/database.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "tech.cloud-network",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Cloud Network",
+    "description": "Cloud shape for cloud computing and hosted services.",
+    "tags": [
+      "tech",
+      "cloud",
+      "infrastructure",
+      "saas"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/cloud.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "tech.terminal-shell",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Terminal Shell",
+    "description": "Command-line terminal for developer and DevOps scenes.",
+    "tags": [
+      "tech",
+      "terminal",
+      "cli",
+      "devops"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/terminal.svg",
+    "motion": "float"
+  },
+  {
+    "id": "tech.server-rack",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Server Rack",
+    "description": "Server stack icon for datacenter and hosting diagrams.",
+    "tags": [
+      "tech",
+      "server",
+      "datacenter",
+      "hosting"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/server.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "tech.network-topology",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Network Topology",
+    "description": "Node graph representing connected network topology.",
+    "tags": [
+      "tech",
+      "network",
+      "graph",
+      "connectivity"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/network.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "tech.git-branch",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Git Branch",
+    "description": "Version-control branch icon for source and workflows.",
+    "tags": [
+      "tech",
+      "git",
+      "version-control",
+      "branch"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/git-branch.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "tech.workflow-pipeline",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Workflow Pipeline",
+    "description": "Workflow boxes for CI/CD and pipeline diagrams.",
+    "tags": [
+      "tech",
+      "workflow",
+      "pipeline",
+      "automation"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/workflow.svg",
+    "motion": "float"
+  },
+  {
+    "id": "tech.layers-stack",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Layers Stack",
+    "description": "Layered stack for architecture and abstraction tiers.",
+    "tags": [
+      "tech",
+      "layers",
+      "stack",
+      "architecture"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/layers.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "tech.hard-drive",
+    "category": "tech-architecture",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Hard Drive",
+    "description": "Disk drive icon for storage and backup topics.",
+    "tags": [
+      "tech",
+      "storage",
+      "disk",
+      "backup"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/hard-drive.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "data.bar-chart",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Bar Chart",
+    "description": "Vertical bar chart for comparison and KPI scenes.",
+    "tags": [
+      "data",
+      "chart",
+      "bar",
+      "analytics"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-bar.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "data.trending-up",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Trending Up",
+    "description": "Upward trend arrow for growth and performance.",
+    "tags": [
+      "data",
+      "trend",
+      "growth",
+      "metrics"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/trending-up.svg",
+    "motion": "float"
+  },
+  {
+    "id": "data.pie-chart",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Pie Chart",
+    "description": "Pie chart for share and composition breakdowns.",
+    "tags": [
+      "data",
+      "chart",
+      "pie",
+      "share"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-pie.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "data.line-chart",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Line Chart",
+    "description": "Line chart for time-series and trend storytelling.",
+    "tags": [
+      "data",
+      "chart",
+      "line",
+      "time-series"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-line.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "data.wallet",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Wallet",
+    "description": "Wallet icon for finance, budget, and payments.",
+    "tags": [
+      "data",
+      "finance",
+      "wallet",
+      "budget"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/wallet.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "data.credit-card",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Credit Card",
+    "description": "Payment card icon for checkout and billing scenes.",
+    "tags": [
+      "data",
+      "payment",
+      "card",
+      "billing"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/credit-card.svg",
+    "motion": "float"
+  },
+  {
+    "id": "data.briefcase",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Briefcase",
+    "description": "Business briefcase for corporate and career topics.",
+    "tags": [
+      "data",
+      "business",
+      "career",
+      "corporate"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/briefcase.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "data.target-goal",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Target Goal",
+    "description": "Target with bullseye for goals and objectives.",
+    "tags": [
+      "data",
+      "goal",
+      "target",
+      "strategy"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/target.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "data.gauge",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Gauge",
+    "description": "Speedometer gauge for performance and capacity.",
+    "tags": [
+      "data",
+      "gauge",
+      "performance",
+      "dashboard"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/gauge.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "data.presentation",
+    "category": "data-business",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Presentation",
+    "description": "Presentation board for reports and business decks.",
+    "tags": [
+      "data",
+      "presentation",
+      "report",
+      "meeting"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/presentation.svg",
+    "motion": "float"
+  },
+  {
+    "id": "nature.evergreen-tree",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Evergreen Tree",
+    "description": "Evergreen conifer for forests and environmental scenes.",
+    "tags": [
+      "nature",
+      "tree",
+      "forest",
+      "environment"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f332.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "nature.rainbow",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Rainbow",
+    "description": "Colorful rainbow arc for hope and weather scenes.",
+    "tags": [
+      "nature",
+      "rainbow",
+      "weather",
+      "colorful"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f308.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "nature.crescent-moon",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Crescent Moon",
+    "description": "Crescent moon for night skies and calm moods.",
+    "tags": [
+      "nature",
+      "moon",
+      "night",
+      "sky"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f319.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "nature.globe",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Globe",
+    "description": "Earth globe for world, travel, and global topics.",
+    "tags": [
+      "nature",
+      "globe",
+      "earth",
+      "world"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f30d.svg",
+    "motion": "float"
+  },
+  {
+    "id": "nature.seedling",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Seedling",
+    "description": "Young sprout for growth, plants, and sustainability.",
+    "tags": [
+      "nature",
+      "plant",
+      "growth",
+      "sustainability"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f331.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "nature.cherry-blossom",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Cherry Blossom",
+    "description": "Pink cherry blossom for spring and beauty scenes.",
+    "tags": [
+      "nature",
+      "flower",
+      "spring",
+      "blossom"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f338.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "nature.cloud-rain",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Cloud with Rain",
+    "description": "Rain cloud for weather forecasts and storm scenes.",
+    "tags": [
+      "nature",
+      "rain",
+      "weather",
+      "cloud"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f327.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "nature.water-wave",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Water Wave",
+    "description": "Ocean wave for sea, surf, and flow visuals.",
+    "tags": [
+      "nature",
+      "water",
+      "ocean",
+      "wave"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f30a.svg",
+    "motion": "float"
+  },
+  {
+    "id": "nature.sun",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Sun",
+    "description": "Bright sun for daytime and energy scenes.",
+    "tags": [
+      "nature",
+      "sun",
+      "weather",
+      "day"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/2600.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "nature.snowflake",
+    "category": "nature-weather",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Snowflake",
+    "description": "Snowflake for winter, cold, and holiday scenes.",
+    "tags": [
+      "nature",
+      "snow",
+      "winter",
+      "cold"
+    ],
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji",
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/2744.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "ui.shield-check",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Shield Check",
+    "description": "Security shield with check for trust badges.",
+    "tags": [
+      "ui",
+      "badge",
+      "security",
+      "trust"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/shield-check.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "ui.badge-check",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Badge Check",
+    "description": "Verified check badge for certification callouts.",
+    "tags": [
+      "ui",
+      "badge",
+      "verified",
+      "certified"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/badge-check.svg",
+    "motion": "float"
+  },
+  {
+    "id": "ui.award",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Award",
+    "description": "Award ribbon for achievements and recognition.",
+    "tags": [
+      "ui",
+      "badge",
+      "award",
+      "achievement"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/award.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "ui.star",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Star",
+    "description": "Star icon for ratings and favorites.",
+    "tags": [
+      "ui",
+      "badge",
+      "star",
+      "rating"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/star.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "ui.circle-check",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Circle Check",
+    "description": "Circular check mark for success states.",
+    "tags": [
+      "ui",
+      "badge",
+      "success",
+      "check"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/circle-check.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "ui.sparkles",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Sparkles",
+    "description": "Sparkle marks for new, AI, and highlight moments.",
+    "tags": [
+      "ui",
+      "badge",
+      "sparkle",
+      "highlight"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/sparkles.svg",
+    "motion": "float"
+  },
+  {
+    "id": "ui.zap",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Zap",
+    "description": "Lightning bolt for speed and energy callouts.",
+    "tags": [
+      "ui",
+      "badge",
+      "energy",
+      "speed"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/zap.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "ui.heart",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Heart",
+    "description": "Heart icon for likes, favorites, and health.",
+    "tags": [
+      "ui",
+      "badge",
+      "heart",
+      "like"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/heart.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "ui.bookmark",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Bookmark",
+    "description": "Bookmark ribbon for saved and featured items.",
+    "tags": [
+      "ui",
+      "badge",
+      "bookmark",
+      "save"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/bookmark.svg",
+    "motion": "breathe"
+  },
+  {
+    "id": "ui.bell",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Bell",
+    "description": "Notification bell for alerts and updates.",
+    "tags": [
+      "ui",
+      "badge",
+      "notification",
+      "alert"
+    ],
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide",
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/bell.svg",
+    "motion": "float"
+  },
+  {
+    "id": "ui.tabler-badge",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Tabler Badge",
+    "description": "Outline badge emblem for labels and tiers.",
+    "tags": [
+      "ui",
+      "badge",
+      "emblem",
+      "label"
+    ],
+    "license": "MIT",
+    "attribution": "Tabler Icons contributors, MIT License - https://github.com/tabler/tabler-icons",
+    "sourceUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/badge.svg",
+    "motion": "pulse"
+  },
+  {
+    "id": "ui.tabler-rosette",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Tabler Rosette",
+    "description": "Rosette award badge for quality and rank.",
+    "tags": [
+      "ui",
+      "badge",
+      "rosette",
+      "award"
+    ],
+    "license": "MIT",
+    "attribution": "Tabler Icons contributors, MIT License - https://github.com/tabler/tabler-icons",
+    "sourceUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/rosette.svg",
+    "motion": "sway"
+  },
+  {
+    "id": "ui.tabler-medal",
+    "category": "ui-badges",
+    "version": "1.0.0",
+    "kind": "recipe",
+    "title": "Tabler Medal",
+    "description": "Medal icon for winners and top rankings.",
+    "tags": [
+      "ui",
+      "badge",
+      "medal",
+      "ranking"
+    ],
+    "license": "MIT",
+    "attribution": "Tabler Icons contributors, MIT License - https://github.com/tabler/tabler-icons",
+    "sourceUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/medal.svg",
+    "motion": "breathe"
+  }
+]

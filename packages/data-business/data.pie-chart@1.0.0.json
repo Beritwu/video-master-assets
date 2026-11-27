@@ -1,0 +1,74 @@
+{
+  "pin": {
+    "id": "data.pie-chart",
+    "version": "1.0.0",
+    "digest": "sha256:7f4ead18d5f79e1af0595d2d8755ffc4cf28eec1edaf3258dde22f161cffe0bf"
+  },
+  "kind": "recipe",
+  "title": "Pie Chart",
+  "description": "Pie chart for share and composition breakdowns.",
+  "tags": [
+    "data",
+    "chart",
+    "pie",
+    "share"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-pie.svg",
+    "upstreamRef": "data.pie-chart@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M21.21 15.89A10 10 0 1 1 8 2.83"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "pulse",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:7f4ead18d5f79e1af0595d2d8755ffc4cf28eec1edaf3258dde22f161cffe0bf",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:37.336Z"
+  }
+}

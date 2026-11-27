@@ -1,0 +1,101 @@
+{
+  "pin": {
+    "id": "tech.network-topology",
+    "version": "1.0.0",
+    "digest": "sha256:2b254bf8b08ec74e40e52f48e4c8cf2c82a32d58f14eae975a89bd30e573b88a"
+  },
+  "kind": "recipe",
+  "title": "Network Topology",
+  "description": "Node graph representing connected network topology.",
+  "tags": [
+    "tech",
+    "network",
+    "graph",
+    "connectivity"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/network.svg",
+    "upstreamRef": "tech.network-topology@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "x": 16,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "rx": 1
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 2,
+            "y": 16,
+            "width": 6,
+            "height": 6,
+            "rx": 1
+          },
+          {
+            "id": "rect-3",
+            "kind": "rect",
+            "x": 9,
+            "y": 2,
+            "width": 6,
+            "height": 6,
+            "rx": 1
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"
+          },
+          {
+            "id": "path-5",
+            "kind": "path",
+            "d": "M12 12V8"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "tech-architecture",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:2b254bf8b08ec74e40e52f48e4c8cf2c82a32d58f14eae975a89bd30e573b88a",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:35.375Z"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "pin": {
+    "id": "ui.badge-check",
+    "version": "1.0.0",
+    "digest": "sha256:634efa3862852425ff5c5e8ed6afce732b24a296009f3246454f08ec97ec019a"
+  },
+  "kind": "recipe",
+  "title": "Badge Check",
+  "description": "Verified check badge for certification callouts.",
+  "tags": [
+    "ui",
+    "badge",
+    "verified",
+    "certified"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/badge-check.svg",
+    "upstreamRef": "ui.badge-check@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "m16 9-5.5 5.5L8 12"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ui-badges",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:634efa3862852425ff5c5e8ed6afce732b24a296009f3246454f08ec97ec019a",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:43.385Z"
+  }
+}

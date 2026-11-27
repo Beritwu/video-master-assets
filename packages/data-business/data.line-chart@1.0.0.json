@@ -1,0 +1,74 @@
+{
+  "pin": {
+    "id": "data.line-chart",
+    "version": "1.0.0",
+    "digest": "sha256:9edbcf3546947c4ddc4fb9963017044156fc0ecd26422e32552b204810964a33"
+  },
+  "kind": "recipe",
+  "title": "Line Chart",
+  "description": "Line chart for time-series and trend storytelling.",
+  "tags": [
+    "data",
+    "chart",
+    "line",
+    "time-series"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-line.svg",
+    "upstreamRef": "data.line-chart@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M3 3v16a2 2 0 0 0 2 2h16"
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "m19 9-5 5-4-4-3 3"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:9edbcf3546947c4ddc4fb9963017044156fc0ecd26422e32552b204810964a33",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:37.550Z"
+  }
+}

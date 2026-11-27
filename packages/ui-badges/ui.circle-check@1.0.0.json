@@ -1,0 +1,76 @@
+{
+  "pin": {
+    "id": "ui.circle-check",
+    "version": "1.0.0",
+    "digest": "sha256:c4bc88265411a91d2631e65e7f53c74dca5beacbb1c5a233ba5c1574a54cf39a"
+  },
+  "kind": "recipe",
+  "title": "Circle Check",
+  "description": "Circular check mark for success states.",
+  "tags": [
+    "ui",
+    "badge",
+    "success",
+    "check"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/circle-check.svg",
+    "upstreamRef": "ui.circle-check@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons contributors, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "circle-1",
+            "kind": "circle",
+            "cx": 12,
+            "cy": 12,
+            "r": 10
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "m16 9-5.5 5.5L8 12"
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ui-badges",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:c4bc88265411a91d2631e65e7f53c74dca5beacbb1c5a233ba5c1574a54cf39a",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T14:52:44.022Z"
+  }
+}
