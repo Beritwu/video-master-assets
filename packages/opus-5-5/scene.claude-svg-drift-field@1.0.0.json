@@ -1,0 +1,241 @@
+{
+  "pin": {
+    "id": "scene.claude-svg-drift-field",
+    "version": "1.0.0",
+    "digest": "sha256:dc8b3a3e8f9ca504112f0223d6549c3cea39012771e6f29a7632058fda97f5f6"
+  },
+  "kind": "recipe",
+  "title": "Drifting accent field",
+  "description": "A dark canvas with a slowly parallax-drifting backdrop and seven small accent squares each floating on its own rhythm.",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "opus-5-5",
+    "claude-opus-5.5",
+    "scene"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/ChanMeng666/chanmeng-svg-animation-studio/main/tests/snapshot/__snapshots__/drift-field.svg",
+    "upstreamRef": "ChanMeng666/chanmeng-svg-animation-studio@main/tests/snapshot/__snapshots__/drift-field.svg",
+    "license": "MIT",
+    "attribution": "ChanMeng666/chanmeng-svg-animation-studio (MIT) — Claude SVG Animation Studio, Claude Code-driven animated SVG components/banners/cards"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 240,
+        "viewBoxHeight": 120,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "g-1",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-2",
+                "kind": "rect",
+                "x": -10,
+                "y": 0,
+                "width": 260,
+                "height": 120,
+                "fill": "#0E1116",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 1,
+                    "periodFrames": 96,
+                    "phase": 1.502,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1,
+                    "periodFrames": 120,
+                    "phase": 1.812,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 1.192,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-3",
+            "kind": "rect",
+            "x": 28,
+            "y": 24,
+            "width": 8,
+            "height": 8,
+            "fill": "#58A6FF",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 1.892,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-4",
+            "kind": "rect",
+            "x": 92,
+            "y": 76,
+            "width": 8,
+            "height": 8,
+            "fill": "#BC8CFF",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 2.592,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-5",
+            "kind": "rect",
+            "x": 150,
+            "y": 30,
+            "width": 8,
+            "height": 8,
+            "fill": "#3FB950",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 3.292,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-6",
+            "kind": "rect",
+            "x": 200,
+            "y": 84,
+            "width": 8,
+            "height": 8,
+            "fill": "#58A6FF",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 3.992,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-7",
+            "kind": "rect",
+            "x": 64,
+            "y": 52,
+            "width": 8,
+            "height": 8,
+            "fill": "#BC8CFF",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 4.692,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-8",
+            "kind": "rect",
+            "x": 176,
+            "y": 58,
+            "width": 8,
+            "height": 8,
+            "fill": "#3FB950",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 5.392,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-9",
+            "kind": "rect",
+            "x": 116,
+            "y": 18,
+            "width": 8,
+            "height": 8,
+            "fill": "#58A6FF",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 6.092,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "opus-5-5",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamRepo": "ChanMeng666/chanmeng-svg-animation-studio",
+      "upstreamPath": "tests/snapshot/__snapshots__/drift-field.svg",
+      "upstreamType": "scene",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 9,
+      "nodeCount": 9
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:dc8b3a3e8f9ca504112f0223d6549c3cea39012771e6f29a7632058fda97f5f6",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.682Z"
+  }
+}

@@ -1,0 +1,595 @@
+{
+  "pin": {
+    "id": "scene.claude-svg-brand-cover",
+    "version": "1.0.0",
+    "digest": "sha256:09f4027ef754591379968cbb4146e348aaabc92daac4846a0972f6428bfb00b4"
+  },
+  "kind": "recipe",
+  "title": "Your Name — animated brand cover",
+  "description": "Animated brand cover for Your Name: « Subtraction for life, addition for thought. » A dot-grid canvas with drifting brand squares, a staggered headline reveal, a glare sweep across the name, a shimmering accent rule, and a dashed card holding a floating star mark with an orbiting accent dot.",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "opus-5-5",
+    "claude-opus-5.5",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/ChanMeng666/chanmeng-svg-animation-studio/main/tests/snapshot/__snapshots__/brand-cover.svg",
+    "upstreamRef": "ChanMeng666/chanmeng-svg-animation-studio@main/tests/snapshot/__snapshots__/brand-cover.svg",
+    "license": "MIT",
+    "attribution": "ChanMeng666/chanmeng-svg-animation-studio (MIT) — Claude SVG Animation Studio, Claude Code-driven animated SVG components/banners/cards"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1280,
+        "viewBoxHeight": 640,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "circle-1",
+            "kind": "circle",
+            "cx": 2,
+            "cy": 2,
+            "r": 1.6,
+            "fill": "#070607",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 0.545,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "text-2",
+            "kind": "text",
+            "x": 96,
+            "y": 300,
+            "text": "Your Name",
+            "fontSize": 120,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 1.245,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-3",
+            "kind": "rect",
+            "width": 1280,
+            "height": 640,
+            "fill": "#E2E2DF",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 1.945,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-4",
+            "kind": "rect",
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 640,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 2.645,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-5",
+            "kind": "rect",
+            "x": 300,
+            "y": 96,
+            "width": 12,
+            "height": 12,
+            "fill": "#FC5000",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 3.345,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-6",
+            "kind": "rect",
+            "x": 980,
+            "y": 92,
+            "width": 12,
+            "height": 12,
+            "fill": "#524AE9",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 4.045,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-7",
+            "kind": "rect",
+            "x": 170,
+            "y": 545,
+            "width": 12,
+            "height": 12,
+            "fill": "#F5F28E",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 4.745,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-8",
+            "kind": "rect",
+            "x": 705,
+            "y": 560,
+            "width": 12,
+            "height": 12,
+            "fill": "#FC5000",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 5.445,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-9",
+            "kind": "rect",
+            "x": 1085,
+            "y": 548,
+            "width": 12,
+            "height": 12,
+            "fill": "#524AE9",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 6.145,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-10",
+            "kind": "rect",
+            "x": 832,
+            "y": 250,
+            "width": 12,
+            "height": 12,
+            "fill": "#F5F28E",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 0.562,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-11",
+            "kind": "rect",
+            "x": 1232,
+            "y": 360,
+            "width": 12,
+            "height": 12,
+            "fill": "#FC5000",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 1.262,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-12",
+            "kind": "group",
+            "children": [
+              {
+                "id": "text-13",
+                "kind": "text",
+                "x": 96,
+                "y": 300,
+                "text": "Your Name",
+                "fontSize": 120,
+                "fill": "#070607",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.84,
+                    "periodFrames": 96,
+                    "phase": 0.855,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.92,
+                    "periodFrames": 120,
+                    "phase": 1.165,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 1.962,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-14",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-15",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "rect-16",
+                    "kind": "rect",
+                    "x": -40,
+                    "y": 188,
+                    "width": 70,
+                    "height": 130,
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 1.785,
+                        "base": 0
+                      }
+                    }
+                  }
+                ],
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.84,
+                    "periodFrames": 96,
+                    "phase": 0.855,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.92,
+                    "periodFrames": 120,
+                    "phase": 1.165,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 2.662,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-17",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-18",
+                "kind": "rect",
+                "x": 100,
+                "y": 322,
+                "width": 260,
+                "height": 12,
+                "rx": 2,
+                "fill": "#FC5000",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.84,
+                    "periodFrames": 96,
+                    "phase": 0.855,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.92,
+                    "periodFrames": 120,
+                    "phase": 1.165,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 3.362,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-19",
+            "kind": "group",
+            "children": [
+              {
+                "id": "text-20",
+                "kind": "text",
+                "x": 100,
+                "y": 392,
+                "text": "Subtraction for life, addition for thought.",
+                "fontSize": 34,
+                "fill": "#070607",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.84,
+                    "periodFrames": 96,
+                    "phase": 0.855,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.92,
+                    "periodFrames": 120,
+                    "phase": 1.165,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 4.062,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-21",
+            "kind": "group",
+            "children": [
+              {
+                "id": "text-22",
+                "kind": "text",
+                "x": 100,
+                "y": 438,
+                "text": "Designer · Engineer · Maker",
+                "fontSize": 24,
+                "fill": "#5B5B59",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.84,
+                    "periodFrames": 96,
+                    "phase": 0.855,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.92,
+                    "periodFrames": 120,
+                    "phase": 1.165,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 4.762,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-23",
+            "kind": "rect",
+            "x": 872,
+            "y": 150,
+            "width": 320,
+            "height": 340,
+            "rx": 40,
+            "fill": "#F7F6F2",
+            "stroke": "#070607",
+            "strokeWidth": 2,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 5.462,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-24",
+            "kind": "group",
+            "children": [
+              {
+                "id": "polygon-25",
+                "kind": "polygon",
+                "points": "1032.00,250.00 1048.00,292.29 1092.62,285.00 1064.00,320.00 1092.62,355.00 1048.00,347.71 1032.00,390.00 1016.00,347.71 971.38,355.00 1000.00,320.00 971.38,285.00 1016.00,292.29",
+                "fill": "#524AE9",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.84,
+                    "periodFrames": 96,
+                    "phase": 0.855,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.92,
+                    "periodFrames": 120,
+                    "phase": 1.165,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 6.162,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-26",
+            "kind": "group",
+            "children": [
+              {
+                "id": "circle-27",
+                "kind": "circle",
+                "cx": 1032,
+                "cy": 320,
+                "r": 11,
+                "fill": "#FC5000",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.84,
+                    "periodFrames": 96,
+                    "phase": 0.855,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.92,
+                    "periodFrames": 120,
+                    "phase": 1.165,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 0.579,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "polygon-28",
+            "kind": "polygon",
+            "points": "1150,184 1153.36,192.64 1162,196 1153.36,199.36 1150,208 1146.64,199.36 1138,196 1146.64,192.64",
+            "fill": "#F5F28E",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 6.4,
+                "periodFrames": 84,
+                "phase": 1.279,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "opus-5-5",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamRepo": "ChanMeng666/chanmeng-svg-animation-studio",
+      "upstreamPath": "tests/snapshot/__snapshots__/brand-cover.svg",
+      "upstreamType": "banner",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 28,
+      "nodeCount": 28
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:09f4027ef754591379968cbb4146e348aaabc92daac4846a0972f6428bfb00b4",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.677Z"
+  }
+}

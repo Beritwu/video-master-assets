@@ -1,0 +1,298 @@
+{
+  "pin": {
+    "id": "scene.fable-showcase-banner",
+    "version": "1.0.0",
+    "digest": "sha256:ffac4245264f07191d58a1da80049528431aedb5ff0fab6733dbc382f7857939"
+  },
+  "kind": "recipe",
+  "title": "Awesome Fable 5.2 — Banner",
+  "description": "Multi-layer banner SVG extracted from Awesome Fable 5.2 by fengyiqicoder/awesome-fable-5.2 (claude-fable-5.2).",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "fable-5-2",
+    "claude-fable-5.2",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/fengyiqicoder/awesome-fable-5.2/main/assets/banner.svg",
+    "upstreamRef": "fengyiqicoder/awesome-fable-5.2@main/assets/banner.svg",
+    "license": "CC0-1.0",
+    "attribution": "fengyiqicoder/awesome-fable-5.2 (CC0-1.0) — community index of Claude Fable 5.2 code-native work; banner artwork"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1640,
+        "viewBoxHeight": 420,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "width": 1640,
+            "height": 420,
+            "rx": 28,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 4.2,
+                "periodFrames": 84,
+                "phase": 0.722,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "fill": "#c96442",
+            "opacity": 0.9,
+            "children": [
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 1380,
+                "cy": 96,
+                "r": 10,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.92,
+                    "periodFrames": 96,
+                    "phase": 1.032,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.26,
+                    "periodFrames": 120,
+                    "phase": 1.342,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 1440,
+                "cy": 150,
+                "r": 6,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.92,
+                    "periodFrames": 96,
+                    "phase": 1.732,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.26,
+                    "periodFrames": 120,
+                    "phase": 2.042,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "circle-5",
+                "kind": "circle",
+                "cx": 1336,
+                "cy": 176,
+                "r": 4,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.92,
+                    "periodFrames": 96,
+                    "phase": 2.432,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.26,
+                    "periodFrames": 120,
+                    "phase": 2.742,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 1490,
+                "cy": 88,
+                "r": 4,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.92,
+                    "periodFrames": 96,
+                    "phase": 3.132,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.26,
+                    "periodFrames": 120,
+                    "phase": 3.442,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 1420,
+                "cy": 230,
+                "r": 14,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.92,
+                    "periodFrames": 96,
+                    "phase": 3.832,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.26,
+                    "periodFrames": 120,
+                    "phase": 4.142,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 1510,
+                "cy": 250,
+                "r": 5,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.92,
+                    "periodFrames": 96,
+                    "phase": 4.532,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.26,
+                    "periodFrames": 120,
+                    "phase": 4.842,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 4.2,
+                "periodFrames": 84,
+                "phase": 1.422,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "text-9",
+            "kind": "text",
+            "x": 96,
+            "y": 206,
+            "text": "Awesome Fable 5.2",
+            "fontSize": 112,
+            "fill": "#2b2118",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 4.2,
+                "periodFrames": 84,
+                "phase": 2.122,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "text-10",
+            "kind": "text",
+            "x": 100,
+            "y": 282,
+            "text": "Games, 3D worlds and web pages built with Claude Fable 5.2",
+            "fontSize": 36,
+            "fill": "#6b5a4a",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 4.2,
+                "periodFrames": 84,
+                "phase": 2.822,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "text-11",
+            "kind": "text",
+            "x": 100,
+            "y": 336,
+            "text": "Every link opened and checked · Every creator credited",
+            "fontSize": 28,
+            "fill": "#9a8672",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 4.2,
+                "periodFrames": 84,
+                "phase": 3.522,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "fable-5-2",
+      "modelOrigin": "claude-fable-5.2",
+      "upstreamRepo": "fengyiqicoder/awesome-fable-5.2",
+      "upstreamPath": "assets/banner.svg",
+      "upstreamType": "banner",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [],
+      "elementCount": 11,
+      "nodeCount": 11
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:ffac4245264f07191d58a1da80049528431aedb5ff0fab6733dbc382f7857939",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.644Z"
+  }
+}

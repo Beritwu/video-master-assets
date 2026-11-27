@@ -1,0 +1,562 @@
+{
+  "pin": {
+    "id": "scene.claude-svg-codex-jumping",
+    "version": "1.0.0",
+    "digest": "sha256:8265dc14a15341bb0734237fa25e0a9c31ffb20b1b0e25fc59c390736d98c675"
+  },
+  "kind": "character",
+  "title": "Codex character jumping",
+  "description": "Cloud-shaped Codex mascot with purple-cyan gradient body, squash-stretch jump, waving arms.",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "opus-5-5",
+    "claude-opus-5.5",
+    "character"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/ChanMeng666/chanmeng-svg-animation-studio/main/docs/preview/codex-jumping.svg",
+    "upstreamRef": "ChanMeng666/chanmeng-svg-animation-studio@main/docs/preview/codex-jumping.svg",
+    "license": "MIT",
+    "attribution": "ChanMeng666/chanmeng-svg-animation-studio (MIT) — Claude SVG Animation Studio, Claude Code-driven animated SVG components/banners/cards"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 140,
+        "viewBoxHeight": 170,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "circle-1",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 68,
+            "r": 56,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 0.722,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "circle-2",
+            "kind": "circle",
+            "cx": 192,
+            "cy": 100,
+            "r": 54,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 1.422,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "circle-3",
+            "kind": "circle",
+            "cx": 188,
+            "cy": 168,
+            "r": 54,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 2.122,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "circle-4",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 192,
+            "r": 54,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 2.822,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "circle-5",
+            "kind": "circle",
+            "cx": 68,
+            "cy": 168,
+            "r": 54,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 3.522,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "circle-6",
+            "kind": "circle",
+            "cx": 64,
+            "cy": 100,
+            "r": 54,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 4.222,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "circle-7",
+            "kind": "circle",
+            "cx": 128,
+            "cy": 130,
+            "r": 60,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 4.922,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "ellipse-8",
+            "kind": "ellipse",
+            "rx": 28,
+            "ry": 6,
+            "cx": 70,
+            "cy": 158,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 5.622,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-9",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-10",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-11",
+                    "kind": "group",
+                    "children": [
+                      {
+                        "id": "g-12",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "rect-13",
+                            "kind": "rect",
+                            "x": 0,
+                            "y": 0,
+                            "width": 256,
+                            "height": 256,
+                            "animate": {
+                              "ty": {
+                                "wave": "cos",
+                                "amp": 1.5,
+                                "periodFrames": 108,
+                                "phase": 1.962,
+                                "base": 0
+                              }
+                            }
+                          }
+                        ],
+                        "animate": {
+                          "ty": {
+                            "wave": "cos",
+                            "amp": 1.5,
+                            "periodFrames": 108,
+                            "phase": 1.962,
+                            "base": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "rect-14",
+                        "kind": "rect",
+                        "x": 24,
+                        "y": 26,
+                        "width": 22,
+                        "height": 12,
+                        "rx": 3,
+                        "fill": "#C4B5FD",
+                        "opacity": 0.2,
+                        "animate": {}
+                      },
+                      {
+                        "id": "rect-15",
+                        "kind": "rect",
+                        "x": 27,
+                        "y": 29,
+                        "width": 12,
+                        "height": 6,
+                        "rx": 2,
+                        "fill": "#DDD6FE",
+                        "opacity": 0.15,
+                        "animate": {}
+                      },
+                      {
+                        "id": "rect-16",
+                        "kind": "rect",
+                        "x": 38,
+                        "y": 58,
+                        "width": 14,
+                        "height": 20,
+                        "rx": 4,
+                        "stroke": "#4C1D95",
+                        "strokeWidth": 2,
+                        "animate": {
+                          "ty": {
+                            "wave": "cos",
+                            "amp": 1.5,
+                            "periodFrames": 108,
+                            "phase": 4.062,
+                            "base": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "rect-17",
+                        "kind": "rect",
+                        "x": 40,
+                        "y": 60,
+                        "width": 4,
+                        "height": 4,
+                        "rx": 1,
+                        "fill": "#fff",
+                        "opacity": 0.8,
+                        "animate": {}
+                      },
+                      {
+                        "id": "rect-18",
+                        "kind": "rect",
+                        "x": 46,
+                        "y": 70,
+                        "width": 2,
+                        "height": 2,
+                        "rx": 0.5,
+                        "fill": "#fff",
+                        "opacity": 0.35,
+                        "animate": {}
+                      },
+                      {
+                        "id": "circle-19",
+                        "kind": "circle",
+                        "cx": 45,
+                        "cy": 70,
+                        "r": 3.5,
+                        "fill": "#4C1D95",
+                        "opacity": 0.7,
+                        "animate": {
+                          "ty": {
+                            "wave": "cos",
+                            "amp": 1.5,
+                            "periodFrames": 108,
+                            "phase": 6.162,
+                            "base": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "rect-20",
+                        "kind": "rect",
+                        "x": 72,
+                        "y": 58,
+                        "width": 14,
+                        "height": 20,
+                        "rx": 4,
+                        "stroke": "#4C1D95",
+                        "strokeWidth": 2,
+                        "animate": {}
+                      },
+                      {
+                        "id": "rect-21",
+                        "kind": "rect",
+                        "x": 74,
+                        "y": 60,
+                        "width": 4,
+                        "height": 4,
+                        "rx": 1,
+                        "fill": "#fff",
+                        "opacity": 0.8,
+                        "animate": {}
+                      },
+                      {
+                        "id": "rect-22",
+                        "kind": "rect",
+                        "x": 80,
+                        "y": 70,
+                        "width": 2,
+                        "height": 2,
+                        "rx": 0.5,
+                        "fill": "#fff",
+                        "opacity": 0.35,
+                        "animate": {
+                          "ty": {
+                            "wave": "cos",
+                            "amp": 1.5,
+                            "periodFrames": 108,
+                            "phase": 1.979,
+                            "base": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "circle-23",
+                        "kind": "circle",
+                        "cx": 79,
+                        "cy": 70,
+                        "r": 3.5,
+                        "fill": "#4C1D95",
+                        "opacity": 0.7,
+                        "animate": {}
+                      },
+                      {
+                        "id": "g-24",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "rect-25",
+                            "kind": "rect",
+                            "x": 6,
+                            "y": 72,
+                            "width": 20,
+                            "height": 10,
+                            "rx": 4,
+                            "animate": {
+                              "ty": {
+                                "wave": "cos",
+                                "amp": 1.5,
+                                "periodFrames": 108,
+                                "phase": 1.962,
+                                "base": 0
+                              }
+                            }
+                          },
+                          {
+                            "id": "rect-26",
+                            "kind": "rect",
+                            "x": 8,
+                            "y": 74,
+                            "width": 7,
+                            "height": 3.5,
+                            "rx": 1,
+                            "fill": "#A78BFA",
+                            "opacity": 0.25,
+                            "animate": {}
+                          }
+                        ],
+                        "animate": {}
+                      },
+                      {
+                        "id": "g-27",
+                        "kind": "group",
+                        "children": [
+                          {
+                            "id": "rect-28",
+                            "kind": "rect",
+                            "x": 112,
+                            "y": 72,
+                            "width": 20,
+                            "height": 10,
+                            "rx": 4,
+                            "animate": {
+                              "ty": {
+                                "wave": "cos",
+                                "amp": 1.5,
+                                "periodFrames": 108,
+                                "phase": 1.962,
+                                "base": 0
+                              }
+                            }
+                          },
+                          {
+                            "id": "rect-29",
+                            "kind": "rect",
+                            "x": 114,
+                            "y": 74,
+                            "width": 7,
+                            "height": 3.5,
+                            "rx": 1,
+                            "fill": "#A78BFA",
+                            "opacity": 0.25,
+                            "animate": {}
+                          }
+                        ],
+                        "animate": {
+                          "ty": {
+                            "wave": "cos",
+                            "amp": 1.5,
+                            "periodFrames": 108,
+                            "phase": 4.079,
+                            "base": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "rect-30",
+                        "kind": "rect",
+                        "x": 42,
+                        "y": 128,
+                        "width": 14,
+                        "height": 24,
+                        "rx": 4,
+                        "animate": {}
+                      },
+                      {
+                        "id": "rect-31",
+                        "kind": "rect",
+                        "x": 44,
+                        "y": 130,
+                        "width": 5,
+                        "height": 12,
+                        "rx": 1,
+                        "fill": "#A78BFA",
+                        "opacity": 0.25,
+                        "animate": {}
+                      },
+                      {
+                        "id": "rect-32",
+                        "kind": "rect",
+                        "x": 84,
+                        "y": 128,
+                        "width": 14,
+                        "height": 24,
+                        "rx": 4,
+                        "animate": {
+                          "ty": {
+                            "wave": "cos",
+                            "amp": 1.5,
+                            "periodFrames": 108,
+                            "phase": 6.179,
+                            "base": 0
+                          }
+                        }
+                      },
+                      {
+                        "id": "rect-33",
+                        "kind": "rect",
+                        "x": 86,
+                        "y": 130,
+                        "width": 5,
+                        "height": 12,
+                        "rx": 1,
+                        "fill": "#A78BFA",
+                        "opacity": 0.25,
+                        "animate": {}
+                      }
+                    ],
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 1.962,
+                        "base": 0
+                      }
+                    }
+                  }
+                ],
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 1,
+                    "periodFrames": 96,
+                    "phase": 1.032,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1,
+                    "periodFrames": 120,
+                    "phase": 1.342,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 0.039,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "opus-5-5",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamRepo": "ChanMeng666/chanmeng-svg-animation-studio",
+      "upstreamPath": "docs/preview/codex-jumping.svg",
+      "upstreamType": "character",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 36,
+      "nodeCount": 33
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:8265dc14a15341bb0734237fa25e0a9c31ffb20b1b0e25fc59c390736d98c675",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.658Z"
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "pin": {
+    "id": "scene.claude-svg-repo-hero",
+    "version": "1.0.0",
+    "digest": "sha256:f2dc9e0afed335845693476ea8caef7c6920e1b98237886e14fca85eedefcf12"
+  },
+  "kind": "recipe",
+  "title": "project-name — repo banner",
+  "description": "A centered project banner on a slow animated gradient wash, with the title and one-line description revealing in, two accent dots orbiting at the flanks, a shimmering underline, and a pulsing sparkle.",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "opus-5-5",
+    "claude-opus-5.5",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/ChanMeng666/chanmeng-svg-animation-studio/main/tests/snapshot/__snapshots__/repo-hero.svg",
+    "upstreamRef": "ChanMeng666/chanmeng-svg-animation-studio@main/tests/snapshot/__snapshots__/repo-hero.svg",
+    "license": "MIT",
+    "attribution": "ChanMeng666/chanmeng-svg-animation-studio (MIT) — Claude SVG Animation Studio, Claude Code-driven animated SVG components/banners/cards"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1200,
+        "viewBoxHeight": 360,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "circle-1",
+            "kind": "circle",
+            "cx": 2,
+            "cy": 2,
+            "r": 1.6,
+            "fill": "#0A2540",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 0.486,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 0,
+            "y": 0,
+            "width": 1200,
+            "height": 360,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 1.186,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-3",
+            "kind": "rect",
+            "x": 0,
+            "y": 0,
+            "width": 1200,
+            "height": 360,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 1.886,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-4",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-5",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "circle-6",
+                    "kind": "circle",
+                    "cx": 0,
+                    "cy": 0,
+                    "r": 8,
+                    "fill": "#00B4D8",
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 1.726,
+                        "base": 0
+                      }
+                    }
+                  }
+                ],
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.6,
+                    "periodFrames": 96,
+                    "phase": 0.796,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.106,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 2.586,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-7",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-8",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "circle-9",
+                    "kind": "circle",
+                    "cx": 0,
+                    "cy": 0,
+                    "r": 8,
+                    "fill": "#90E0EF",
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 1.726,
+                        "base": 0
+                      }
+                    }
+                  }
+                ],
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.6,
+                    "periodFrames": 96,
+                    "phase": 0.796,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.106,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 3.286,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-10",
+            "kind": "group",
+            "children": [
+              {
+                "id": "polygon-11",
+                "kind": "polygon",
+                "points": "0,-9 2.5200000000000005,-2.5200000000000005 9,0 2.5200000000000005,2.5200000000000005 0,9 -2.5200000000000005,2.5200000000000005 -9,0 -2.5200000000000005,-2.5200000000000005",
+                "fill": "#0077B6",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.6,
+                    "periodFrames": 96,
+                    "phase": 0.796,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.106,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 3.986,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-12",
+            "kind": "group",
+            "children": [
+              {
+                "id": "text-13",
+                "kind": "text",
+                "x": 600,
+                "y": 168,
+                "text": "project-name",
+                "fontSize": 72,
+                "fill": "#0A2540",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.6,
+                    "periodFrames": 96,
+                    "phase": 0.796,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.106,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 4.686,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-14",
+            "kind": "group",
+            "children": [
+              {
+                "id": "text-15",
+                "kind": "text",
+                "x": 600,
+                "y": 214,
+                "text": "A short one-line description of the project",
+                "fontSize": 26,
+                "fill": "#5B7C99",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.6,
+                    "periodFrames": 96,
+                    "phase": 0.796,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.106,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 5.386,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-16",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-17",
+                "kind": "rect",
+                "x": 520,
+                "y": 236,
+                "width": 160,
+                "height": 8,
+                "rx": 3,
+                "fill": "#0077B6",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 3.6,
+                    "periodFrames": 96,
+                    "phase": 0.796,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.106,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 6.086,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "opus-5-5",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamRepo": "ChanMeng666/chanmeng-svg-animation-studio",
+      "upstreamPath": "tests/snapshot/__snapshots__/repo-hero.svg",
+      "upstreamType": "banner",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 17,
+      "nodeCount": 17
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:f2dc9e0afed335845693476ea8caef7c6920e1b98237886e14fca85eedefcf12",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.687Z"
+  }
+}

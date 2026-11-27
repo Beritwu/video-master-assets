@@ -1,0 +1,248 @@
+{
+  "pin": {
+    "id": "scene.claude-svg-film-strip",
+    "version": "1.0.0",
+    "digest": "sha256:033651a1178094195801d4dc3c20a1a7d1f2f297e4da515568817690f6204c09"
+  },
+  "kind": "recipe",
+  "title": "Film strip and cross-fade",
+  "description": "Two framed pictures. The left one steps through twelve embedded frames like a film strip; the right one cross-fades from its first still to its last.",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "opus-5-5",
+    "claude-opus-5.5",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/ChanMeng666/chanmeng-svg-animation-studio/main/docs/preview/film-strip.svg",
+    "upstreamRef": "ChanMeng666/chanmeng-svg-animation-studio@main/docs/preview/film-strip.svg",
+    "license": "MIT",
+    "attribution": "ChanMeng666/chanmeng-svg-animation-studio (MIT) — Claude SVG Animation Studio, Claude Code-driven animated SVG components/banners/cards"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 360,
+        "viewBoxHeight": 200,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "x": 30,
+            "y": 25,
+            "width": 120,
+            "height": 150,
+            "rx": 10,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 0.545,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 210,
+            "y": 25,
+            "width": 120,
+            "height": 150,
+            "rx": 10,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 1.245,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-3",
+            "kind": "rect",
+            "width": 360,
+            "height": 200,
+            "fill": "#E2E2DF",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 1.945,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-4",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-5",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "g-6",
+                    "kind": "group",
+                    "children": [],
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 1.785,
+                        "base": 0
+                      }
+                    }
+                  }
+                ],
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 1.08,
+                    "periodFrames": 96,
+                    "phase": 0.855,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1,
+                    "periodFrames": 120,
+                    "phase": 1.165,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 2.645,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-7",
+            "kind": "rect",
+            "x": 30,
+            "y": 25,
+            "width": 120,
+            "height": 150,
+            "rx": 10,
+            "fill": "none",
+            "stroke": "#070607",
+            "strokeWidth": 1,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 3.345,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-8",
+            "kind": "group",
+            "children": [],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 4.045,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-9",
+            "kind": "rect",
+            "x": 210,
+            "y": 25,
+            "width": 120,
+            "height": 150,
+            "rx": 10,
+            "fill": "none",
+            "stroke": "#070607",
+            "strokeWidth": 1,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 4.745,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "opus-5-5",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamRepo": "ChanMeng666/chanmeng-svg-animation-studio",
+      "upstreamPath": "docs/preview/film-strip.svg",
+      "upstreamType": "banner",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [
+        "style",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image"
+      ],
+      "elementCount": 9,
+      "nodeCount": 9
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:033651a1178094195801d4dc3c20a1a7d1f2f297e4da515568817690f6204c09",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.663Z"
+  }
+}

@@ -4,8 +4,8 @@ Curated, versioned, security-sanitized **Style Packs, Multi-Layer Animated Vecto
 
 - **Architecture**: Strong models act as Director & Asset-Pack Designer; fast/affordable models (e.g. DeepSeek V4.1 Flash) assemble & deliver videos by reusing this library.
 - **Catalog Index (Raw JSON)**: `https://raw.githubusercontent.com/Beritwu/video-master-assets/main/index.json`
-- **Total Verified Assets**: **110**
-- **Categories**: `ai-animated-scenes`, `style-packs`
+- **Total Verified Assets**: **130**
+- **Categories**: `ai-animated-scenes`, `astra-6`, `fable-5-2`, `opus-5-5`, `style-packs`
 - **Security & Licensing**: Strictly permissive open-license sources (MIT / CC0-1.0 / Apache-2.0 / ISC), sanitized via Video Master's `sanitizeSvgToVectorScene`, and validated against `vcg.vector.scene`.
 
 ## Catalog
@@ -85,6 +85,41 @@ Curated, versioned, security-sanitized **Style Packs, Multi-Layer Animated Vecto
 | `scene.vibe-certified` | `recipe` | `claude-opus-5.5` | Vibe Coding Certified Badge | MIT | [scene.vibe-certified@1.0.0.json](./packages/ai-animated-scenes/scene.vibe-certified@1.0.0.json) |
 | `scene.yolo-deploy` | `recipe` | `claude-opus-5.5` | YOLO Deploy Badge | MIT | [scene.yolo-deploy@1.0.0.json](./packages/ai-animated-scenes/scene.yolo-deploy@1.0.0.json) |
 | `scene.zero-human` | `recipe` | `claude-opus-5.5` | Zero Human Code Badge | MIT | [scene.zero-human@1.0.0.json](./packages/ai-animated-scenes/scene.zero-human@1.0.0.json) |
+
+### astra-6 (1)
+
+| ID | Kind | Model Origin | Title | License | Package |
+| --- | --- | --- | --- | --- | --- |
+| `scene.astra-showcase-banner` | `recipe` | `gpt-6-astra` | Awesome GPT-6 Astra | CC0-1.0 | [scene.astra-showcase-banner@1.0.0.json](./packages/astra-6/scene.astra-showcase-banner@1.0.0.json) |
+
+### fable-5-2 (1)
+
+| ID | Kind | Model Origin | Title | License | Package |
+| --- | --- | --- | --- | --- | --- |
+| `scene.fable-showcase-banner` | `recipe` | `claude-fable-5.2` | Awesome Fable 5.2 — Banner | CC0-1.0 | [scene.fable-showcase-banner@1.0.0.json](./packages/fable-5-2/scene.fable-showcase-banner@1.0.0.json) |
+
+### opus-5-5 (18)
+
+| ID | Kind | Model Origin | Title | License | Package |
+| --- | --- | --- | --- | --- | --- |
+| `scene.claude-svg-accent-card` | `recipe` | `claude-opus-5.5` | Accent card | MIT | [scene.claude-svg-accent-card@1.0.0.json](./packages/opus-5-5/scene.claude-svg-accent-card@1.0.0.json) |
+| `scene.claude-svg-bounce-char` | `character` | `claude-opus-5.5` | Bouncing pixel character | MIT | [scene.claude-svg-bounce-char@1.0.0.json](./packages/opus-5-5/scene.claude-svg-bounce-char@1.0.0.json) |
+| `scene.claude-svg-brand-cover` | `recipe` | `claude-opus-5.5` | Your Name — animated brand cover | MIT | [scene.claude-svg-brand-cover@1.0.0.json](./packages/opus-5-5/scene.claude-svg-brand-cover@1.0.0.json) |
+| `scene.claude-svg-claude-jumping` | `character` | `claude-opus-5.5` | Claude character jumping | MIT | [scene.claude-svg-claude-jumping@1.0.0.json](./packages/opus-5-5/scene.claude-svg-claude-jumping@1.0.0.json) |
+| `scene.claude-svg-claude-speaking` | `character` | `claude-opus-5.5` | Claude character speaking | MIT | [scene.claude-svg-claude-speaking@1.0.0.json](./packages/opus-5-5/scene.claude-svg-claude-speaking@1.0.0.json) |
+| `scene.claude-svg-codex-jumping` | `character` | `claude-opus-5.5` | Codex character jumping | MIT | [scene.claude-svg-codex-jumping@1.0.0.json](./packages/opus-5-5/scene.claude-svg-codex-jumping@1.0.0.json) |
+| `scene.claude-svg-codex-speaking` | `character` | `claude-opus-5.5` | Codex character speaking | MIT | [scene.claude-svg-codex-speaking@1.0.0.json](./packages/opus-5-5/scene.claude-svg-codex-speaking@1.0.0.json) |
+| `scene.claude-svg-drift-field` | `recipe` | `claude-opus-5.5` | Drifting accent field | MIT | [scene.claude-svg-drift-field@1.0.0.json](./packages/opus-5-5/scene.claude-svg-drift-field@1.0.0.json) |
+| `scene.claude-svg-film-strip` | `recipe` | `claude-opus-5.5` | Film strip and cross-fade | MIT | [scene.claude-svg-film-strip@1.0.0.json](./packages/opus-5-5/scene.claude-svg-film-strip@1.0.0.json) |
+| `scene.claude-svg-gleam-banner` | `recipe` | `claude-opus-5.5` | Gleam banner | MIT | [scene.claude-svg-gleam-banner@1.0.0.json](./packages/opus-5-5/scene.claude-svg-gleam-banner@1.0.0.json) |
+| `scene.claude-svg-gradient-cover` | `recipe` | `claude-opus-5.5` | Your Name — gradient cover | MIT | [scene.claude-svg-gradient-cover@1.0.0.json](./packages/opus-5-5/scene.claude-svg-gradient-cover@1.0.0.json) |
+| `scene.claude-svg-hero-strip` | `recipe` | `claude-opus-5.5` | your-project — hero banner | MIT | [scene.claude-svg-hero-strip@1.0.0.json](./packages/opus-5-5/scene.claude-svg-hero-strip@1.0.0.json) |
+| `scene.claude-svg-pill-chan-meng` | `recipe` | `claude-opus-5.5` | Chan Meng | MIT | [scene.claude-svg-pill-chan-meng@1.0.0.json](./packages/opus-5-5/scene.claude-svg-pill-chan-meng@1.0.0.json) |
+| `scene.claude-svg-pill-install` | `recipe` | `claude-opus-5.5` | Install | MIT | [scene.claude-svg-pill-install@1.0.0.json](./packages/opus-5-5/scene.claude-svg-pill-install@1.0.0.json) |
+| `scene.claude-svg-pill-see-the-cards` | `recipe` | `claude-opus-5.5` | See the cards | MIT | [scene.claude-svg-pill-see-the-cards@1.0.0.json](./packages/opus-5-5/scene.claude-svg-pill-see-the-cards@1.0.0.json) |
+| `scene.claude-svg-project-card` | `recipe` | `claude-opus-5.5` | Animation Studio: Your repo in. A moving card out. One SVG that plays inside a README. An agent is asked for a README card, reads the product, builds it and… | MIT | [scene.claude-svg-project-card@1.0.0.json](./packages/opus-5-5/scene.claude-svg-project-card@1.0.0.json) |
+| `scene.claude-svg-purple-robot-jumping` | `character` | `claude-opus-5.5` | Purple robot jumping | MIT | [scene.claude-svg-purple-robot-jumping@1.0.0.json](./packages/opus-5-5/scene.claude-svg-purple-robot-jumping@1.0.0.json) |
+| `scene.claude-svg-repo-hero` | `recipe` | `claude-opus-5.5` | project-name — repo banner | MIT | [scene.claude-svg-repo-hero@1.0.0.json](./packages/opus-5-5/scene.claude-svg-repo-hero@1.0.0.json) |
 
 ### style-packs (39)
 

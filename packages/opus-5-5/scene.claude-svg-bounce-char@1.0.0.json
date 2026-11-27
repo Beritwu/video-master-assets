@@ -1,0 +1,272 @@
+{
+  "pin": {
+    "id": "scene.claude-svg-bounce-char",
+    "version": "1.0.0",
+    "digest": "sha256:71730eb2fc5bb9bdcf674f1bfc3a85f90fe9ff9341ee23f38e81e1009a2b5f51"
+  },
+  "kind": "character",
+  "title": "Bouncing pixel character",
+  "description": "A pixel-art character springing up and down on a bouncy ease while it gently breathes, with bouncing ears and a soft ground shadow pulsing in sync.",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "opus-5-5",
+    "claude-opus-5.5",
+    "character"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/ChanMeng666/chanmeng-svg-animation-studio/main/tests/snapshot/__snapshots__/bounce-char.svg",
+    "upstreamRef": "ChanMeng666/chanmeng-svg-animation-studio@main/tests/snapshot/__snapshots__/bounce-char.svg",
+    "license": "MIT",
+    "attribution": "ChanMeng666/chanmeng-svg-animation-studio (MIT) — Claude SVG Animation Studio, Claude Code-driven animated SVG components/banners/cards"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 100,
+        "viewBoxHeight": 90,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "ellipse-1",
+            "kind": "ellipse",
+            "rx": 22,
+            "ry": 5,
+            "cx": 50,
+            "cy": 82,
+            "fill": "#000",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 0.722,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "g-3",
+                "kind": "group",
+                "children": [
+                  {
+                    "id": "rect-4",
+                    "kind": "rect",
+                    "x": 22,
+                    "y": 10,
+                    "width": 8,
+                    "height": 14,
+                    "fill": "#FC5000",
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 1.962,
+                        "base": 0
+                      }
+                    }
+                  },
+                  {
+                    "id": "rect-5",
+                    "kind": "rect",
+                    "x": 70,
+                    "y": 10,
+                    "width": 8,
+                    "height": 14,
+                    "fill": "#FC5000",
+                    "animate": {}
+                  },
+                  {
+                    "id": "rect-6",
+                    "kind": "rect",
+                    "x": 18,
+                    "y": 24,
+                    "width": 64,
+                    "height": 4,
+                    "fill": "#FC5000",
+                    "animate": {}
+                  },
+                  {
+                    "id": "rect-7",
+                    "kind": "rect",
+                    "x": 14,
+                    "y": 28,
+                    "width": 72,
+                    "height": 32,
+                    "fill": "#FC5000",
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 4.062,
+                        "base": 0
+                      }
+                    }
+                  },
+                  {
+                    "id": "rect-8",
+                    "kind": "rect",
+                    "x": 30,
+                    "y": 34,
+                    "width": 8,
+                    "height": 10,
+                    "fill": "#070607",
+                    "animate": {}
+                  },
+                  {
+                    "id": "rect-9",
+                    "kind": "rect",
+                    "x": 62,
+                    "y": 34,
+                    "width": 8,
+                    "height": 10,
+                    "fill": "#070607",
+                    "animate": {}
+                  },
+                  {
+                    "id": "rect-10",
+                    "kind": "rect",
+                    "x": 42,
+                    "y": 50,
+                    "width": 16,
+                    "height": 3,
+                    "fill": "#070607",
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 6.162,
+                        "base": 0
+                      }
+                    }
+                  },
+                  {
+                    "id": "rect-11",
+                    "kind": "rect",
+                    "x": 2,
+                    "y": 36,
+                    "width": 12,
+                    "height": 8,
+                    "fill": "#FC5000",
+                    "animate": {}
+                  },
+                  {
+                    "id": "rect-12",
+                    "kind": "rect",
+                    "x": 86,
+                    "y": 36,
+                    "width": 12,
+                    "height": 8,
+                    "fill": "#FC5000",
+                    "animate": {}
+                  },
+                  {
+                    "id": "rect-13",
+                    "kind": "rect",
+                    "x": 24,
+                    "y": 60,
+                    "width": 12,
+                    "height": 14,
+                    "fill": "#FC5000",
+                    "animate": {
+                      "ty": {
+                        "wave": "cos",
+                        "amp": 1.5,
+                        "periodFrames": 108,
+                        "phase": 1.979,
+                        "base": 0
+                      }
+                    }
+                  },
+                  {
+                    "id": "rect-14",
+                    "kind": "rect",
+                    "x": 64,
+                    "y": 60,
+                    "width": 12,
+                    "height": 14,
+                    "fill": "#FC5000",
+                    "animate": {}
+                  }
+                ],
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 1,
+                    "periodFrames": 96,
+                    "phase": 1.032,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1,
+                    "periodFrames": 120,
+                    "phase": 1.342,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 1.422,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "opus-5-5",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamRepo": "ChanMeng666/chanmeng-svg-animation-studio",
+      "upstreamPath": "tests/snapshot/__snapshots__/bounce-char.svg",
+      "upstreamType": "character",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [
+        "style"
+      ],
+      "elementCount": 14,
+      "nodeCount": 14
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:71730eb2fc5bb9bdcf674f1bfc3a85f90fe9ff9341ee23f38e81e1009a2b5f51",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.674Z"
+  }
+}

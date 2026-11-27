@@ -1,0 +1,503 @@
+{
+  "pin": {
+    "id": "scene.astra-showcase-banner",
+    "version": "1.0.0",
+    "digest": "sha256:6d625e1c38ee08444f936e03d7f144c5aba55a0e8e751165791358e5e6f7ff34"
+  },
+  "kind": "recipe",
+  "title": "Awesome GPT-6 Astra",
+  "description": "A midnight blue banner with colorful game blocks and a controller. Games worth playing. Ideas worth building.",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "astra-6",
+    "gpt-6-astra",
+    "banner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/MartinDelophy/awesome-gpt-6-astra/main/assets/banner.svg",
+    "upstreamRef": "MartinDelophy/awesome-gpt-6-astra@main/assets/banner.svg",
+    "license": "CC0-1.0",
+    "attribution": "MartinDelophy/awesome-gpt-6-astra (CC0-1.0) — GPT-6 Astra showcase banner artwork"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 1440,
+        "viewBoxHeight": 360,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M36 0H0V36",
+            "fill": "none",
+            "stroke": "#8ea6dc",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 1.192,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "width": 1440,
+            "height": 360,
+            "rx": 28,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 1.892,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-3",
+            "kind": "rect",
+            "width": 1440,
+            "height": 360,
+            "rx": 28,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 2.592,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-4",
+            "kind": "group",
+            "children": [
+              {
+                "id": "text-5",
+                "kind": "text",
+                "x": 76,
+                "y": 90,
+                "text": "AWESOME",
+                "fontSize": 19,
+                "fill": "#a5f3b6",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 1.502,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.812,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "text-6",
+                "kind": "text",
+                "x": 72,
+                "y": 179,
+                "text": "GPT-6 ASTRA",
+                "fontSize": 78,
+                "fill": "#f5f7ff",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 2.202,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 2.512,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "text-7",
+                "kind": "text",
+                "x": 77,
+                "y": 235,
+                "text": "Games worth playing. Ideas worth building.",
+                "fontSize": 25,
+                "fill": "#aebbd4",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 2.902,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 3.212,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 3.292,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-8",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-9",
+                "kind": "rect",
+                "x": 122,
+                "y": -35,
+                "width": 34,
+                "height": 34,
+                "rx": 6,
+                "fill": "#b3a3ff",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 1.502,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.812,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "rect-10",
+                "kind": "rect",
+                "x": 161,
+                "y": -35,
+                "width": 34,
+                "height": 34,
+                "rx": 6,
+                "fill": "#b3a3ff",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 2.202,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 2.512,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "rect-11",
+                "kind": "rect",
+                "x": 161,
+                "y": 4,
+                "width": 34,
+                "height": 34,
+                "rx": 6,
+                "fill": "#b3a3ff",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 2.902,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 3.212,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "rect-12",
+                "kind": "rect",
+                "x": 200,
+                "y": 4,
+                "width": 34,
+                "height": 34,
+                "rx": 6,
+                "fill": "#b3a3ff",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 3.602,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 3.912,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "path-13",
+                "kind": "path",
+                "d": "M47 48H220C243 48 257 66 263 90L284 167C288 184 276 198 260 198C251 198 243 194 236 186L204 154H64L32 186C25 194 17 198 8 198C-8 198-20 184-16 167L5 90C11 66 24 48 47 48Z",
+                "fill": "#1f3250",
+                "stroke": "#496185",
+                "strokeWidth": 3,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 4.302,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 4.612,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "rect-14",
+                "kind": "rect",
+                "x": 35,
+                "y": 95,
+                "width": 63,
+                "height": 21,
+                "rx": 5,
+                "fill": "#a5f3b6",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 5.002,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 5.312,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "rect-15",
+                "kind": "rect",
+                "x": 56,
+                "y": 74,
+                "width": 21,
+                "height": 63,
+                "rx": 5,
+                "fill": "#a5f3b6",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 5.702,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 6.012,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "circle-16",
+                "kind": "circle",
+                "cx": 216,
+                "cy": 88,
+                "r": 12,
+                "fill": "#f5a9c7",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 0.119,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 0.429,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "circle-17",
+                "kind": "circle",
+                "cx": 243,
+                "cy": 114,
+                "r": 12,
+                "fill": "#f4d790",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 0.819,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.129,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "rect-18",
+                "kind": "rect",
+                "x": 128,
+                "y": 111,
+                "width": 20,
+                "height": 7,
+                "rx": 3.5,
+                "fill": "#7189ac",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 1.519,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 1.829,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "path-19",
+                "kind": "path",
+                "d": "M-46 22v24M-58 34h24M285 7v16M277 15h16",
+                "stroke": "#f4d790",
+                "strokeWidth": 4,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 4.32,
+                    "periodFrames": 96,
+                    "phase": 2.219,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1.08,
+                    "periodFrames": 120,
+                    "phase": 2.529,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 3.6,
+                "periodFrames": 84,
+                "phase": 3.992,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "astra-6",
+      "modelOrigin": "gpt-6-astra",
+      "upstreamRepo": "MartinDelophy/awesome-gpt-6-astra",
+      "upstreamPath": "assets/banner.svg",
+      "upstreamType": "banner",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [],
+      "elementCount": 19,
+      "nodeCount": 19
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:6d625e1c38ee08444f936e03d7f144c5aba55a0e8e751165791358e5e6f7ff34",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.691Z"
+  }
+}

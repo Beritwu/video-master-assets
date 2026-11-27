@@ -1,0 +1,311 @@
+{
+  "pin": {
+    "id": "scene.claude-svg-pill-install",
+    "version": "1.0.0",
+    "digest": "sha256:49fead0b4e6e2aa2c9c477ae9258420b11831ad845257f279e3cd6d22a957eac"
+  },
+  "kind": "recipe",
+  "title": "Install",
+  "description": "Multi-layer card SVG extracted from Claude SVG Animation Studio by ChanMeng666/chanmeng-svg-animation-studio (claude-opus-5.5).",
+  "tags": [
+    "frontier-svg",
+    "animated-svg-scene",
+    "opus-5-5",
+    "claude-opus-5.5",
+    "card"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/ChanMeng666/chanmeng-svg-animation-studio/main/docs/pills/pill-install.svg",
+    "upstreamRef": "ChanMeng666/chanmeng-svg-animation-studio@main/docs/pills/pill-install.svg",
+    "license": "MIT",
+    "attribution": "ChanMeng666/chanmeng-svg-animation-studio (MIT) — Claude SVG Animation Studio, Claude Code-driven animated SVG components/banners/cards"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 117,
+        "viewBoxHeight": 40,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "_2016",
+            "kind": "path",
+            "d": "M204 0L69 0L69 700L204 700L204 0Z",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 0.486,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "_203i",
+            "kind": "path",
+            "d": "M236 -12L236 -12Q173 -12 132 9Q91 29 72 64Q52 98 52 140L52 140Q52 209 105 253Q158 296 267 296L267 296L391 296Q391 352 369 379Q346 406 294 406L294 406Q257 406 230 390Q203 373 197 339L197 339L66 339Q71 393 102 433Q132 472 182 494Q232 516 295 516L295 516Q402 516 464 463Q526 410 526 312L526 312L526 0L412 0L397 77Q375 38 336 13Q297 -12 236 -12ZM268 92L268 92Q320 92 350 128Q380 163 385 212L385 212L385 213L282 213Q236 213 215 196Q194 179 194 152L194 152Q194 123 215 108Q235 92 268 92Z",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 1.186,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "_2053",
+            "kind": "path",
+            "d": "M201 0L66 0L66 720L201 720L201 0Z",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 1.886,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "_205a",
+            "kind": "path",
+            "d": "M201 0L66 0L66 504L185 504L195 422Q218 464 261 490Q303 516 362 516L362 516Q455 516 506 458Q556 400 556 291L556 291L556 0L422 0L422 278Q422 338 397 370Q371 402 318 402L318 402Q267 402 234 367Q201 332 201 269L201 269L201 0Z",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 2.586,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "_205y",
+            "kind": "path",
+            "d": "M272 -12L272 -12Q168 -12 107 36Q45 84 39 159L39 159L173 159Q179 131 204 111Q229 91 270 91L270 91Q310 91 329 108Q348 124 348 146L348 146Q348 177 321 189Q294 201 245 211L245 211Q197 221 153 237Q109 252 82 281Q54 309 54 358L54 358Q54 425 108 471Q162 516 259 516L259 516Q350 516 403 475Q456 433 466 362L466 362L339 362Q327 412 258 412L258 412Q222 412 203 399Q184 386 184 365L184 365Q184 344 211 331Q238 317 288 307L288 307Q346 295 390 280Q434 264 459 236Q483 207 484 153L484 153Q484 80 427 34Q370 -12 272 -12Z",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 3.286,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "_2064",
+            "kind": "path",
+            "d": "M384 0L293 0Q240 0 201 17Q161 33 139 72Q117 111 117 177L117 177L117 391L31 391L31 504L117 504L132 641L252 641L252 504L385 504L385 391L252 391L252 175Q252 141 267 128Q282 115 318 115L318 115L384 115L384 0Z",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 3.986,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-1",
+            "kind": "rect",
+            "width": 117,
+            "height": 40,
+            "rx": 20,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 4.686,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "children": [
+              {
+                "id": "rect-3",
+                "kind": "rect",
+                "width": 117,
+                "height": 40,
+                "fill": "#070607",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 1,
+                    "periodFrames": 96,
+                    "phase": 0.796,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1,
+                    "periodFrames": 120,
+                    "phase": 1.106,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "rect-4",
+                "kind": "rect",
+                "x": 17,
+                "y": 16,
+                "width": 8,
+                "height": 8,
+                "fill": "#FC5000",
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 1,
+                    "periodFrames": 96,
+                    "phase": 1.496,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1,
+                    "periodFrames": 120,
+                    "phase": 1.806,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "g-5",
+                "kind": "group",
+                "fill": "#F7F6F2",
+                "children": [],
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 1,
+                    "periodFrames": 96,
+                    "phase": 2.196,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1,
+                    "periodFrames": 120,
+                    "phase": 2.506,
+                    "base": 0
+                  }
+                }
+              },
+              {
+                "id": "path-6",
+                "kind": "path",
+                "d": "M87.91 20h11m-4.5 -4.5l4.5 4.5l-4.5 4.5",
+                "fill": "none",
+                "stroke": "#F7F6F2",
+                "strokeWidth": 1.9,
+                "animate": {
+                  "tx": {
+                    "wave": "sin",
+                    "amp": 1,
+                    "periodFrames": 96,
+                    "phase": 2.896,
+                    "base": 0
+                  },
+                  "ty": {
+                    "wave": "cos",
+                    "amp": 1,
+                    "periodFrames": 120,
+                    "phase": 3.206,
+                    "base": 0
+                  }
+                }
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 5.386,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-7",
+            "kind": "rect",
+            "x": 0.5,
+            "y": 0.5,
+            "width": 116,
+            "height": 39,
+            "rx": 19.5,
+            "fill": "none",
+            "stroke": "rgba(247,246,242,.3)",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 2,
+                "periodFrames": 84,
+                "phase": 6.086,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "opus-5-5",
+      "modelOrigin": "claude-opus-5.5",
+      "upstreamRepo": "ChanMeng666/chanmeng-svg-animation-studio",
+      "upstreamPath": "docs/pills/pill-install.svg",
+      "upstreamType": "card",
+      "sourceKind": "standalone-svg",
+      "motionModel": "layered-per-node-waves",
+      "strippedTags": [
+        "style",
+        "use",
+        "use",
+        "use",
+        "use",
+        "use",
+        "use",
+        "use"
+      ],
+      "elementCount": 13,
+      "nodeCount": 13
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:49fead0b4e6e2aa2c9c477ae9258420b11831ad845257f279e3cd6d22a957eac",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "multi-element-scene",
+      "permissive-license",
+      "layered-motion-waves"
+    ],
+    "verifiedAt": "2026-11-27T16:19:42.672Z"
+  }
+}
