@@ -1,0 +1,224 @@
+{
+  "pin": {
+    "id": "ui.party-popper",
+    "version": "1.0.0",
+    "digest": "sha256:9c057cd87e6caf352304c0f41d1774f4b848f990946f086613e2cb5234b2d5a4"
+  },
+  "kind": "recipe",
+  "title": "Party Popper",
+  "description": "Party popper for launch and celebration scenes.",
+  "tags": [
+    "ui",
+    "badge",
+    "party",
+    "celebration"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/party-popper.svg",
+    "upstreamRef": "ui.party-popper@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M10 2.015a3 3 0 01.836 3.216",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M15 2h.01",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M21 16h.01",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-5",
+            "kind": "path",
+            "d": "M22 11.764a3 3 0 00-4.246.247",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-6",
+            "kind": "path",
+            "d": "M22 7h.01",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-7",
+            "kind": "path",
+            "d": "M3.828 15.828 8.13 20.13",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-8",
+            "kind": "path",
+            "d": "m5.46 11.462 7.001 7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-9",
+            "kind": "path",
+            "d": "M6 3h.01",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-10",
+            "kind": "path",
+            "d": "M6.591 8.465a1 1 0 011.585-.249l7.595 7.454a1 1 0 01-.341 1.646l-12.134 4.68A1 1 0 012 20.713L6.54 8.579z",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ui-badges",
+      "motionPreset": "pulse",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:9c057cd87e6caf352304c0f41d1774f4b848f990946f086613e2cb5234b2d5a4",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:58.508Z"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "pin": {
+    "id": "storybook.airplane",
+    "version": "1.0.0",
+    "digest": "sha256:c30829d20ef908a835777006581b3df914e6484bf65d0799240966a0a7f41298"
+  },
+  "kind": "recipe",
+  "title": "Airplane",
+  "description": "Airplane for travel and departure scenes.",
+  "tags": [
+    "storybook",
+    "travel",
+    "airplane",
+    "flight"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/2708.svg",
+    "upstreamRef": "storybook.airplane@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M30 23.828c-.391.392-1.023.392-1.414 0l-1.414-1.414c-.392-.391-.392-1.024 0-1.414L30 18.172c.391-.391 1.023-.391 1.414 0l1.414 1.414c.392.391.392 1.024 0 1.414L30 23.828zm-15-15c-.391.392-1.023.392-1.414 0l-1.414-1.414c-.392-.391-.392-1.023 0-1.414L15 3.172c.391-.391 1.023-.391 1.414 0l1.414 1.414c.392.391.392 1.023 0 1.414L15 8.828z",
+            "fill": "#66757F",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.72,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M2 22c2 0 11 1 11 1s1 9 1 11-2 2-3 1-4-6-4-6-5-3-6-4-1-3 1-3zM4 6.039C7 6 29 7 29 7s.924 22 .962 25c.038 3-2.763 4.002-3.862.001S21 15 21 15 7.045 10.583 3.995 9.898C0 9 .999 6.077 4 6.039z",
+            "fill": "#55ACEE",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.72,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M27 3c2-2 7-3 8-2s0 6-2 8-19 18-19 18-6.5 4.5-8 3 3-8 3-8S25 5 27 3z",
+            "fill": "#CCD6DD",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.72,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M14 22s.5.5-4 5-5 4-5 4-.5-.5 4-5 5-4 5-4zM29 4c1.657 0 3 1.343 3 3h.805c.114-.315.195-.645.195-1 0-1.657-1.343-3-3-3-.355 0-.685.081-1 .195V4z",
+            "fill": "#66757F",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.72,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "storybook",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:c30829d20ef908a835777006581b3df914e6484bf65d0799240966a0a7f41298",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:57.861Z"
+  }
+}

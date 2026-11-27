@@ -1,0 +1,94 @@
+{
+  "pin": {
+    "id": "ai.dify",
+    "version": "1.0.0",
+    "digest": "sha256:0042fdcb2de29919609301a6b6472d3e1d35214dfdb01dfaf746ef42b5239f31"
+  },
+  "kind": "recipe",
+  "title": "Dify",
+  "description": "Dify mark for LLM app-building scenes.",
+  "tags": [
+    "ai",
+    "dify",
+    "apps",
+    "llm"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/dify-color.svg",
+    "upstreamRef": "ai.dify@1.0.0",
+    "license": "MIT",
+    "attribution": "LobeHub Lobe Icons, MIT License - https://github.com/lobehub/lobe-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M7.043 6.487c1.635 0 2.241-1.003 2.241-2.243S8.681 2 7.044 2C5.405 2 4.801 3.003 4.801 4.244c0 1.24.604 2.243 2.241 2.243z",
+            "fill": "#03F",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M14.883 6.97v1.443h-3.679v3.203h3.68v8.012H8.801V8.41h-8v3.203h4.48v8.012H0v3.203h24v-3.203h-5.6v-8.012H24V8.41h-5.6V5.206H24V2.003h-4.161a4.97 4.97 0 00-4.961 4.967h.005z",
+            "fill": "#03F",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-models",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:0042fdcb2de29919609301a6b6472d3e1d35214dfdb01dfaf746ef42b5239f31",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:53.034Z"
+  }
+}

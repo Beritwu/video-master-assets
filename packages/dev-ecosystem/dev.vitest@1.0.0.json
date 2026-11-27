@@ -1,0 +1,80 @@
+{
+  "pin": {
+    "id": "dev.vitest",
+    "version": "1.0.0",
+    "digest": "sha256:96978fc3bc3c489a0ea8c37316921d1889000a72bc167d25e101fb98bbeef9d4"
+  },
+  "kind": "recipe",
+  "title": "Vitest",
+  "description": "Vitest mark for unit-testing scenes.",
+  "tags": [
+    "dev",
+    "vitest",
+    "testing",
+    "tooling"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/vitest.svg",
+    "upstreamRef": "dev.vitest@1.0.0",
+    "license": "CC0-1.0",
+    "attribution": "Simple Icons, CC0-1.0 - https://github.com/simple-icons/simple-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M11.545 23.3a.613.613 0 0 1-.895.197L.252 15.936A.61.61 0 0 1 0 15.439V6.325c0-.502.569-.792.975-.497l6.358 4.624c.594.433 1.432.25 1.793-.39L14.393.7a.62.62 0 0 1 .535-.314h8.455a.613.613 0 0 1 .537.916z",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "dev-ecosystem",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:96978fc3bc3c489a0ea8c37316921d1889000a72bc167d25e101fb98bbeef9d4",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:56.341Z"
+  }
+}

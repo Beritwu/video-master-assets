@@ -1,0 +1,87 @@
+{
+  "pin": {
+    "id": "dev.graphql",
+    "version": "1.0.0",
+    "digest": "sha256:e064e001001cd7c6f998755d1400e32dc0d171db0d07bba879315422454858fd"
+  },
+  "kind": "recipe",
+  "title": "GraphQL",
+  "description": "GraphQL mark for typed API scenes.",
+  "tags": [
+    "dev",
+    "graphql",
+    "api",
+    "backend"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/graphql.svg",
+    "upstreamRef": "dev.graphql@1.0.0",
+    "license": "CC0-1.0",
+    "attribution": "Simple Icons, CC0-1.0 - https://github.com/simple-icons/simple-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M12.002 0a2.138 2.138 0 1 0 0 4.277 2.138 2.138 0 1 0 0-4.277zm8.54 4.931a2.138 2.138 0 1 0 0 4.277 2.138 2.138 0 1 0 0-4.277zm0 9.862a2.138 2.138 0 1 0 0 4.277 2.138 2.138 0 1 0 0-4.277zm-8.54 4.931a2.138 2.138 0 1 0 0 4.276 2.138 2.138 0 1 0 0-4.276zm-8.542-4.93a2.138 2.138 0 1 0 0 4.276 2.138 2.138 0 1 0 0-4.277zm0-9.863a2.138 2.138 0 1 0 0 4.277 2.138 2.138 0 1 0 0-4.277zm8.542-3.378L2.953 6.777v10.448l9.049 5.224 9.047-5.224V6.777zm0 1.601 7.66 13.27H4.34zm-1.387.371L3.97 15.037V7.363zm2.774 0 6.646 3.838v7.674zM5.355 17.44h13.293l-6.646 3.836z",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "dev-ecosystem",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:e064e001001cd7c6f998755d1400e32dc0d171db0d07bba879315422454858fd",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:55.423Z"
+  }
+}

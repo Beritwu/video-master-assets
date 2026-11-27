@@ -1,0 +1,112 @@
+{
+  "pin": {
+    "id": "media.megaphone",
+    "version": "1.0.0",
+    "digest": "sha256:c38b36a06763878fac19e3414822db09bcdb9893a044f674283ca37e913a417b"
+  },
+  "kind": "recipe",
+  "title": "Megaphone",
+  "description": "Megaphone icon for announcements and promos.",
+  "tags": [
+    "media",
+    "megaphone",
+    "promo",
+    "announcement"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/megaphone.svg",
+    "upstreamRef": "media.megaphone@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M8 6v8",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "media-production",
+      "motionPreset": "pulse",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:c38b36a06763878fac19e3414822db09bcdb9893a044f674283ca37e913a417b",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:56.770Z"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "pin": {
+    "id": "media.tv",
+    "version": "1.0.0",
+    "digest": "sha256:98574f100c1a723b60d179dd7e4ca7a8a34bb678d80401695e706308c4b3a41c"
+  },
+  "kind": "recipe",
+  "title": "Television",
+  "description": "Television icon for broadcast scenes.",
+  "tags": [
+    "media",
+    "tv",
+    "broadcast",
+    "screen"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/tv.svg",
+    "upstreamRef": "media.tv@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "m17 2-5 5-5-5",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "rect-2",
+            "kind": "rect",
+            "x": 2,
+            "y": 7,
+            "width": 20,
+            "height": 15,
+            "rx": 2,
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "media-production",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:98574f100c1a723b60d179dd7e4ca7a8a34bb678d80401695e706308c4b3a41c",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:57.327Z"
+  }
+}

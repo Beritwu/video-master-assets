@@ -1,0 +1,479 @@
+{
+  "pin": {
+    "id": "storybook.ufo",
+    "version": "1.0.0",
+    "digest": "sha256:32af823c775255bc2d3faec7ee6c7b5e12651f9a264d99831351eeab8c8b8711"
+  },
+  "kind": "recipe",
+  "title": "UFO",
+  "description": "Flying saucer for alien-visit scenes.",
+  "tags": [
+    "storybook",
+    "space",
+    "ufo",
+    "alien"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f6f8.svg",
+    "upstreamRef": "storybook.ufo@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M32.831 20.425c-.689 3.241-9.21 6.221-17.314 4.499S.841 17.013 1.53 13.772s8.587-3.287 16.69-1.564 15.3 4.976 14.611 8.217z",
+            "fill": "#FFD983",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M27 36l-2-14-17-5-8 19z",
+            "fill": "#FFD983",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "ellipse-3",
+            "kind": "ellipse",
+            "rx": 7.556,
+            "ry": 17,
+            "cx": 17.481,
+            "cy": 15.685,
+            "fill": "#67757F",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M.414 10.977l.414 2.315 32.866 6.986 1.412-2.126z",
+            "fill": "#67757F",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "ellipse-5",
+            "kind": "ellipse",
+            "rx": 8,
+            "ry": 18,
+            "cx": 18.012,
+            "cy": 13.186,
+            "fill": "#9AAAB4",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "ellipse-6",
+            "kind": "ellipse",
+            "rx": 6,
+            "ry": 15,
+            "cx": 18.428,
+            "cy": 11.229,
+            "fill": "#CCD6DD",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "ellipse-7",
+            "kind": "ellipse",
+            "rx": 3,
+            "ry": 9,
+            "cx": 18.844,
+            "cy": 9.273,
+            "fill": "#E1E8ED",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-8",
+            "kind": "path",
+            "d": "M10.041 7.402c.344-1.621 2.996-4.475 9.843-3.02s8.108 5.141 7.764 6.762c-.344 1.621-4.565 2.097-9.427 1.063s-8.525-3.184-8.18-4.805z",
+            "fill": "#5DADEC",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-9",
+            "kind": "circle",
+            "cx": 16.765,
+            "cy": 19.055,
+            "r": 1,
+            "fill": "#8CCAF7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-10",
+            "kind": "circle",
+            "cx": 24.798,
+            "cy": 19.74,
+            "r": 1,
+            "fill": "#8CCAF7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-11",
+            "kind": "circle",
+            "cx": 32.269,
+            "cy": 18.261,
+            "r": 1,
+            "fill": "#8CCAF7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "ellipse-12",
+            "kind": "ellipse",
+            "rx": 0.5,
+            "ry": 1,
+            "cx": 34.183,
+            "cy": 14.067,
+            "fill": "#8CCAF7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "ellipse-13",
+            "kind": "ellipse",
+            "rx": 1,
+            "ry": 0.5,
+            "cx": 2.802,
+            "cy": 7.397,
+            "fill": "#8CCAF7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-14",
+            "kind": "circle",
+            "cx": 2.924,
+            "cy": 12.023,
+            "r": 1,
+            "fill": "#8CCAF7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-15",
+            "kind": "circle",
+            "cx": 9.148,
+            "cy": 16.413,
+            "r": 1,
+            "fill": "#8CCAF7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "ellipse-16",
+            "kind": "ellipse",
+            "rx": 1.5,
+            "ry": 5,
+            "cx": 19.572,
+            "cy": 5.85,
+            "fill": "#8CCAF7",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "storybook",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:32af823c775255bc2d3faec7ee6c7b5e12651f9a264d99831351eeab8c8b8711",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:58.244Z"
+  }
+}

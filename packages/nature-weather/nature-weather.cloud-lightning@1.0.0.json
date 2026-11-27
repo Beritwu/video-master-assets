@@ -1,0 +1,112 @@
+{
+  "pin": {
+    "id": "nature-weather.cloud-lightning",
+    "version": "1.0.0",
+    "digest": "sha256:5d73d60d3bafe6878c508889aa0e232bf93e4a8e144d17ec70bed12155bafecb"
+  },
+  "kind": "recipe",
+  "title": "Lightning Cloud",
+  "description": "Lightning cloud for energy and storms.",
+  "tags": [
+    "nature",
+    "weather",
+    "lightning",
+    "storm"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f329.svg",
+    "upstreamRef": "nature-weather.cloud-lightning@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M13.917 36c-.091 0-.182-.029-.258-.089-.157-.124-.204-.341-.113-.518L17 29h-5.078c-.174 0-.438-.031-.562-.297-.114-.243-.057-.474.047-.703L15 19c.078-.067 6.902.393 7 .393.09 0 .182.029.257.089.157.124.204.341.112.519l-3.817 6h5.032c.174 0 .329.108.391.271.06.163.013.347-.119.461l-9.666 9.166c-.079.067-.176.101-.273.101z",
+            "fill": "#F4900C",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M28 4c-.825 0-1.62.125-2.369.357C24.744 1.822 22.338 0 19.5 0c-3.044 0-5.592 2.096-6.299 4.921C12.447 4.351 11.519 4 10.5 4 8.015 4 6 6.015 6 8.5c0 .604.123 1.178.339 1.704C5.91 10.085 5.467 10 5 10c-2.762 0-5 2.238-5 5s2.238 5 5 5h23c4.418 0 8-3.581 8-8 0-4.418-3.582-8-8-8z",
+            "fill": "#E1E8ED",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "nature-weather",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:5d73d60d3bafe6878c508889aa0e232bf93e4a8e144d17ec70bed12155bafecb",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:57.482Z"
+  }
+}

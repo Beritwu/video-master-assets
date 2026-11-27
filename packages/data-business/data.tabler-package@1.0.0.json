@@ -1,0 +1,179 @@
+{
+  "pin": {
+    "id": "data.tabler-package",
+    "version": "1.0.0",
+    "digest": "sha256:edcba5b9f7f1a7fcc67589f02a2076b1b4e87ed1e12907710f5c1030d0513764"
+  },
+  "kind": "recipe",
+  "title": "Package",
+  "description": "Package for shipping and product scenes.",
+  "tags": [
+    "data",
+    "business",
+    "package",
+    "shipping"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/package.svg",
+    "upstreamRef": "data.tabler-package@1.0.0",
+    "license": "MIT",
+    "attribution": "Tabler Icons, MIT License - https://github.com/tabler/tabler-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M12 12l8 -4.5",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M12 12l0 9",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M12 12l-8 -4.5",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-5",
+            "kind": "path",
+            "d": "M16 5.25l-8 4.5",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:edcba5b9f7f1a7fcc67589f02a2076b1b4e87ed1e12907710f5c1030d0513764",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:54.873Z"
+  }
+}

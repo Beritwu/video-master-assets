@@ -1,0 +1,110 @@
+{
+  "pin": {
+    "id": "data.tabler-chart-donut",
+    "version": "1.0.0",
+    "digest": "sha256:b331593a0c7aff8b25386b889da86af32e9a947f63944f0e1865e527956b91d8"
+  },
+  "kind": "recipe",
+  "title": "Donut Chart",
+  "description": "Donut chart for share-of-total scenes.",
+  "tags": [
+    "data",
+    "chart",
+    "donut",
+    "analytics"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/chart-donut.svg",
+    "upstreamRef": "data.tabler-chart-donut@1.0.0",
+    "license": "MIT",
+    "attribution": "Tabler Icons, MIT License - https://github.com/tabler/tabler-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M10 3.2a9 9 0 1 0 10.8 10.8a1 1 0 0 0 -1 -1h-3.8a4.1 4.1 0 1 1 -5 -5v-4a.9 .9 0 0 0 -1 -.8",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M15 3.5a9 9 0 0 1 5.5 5.5h-4.5a9 9 0 0 0 -1 -1v-4.5",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:b331593a0c7aff8b25386b889da86af32e9a947f63944f0e1865e527956b91d8",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:54.783Z"
+  }
+}

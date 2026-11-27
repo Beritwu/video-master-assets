@@ -1,0 +1,115 @@
+{
+  "pin": {
+    "id": "ai.cohere",
+    "version": "1.0.0",
+    "digest": "sha256:4fd4a67633f9287e9aa68e90e624d214359ea73ce4917b56980bfa07567aaad5"
+  },
+  "kind": "recipe",
+  "title": "Cohere",
+  "description": "Cohere mark for enterprise language-model scenes.",
+  "tags": [
+    "ai",
+    "cohere",
+    "llm",
+    "enterprise"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/cohere-color.svg",
+    "upstreamRef": "ai.cohere@1.0.0",
+    "license": "MIT",
+    "attribution": "LobeHub Lobe Icons, MIT License - https://github.com/lobehub/lobe-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M8.128 14.099c.592 0 1.77-.033 3.398-.703 1.897-.781 5.672-2.2 8.395-3.656 1.905-1.018 2.74-2.366 2.74-4.18A4.56 4.56 0 0018.1 1H7.549A6.55 6.55 0 001 7.55c0 3.617 2.745 6.549 7.128 6.549z",
+            "fill": "#39594D",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M9.912 18.61a4.387 4.387 0 012.705-4.052l3.323-1.38c3.361-1.394 7.06 1.076 7.06 4.715a5.104 5.104 0 01-5.105 5.104l-3.597-.001a4.386 4.386 0 01-4.386-4.387z",
+            "fill": "#D18EE2",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M4.776 14.962A3.775 3.775 0 001 18.738v.489a3.776 3.776 0 007.551 0v-.49a3.775 3.775 0 00-3.775-3.775z",
+            "fill": "#FF7759",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-models",
+      "motionPreset": "pulse",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:4fd4a67633f9287e9aa68e90e624d214359ea73ce4917b56980bfa07567aaad5",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:52.853Z"
+  }
+}

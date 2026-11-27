@@ -1,0 +1,176 @@
+{
+  "pin": {
+    "id": "data.tabler-building-bank",
+    "version": "1.0.0",
+    "digest": "sha256:89a95c5f049409c138e7d3dd1536d7b30ce24525a1b7595ffb27e317d54da08e"
+  },
+  "kind": "recipe",
+  "title": "Bank",
+  "description": "Bank building for finance scenes.",
+  "tags": [
+    "data",
+    "finance",
+    "bank",
+    "business"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/building-bank.svg",
+    "upstreamRef": "data.tabler-building-bank@1.0.0",
+    "license": "MIT",
+    "attribution": "Tabler Icons, MIT License - https://github.com/tabler/tabler-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M3 21l18 0",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M3 10l18 0",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M5 6l7 -3l7 3",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M4 10l0 11",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-5",
+            "kind": "path",
+            "d": "M20 10l0 11",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-6",
+            "kind": "path",
+            "d": "M8 14l0 3",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-7",
+            "kind": "path",
+            "d": "M12 14l0 3",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "path-8",
+            "kind": "path",
+            "d": "M16 14l0 3",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:89a95c5f049409c138e7d3dd1536d7b30ce24525a1b7595ffb27e317d54da08e",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:54.642Z"
+  }
+}

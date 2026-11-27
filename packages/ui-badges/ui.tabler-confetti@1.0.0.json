@@ -1,0 +1,224 @@
+{
+  "pin": {
+    "id": "ui.tabler-confetti",
+    "version": "1.0.0",
+    "digest": "sha256:b5d20e554f0714aade44427f602e7831d277b9e707072432b7da43678e25a60d"
+  },
+  "kind": "recipe",
+  "title": "Confetti",
+  "description": "Confetti for celebration and launch scenes.",
+  "tags": [
+    "ui",
+    "badge",
+    "confetti",
+    "celebration"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/confetti.svg",
+    "upstreamRef": "ui.tabler-confetti@1.0.0",
+    "license": "MIT",
+    "attribution": "Tabler Icons, MIT License - https://github.com/tabler/tabler-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M4 5h2",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M5 4v2",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M11.5 4l-.5 2",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M18 5h2",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-5",
+            "kind": "path",
+            "d": "M19 4v2",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-6",
+            "kind": "path",
+            "d": "M15 9l-1 1",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-7",
+            "kind": "path",
+            "d": "M18 13l2 -.5",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-8",
+            "kind": "path",
+            "d": "M18 19h2",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-9",
+            "kind": "path",
+            "d": "M19 18v2",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-10",
+            "kind": "path",
+            "d": "M14 16.518l-6.518 -6.518l-4.39 9.58a1 1 0 0 0 1.329 1.329l9.579 -4.39",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ui-badges",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:b5d20e554f0714aade44427f602e7831d277b9e707072432b7da43678e25a60d",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:58.641Z"
+  }
+}

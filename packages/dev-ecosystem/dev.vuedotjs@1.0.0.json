@@ -1,0 +1,87 @@
+{
+  "pin": {
+    "id": "dev.vuedotjs",
+    "version": "1.0.0",
+    "digest": "sha256:afcd2d35104ad359d73f24ca3dd9e905a5375809f04d47526f3f4c3d2f4b49d7"
+  },
+  "kind": "recipe",
+  "title": "Vue.js",
+  "description": "Vue.js mark for progressive frontend scenes.",
+  "tags": [
+    "dev",
+    "vue",
+    "frontend",
+    "web"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/vuedotjs.svg",
+    "upstreamRef": "dev.vuedotjs@1.0.0",
+    "license": "CC0-1.0",
+    "attribution": "Simple Icons, CC0-1.0 - https://github.com/simple-icons/simple-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.264,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "dev-ecosystem",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:afcd2d35104ad359d73f24ca3dd9e905a5375809f04d47526f3f4c3d2f4b49d7",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:56.386Z"
+  }
+}

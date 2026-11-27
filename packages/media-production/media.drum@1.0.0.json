@@ -1,0 +1,179 @@
+{
+  "pin": {
+    "id": "media.drum",
+    "version": "1.0.0",
+    "digest": "sha256:57c25f8ce8e3342ed13b7d042f4ae50828ea7ae4a5b73f34b79a811c027965a0"
+  },
+  "kind": "recipe",
+  "title": "Drum",
+  "description": "Drum icon for rhythm and beat scenes.",
+  "tags": [
+    "media",
+    "drum",
+    "music",
+    "rhythm"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/drum.svg",
+    "upstreamRef": "media.drum@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "m2 2 8 8",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "m22 2-8 8",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "ellipse-3",
+            "kind": "ellipse",
+            "rx": 10,
+            "ry": 5,
+            "cx": 12,
+            "cy": 9,
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M7 13.4v7.9",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-5",
+            "kind": "path",
+            "d": "M12 14v8",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-6",
+            "kind": "path",
+            "d": "M17 13.4v7.9",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-7",
+            "kind": "path",
+            "d": "M2 9v8a10 5 0 0 0 20 0V9",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "media-production",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:57c25f8ce8e3342ed13b7d042f4ae50828ea7ae4a5b73f34b79a811c027965a0",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:56.699Z"
+  }
+}

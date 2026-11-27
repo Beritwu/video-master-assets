@@ -1,0 +1,193 @@
+{
+  "pin": {
+    "id": "nature-weather.cactus",
+    "version": "1.0.0",
+    "digest": "sha256:fe9fcaa3f5dcd0094c54a73cb4236f464e1746b75c619fe77a79fc1d4827cd94"
+  },
+  "kind": "recipe",
+  "title": "Cactus",
+  "description": "Cactus for desert and resilience scenes.",
+  "tags": [
+    "nature",
+    "cactus",
+    "desert",
+    "resilience"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f335.svg",
+    "upstreamRef": "nature-weather.cactus@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M30 4c-2.209 0-4 1.791-4 4v9.125c0 1.086-.887 1.96-2 2.448V6c0-3.313-2.687-6-6-6s-6 2.687-6 6v17.629c-1.122-.475-2-1.371-2-2.504V16c0-2.209-1.791-4-4-4s-4 1.791-4 4v7c0 2.209 1.75 3.875 3.375 4.812 1.244.718 4.731 1.6 6.625 1.651V33c0 3.313 12 3.313 12 0v-7.549c1.981-.119 5.291-.953 6.479-1.639C32.104 22.875 34 21.209 34 19V8c0-2.209-1.791-4-4-4z",
+            "fill": "#77B255",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.72,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "fill": "#3E721D",
+            "children": [
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 12,
+                "cy": 6,
+                "r": 1
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 23,
+                "cy": 3,
+                "r": 1
+              },
+              {
+                "id": "circle-5",
+                "kind": "circle",
+                "cx": 21,
+                "cy": 9,
+                "r": 1
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 14,
+                "cy": 16,
+                "r": 1
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 20,
+                "cy": 20,
+                "r": 1
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 13,
+                "cy": 26,
+                "r": 1
+              },
+              {
+                "id": "circle-9",
+                "kind": "circle",
+                "cx": 5,
+                "cy": 27,
+                "r": 1
+              },
+              {
+                "id": "circle-10",
+                "kind": "circle",
+                "cx": 9,
+                "cy": 20,
+                "r": 1
+              },
+              {
+                "id": "circle-11",
+                "kind": "circle",
+                "cx": 2,
+                "cy": 18,
+                "r": 1
+              },
+              {
+                "id": "circle-12",
+                "kind": "circle",
+                "cx": 34,
+                "cy": 8,
+                "r": 1
+              },
+              {
+                "id": "circle-13",
+                "kind": "circle",
+                "cx": 28,
+                "cy": 11,
+                "r": 1
+              },
+              {
+                "id": "circle-14",
+                "kind": "circle",
+                "cx": 32,
+                "cy": 16,
+                "r": 1
+              },
+              {
+                "id": "circle-15",
+                "kind": "circle",
+                "cx": 29,
+                "cy": 24,
+                "r": 1
+              },
+              {
+                "id": "circle-16",
+                "kind": "circle",
+                "cx": 22,
+                "cy": 30,
+                "r": 1
+              }
+            ],
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.72,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "nature-weather",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:fe9fcaa3f5dcd0094c54a73cb4236f464e1746b75c619fe77a79fc1d4827cd94",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:57.346Z"
+  }
+}

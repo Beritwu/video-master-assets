@@ -1,0 +1,149 @@
+{
+  "pin": {
+    "id": "storybook.gift",
+    "version": "1.0.0",
+    "digest": "sha256:71e0056eb4c42441f0e7b5a5c0d45ed99dddab686aff7f8aa790bf74f9d4ae4f"
+  },
+  "kind": "recipe",
+  "title": "Gift",
+  "description": "Gift box for surprise and celebration scenes.",
+  "tags": [
+    "storybook",
+    "gift",
+    "surprise",
+    "celebration"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f381.svg",
+    "upstreamRef": "storybook.gift@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M33 31c0 2.2-1.8 4-4 4H7c-2.2 0-4-1.8-4-4V14c0-2.2 1.8-4 4-4h22c2.2 0 4 1.8 4 4v17z",
+            "fill": "#FDD888",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M36 11c0 2.2-1.8 4-4 4H4c-2.2 0-4-1.8-4-4s1.8-4 4-4h28c2.2 0 4 1.8 4 4z",
+            "fill": "#FDD888",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M3 15h30v2H3z",
+            "fill": "#FCAB40",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M19 3h-2c-1.657 0-3 1.343-3 3v29h8V6c0-1.656-1.343-3-3-3z",
+            "fill": "#DA2F47",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-5",
+            "kind": "path",
+            "d": "M16 7c1.1 0 1.263-.516.361-1.147L9.639 1.147c-.902-.631-2.085-.366-2.631.589L4.992 5.264C4.446 6.219 4.9 7 6 7h10zm4 0c-1.1 0-1.263-.516-.361-1.147l6.723-4.706c.901-.631 2.085-.366 2.631.589l2.016 3.527C31.554 6.219 31.1 7 30 7H20z",
+            "fill": "#DA2F47",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "storybook",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:71e0056eb4c42441f0e7b5a5c0d45ed99dddab686aff7f8aa790bf74f9d4ae4f",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:57.957Z"
+  }
+}

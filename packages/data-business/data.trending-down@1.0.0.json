@@ -1,0 +1,96 @@
+{
+  "pin": {
+    "id": "data.trending-down",
+    "version": "1.0.0",
+    "digest": "sha256:1b2bb4567588f83b763b5e98be9b40eaf7859f65e113f84c9b49a22035c3f46b"
+  },
+  "kind": "recipe",
+  "title": "Trending Down",
+  "description": "Downward trend for decline and risk scenes.",
+  "tags": [
+    "data",
+    "chart",
+    "trend",
+    "decline"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/trending-down.svg",
+    "upstreamRef": "data.trending-down@1.0.0",
+    "license": "ISC",
+    "attribution": "Lucide Icons, ISC License - https://github.com/lucide-icons/lucide"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M16 17h6v-6",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "m22 17-8.5-8.5-5 5L2 7",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "data-business",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:1b2bb4567588f83b763b5e98be9b40eaf7859f65e113f84c9b49a22035c3f46b",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:54.910Z"
+  }
+}

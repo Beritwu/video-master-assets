@@ -1,0 +1,80 @@
+{
+  "pin": {
+    "id": "ai.replicate",
+    "version": "1.0.0",
+    "digest": "sha256:a144a9cd0c6eea60bff851bb602a2ad8652f20790e464648856673e08c0b4cc2"
+  },
+  "kind": "recipe",
+  "title": "Replicate",
+  "description": "Replicate mark for hosted model API scenes.",
+  "tags": [
+    "ai",
+    "replicate",
+    "api",
+    "models"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/replicate.svg",
+    "upstreamRef": "ai.replicate@1.0.0",
+    "license": "MIT",
+    "attribution": "LobeHub Lobe Icons, MIT License - https://github.com/lobehub/lobe-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M22 10.552v2.26h-7.932V22H11.54V10.552H22zM22 2v2.264H4.528V22H2V2h20zm0 4.276V8.54H9.296V22H6.768V6.276H22z",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-models",
+      "motionPreset": "pulse",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:a144a9cd0c6eea60bff851bb602a2ad8652f20790e464648856673e08c0b4cc2",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:53.808Z"
+  }
+}

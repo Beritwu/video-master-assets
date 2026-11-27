@@ -1,0 +1,496 @@
+{
+  "pin": {
+    "id": "characters-mascot.crown",
+    "version": "1.0.0",
+    "digest": "sha256:92b207f857326ddaab11ca66eee1d3c1d4b14e4d6cba413de23dfa2632226ede"
+  },
+  "kind": "recipe",
+  "title": "Crown",
+  "description": "Crown for royalty and championship scenes.",
+  "tags": [
+    "characters",
+    "crown",
+    "royalty",
+    "winner"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f451.svg",
+    "upstreamRef": "characters-mascot.crown@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M14.174 17.075L6.75 7.594l-3.722 9.481z",
+            "fill": "#F4900C",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M17.938 5.534l-6.563 12.389H24.5z",
+            "fill": "#F4900C",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-3",
+            "kind": "path",
+            "d": "M21.826 17.075l7.424-9.481 3.722 9.481z",
+            "fill": "#F4900C",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-4",
+            "kind": "path",
+            "d": "M28.669 15.19L23.887 3.523l-5.88 11.668-.007.003-.007-.004-5.88-11.668L7.331 15.19C4.197 10.833 1.28 8.042 1.28 8.042S3 20.75 3 33h30c0-12.25 1.72-24.958 1.72-24.958s-2.917 2.791-6.051 7.148z",
+            "fill": "#FFCC4D",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-5",
+            "kind": "circle",
+            "cx": 17.957,
+            "cy": 22,
+            "r": 3.688,
+            "fill": "#5C913B",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-6",
+            "kind": "circle",
+            "cx": 26.463,
+            "cy": 22,
+            "r": 2.412,
+            "fill": "#981CEB",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-7",
+            "kind": "circle",
+            "cx": 32.852,
+            "cy": 22,
+            "r": 1.986,
+            "fill": "#DD2E44",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-8",
+            "kind": "circle",
+            "cx": 9.45,
+            "cy": 22,
+            "r": 2.412,
+            "fill": "#981CEB",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-9",
+            "kind": "circle",
+            "cx": 3.061,
+            "cy": 22,
+            "r": 1.986,
+            "fill": "#DD2E44",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-10",
+            "kind": "path",
+            "d": "M33 34H3c-.552 0-1-.447-1-1s.448-1 1-1h30c.553 0 1 .447 1 1s-.447 1-1 1zm0-3.486H3c-.552 0-1-.447-1-1s.448-1 1-1h30c.553 0 1 .447 1 1s-.447 1-1 1z",
+            "fill": "#FFAC33",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-11",
+            "kind": "circle",
+            "cx": 1.447,
+            "cy": 8.042,
+            "r": 1.407,
+            "fill": "#FFCC4D",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-12",
+            "kind": "circle",
+            "cx": 6.75,
+            "cy": 7.594,
+            "r": 1.192,
+            "fill": "#F4900C",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-13",
+            "kind": "circle",
+            "cx": 12.113,
+            "cy": 3.523,
+            "r": 1.784,
+            "fill": "#FFCC4D",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-14",
+            "kind": "circle",
+            "cx": 34.553,
+            "cy": 8.042,
+            "r": 1.407,
+            "fill": "#FFCC4D",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-15",
+            "kind": "circle",
+            "cx": 29.25,
+            "cy": 7.594,
+            "r": 1.192,
+            "fill": "#F4900C",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-16",
+            "kind": "circle",
+            "cx": 23.887,
+            "cy": 3.523,
+            "r": 1.784,
+            "fill": "#FFCC4D",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-17",
+            "kind": "circle",
+            "cx": 17.938,
+            "cy": 5.534,
+            "r": 1.784,
+            "fill": "#F4900C",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.035,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 1
+              },
+              "ty": {
+                "wave": "cos",
+                "amp": 0.39599999999999996,
+                "periodFrames": 90,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "characters-mascot",
+      "motionPreset": "breathe",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:92b207f857326ddaab11ca66eee1d3c1d4b14e4d6cba413de23dfa2632226ede",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:54.142Z"
+  }
+}

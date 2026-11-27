@@ -299,16 +299,25 @@ async function main() {
     const list = JSON.parse(readFileSync(manifestPath, "utf8"));
     let ok = 0;
     const errors = [];
-    for (const item of list) {
-      try {
-        const res = await ingestOne(item);
-        ok += 1;
-        console.log(`[OK] ${res.category}/${item.id}@${item.version || "1.0.0"} -> ${res.envelope.pin.digest.slice(0, 19)}...`);
-      } catch (err) {
-        errors.push({ id: item.id, error: err instanceof Error ? err.message : String(err) });
-        console.error(`[FAIL] ${item.id}: ${err instanceof Error ? err.message : String(err)}`);
+    const concurrency = 10;
+    let cursor = 0;
+    async function worker() {
+      while (cursor < list.length) {
+        const idx = cursor++;
+        const item = list[idx];
+        try {
+          const res = await ingestOne(item);
+          ok += 1;
+          console.log(
+            `[OK] ${res.category}/${item.id}@${item.version || "1.0.0"} -> ${res.envelope.pin.digest.slice(0, 19)}...`,
+          );
+        } catch (err) {
+          errors.push({ id: item.id, error: err instanceof Error ? err.message : String(err) });
+          console.error(`[FAIL] ${item.id}: ${err instanceof Error ? err.message : String(err)}`);
+        }
       }
     }
+    await Promise.all(Array.from({ length: Math.min(concurrency, list.length) }, () => worker()));
     const catalog = rebuildCatalog();
     console.log(
       `\nSummary: ingested=${ok}, failed=${errors.length}, totalInCatalog=${catalog.totalCount}`,

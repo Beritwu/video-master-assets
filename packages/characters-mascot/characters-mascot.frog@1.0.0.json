@@ -1,0 +1,212 @@
+{
+  "pin": {
+    "id": "characters-mascot.frog",
+    "version": "1.0.0",
+    "digest": "sha256:6dfd844da654a50cfcd832d349466831b72b86c3127c3f85153487c249e37230"
+  },
+  "kind": "recipe",
+  "title": "Frog",
+  "description": "Frog for fun and spring scenes.",
+  "tags": [
+    "characters",
+    "frog",
+    "animal",
+    "fun"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f438.svg",
+    "upstreamRef": "characters-mascot.frog@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M36 22c0 7.456-8.059 12-18 12S0 29.456 0 22 8.059 7 18 7s18 7.544 18 15z",
+            "fill": "#C6E5B3",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "path-2",
+            "kind": "path",
+            "d": "M31.755 12.676C33.123 11.576 34 9.891 34 8c0-3.313-2.687-6-6-6-2.861 0-5.25 2.004-5.851 4.685-1.288-.483-2.683-.758-4.149-.758-1.465 0-2.861.275-4.149.758C13.25 4.004 10.861 2 8 2 4.687 2 2 4.687 2 8c0 1.891.877 3.576 2.245 4.676C1.6 15.356 0 18.685 0 22c0 7.456 8.059 1 18 1s18 6.456 18-1c0-3.315-1.6-6.644-4.245-9.324z",
+            "fill": "#77B255",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-3",
+            "kind": "circle",
+            "cx": 7.5,
+            "cy": 7.5,
+            "r": 3.5,
+            "fill": "#FFF",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-4",
+            "kind": "circle",
+            "cx": 7.5,
+            "cy": 7.5,
+            "r": 1.5,
+            "fill": "#292F33",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-5",
+            "kind": "circle",
+            "cx": 28.5,
+            "cy": 7.5,
+            "r": 3.5,
+            "fill": "#FFF",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-6",
+            "kind": "circle",
+            "cx": 28.5,
+            "cy": 7.5,
+            "r": 1.5,
+            "fill": "#292F33",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-7",
+            "kind": "circle",
+            "cx": 14,
+            "cy": 20,
+            "r": 1,
+            "fill": "#5C913B",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "circle-8",
+            "kind": "circle",
+            "cx": 22,
+            "cy": 20,
+            "r": 1,
+            "fill": "#5C913B",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "characters-mascot",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:6dfd844da654a50cfcd832d349466831b72b86c3127c3f85153487c249e37230",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:54.279Z"
+  }
+}

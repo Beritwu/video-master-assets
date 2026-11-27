@@ -1,0 +1,164 @@
+{
+  "pin": {
+    "id": "nature-weather.full-moon",
+    "version": "1.0.0",
+    "digest": "sha256:9309731e49b7f282bd895cef0228906a0df9aff79725a6eebbc90bfbb079277c"
+  },
+  "kind": "recipe",
+  "title": "Full Moon",
+  "description": "Full moon for night and lunar scenes.",
+  "tags": [
+    "nature",
+    "moon",
+    "night",
+    "lunar"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/1f315.svg",
+    "upstreamRef": "nature-weather.full-moon@1.0.0",
+    "license": "CC-BY-4.0",
+    "attribution": "Twemoji by X/Twitter contributors, CC-BY-4.0 - https://github.com/jdecked/twemoji"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 36,
+        "viewBoxHeight": 36,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "circle-1",
+            "kind": "circle",
+            "cx": 18,
+            "cy": 18,
+            "r": 18,
+            "fill": "#FFD983",
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          },
+          {
+            "id": "g-2",
+            "kind": "group",
+            "fill": "#FFCC4D",
+            "children": [
+              {
+                "id": "circle-3",
+                "kind": "circle",
+                "cx": 10.5,
+                "cy": 8.5,
+                "r": 3.5
+              },
+              {
+                "id": "circle-4",
+                "kind": "circle",
+                "cx": 20,
+                "cy": 17,
+                "r": 3
+              },
+              {
+                "id": "circle-5",
+                "kind": "circle",
+                "cx": 24.5,
+                "cy": 28.5,
+                "r": 3.5
+              },
+              {
+                "id": "circle-6",
+                "kind": "circle",
+                "cx": 22,
+                "cy": 5,
+                "r": 2
+              },
+              {
+                "id": "circle-7",
+                "kind": "circle",
+                "cx": 3,
+                "cy": 18,
+                "r": 1
+              },
+              {
+                "id": "circle-8",
+                "kind": "circle",
+                "cx": 30,
+                "cy": 9,
+                "r": 1
+              },
+              {
+                "id": "circle-9",
+                "kind": "circle",
+                "cx": 15,
+                "cy": 31,
+                "r": 1
+              },
+              {
+                "id": "circle-10",
+                "kind": "circle",
+                "cx": 32,
+                "cy": 19,
+                "r": 2
+              },
+              {
+                "id": "circle-11",
+                "kind": "circle",
+                "cx": 10,
+                "cy": 23,
+                "r": 2
+              }
+            ],
+            "animate": {
+              "scale": {
+                "wave": "sin",
+                "amp": 0.055,
+                "periodFrames": 60,
+                "phase": 0,
+                "base": 1
+              },
+              "pivotX": 18,
+              "pivotY": 18
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "nature-weather",
+      "motionPreset": "pulse",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:9309731e49b7f282bd895cef0228906a0df9aff79725a6eebbc90bfbb079277c",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:57.629Z"
+  }
+}

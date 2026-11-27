@@ -1,0 +1,78 @@
+{
+  "pin": {
+    "id": "dev.git",
+    "version": "1.0.0",
+    "digest": "sha256:ef8cd622d82d71520ef9d6fc4ffce43a88d778c5bc7017f33d35189cff347d08"
+  },
+  "kind": "recipe",
+  "title": "Git",
+  "description": "Git branch mark for version-control scenes.",
+  "tags": [
+    "dev",
+    "git",
+    "version-control",
+    "code"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/git.svg",
+    "upstreamRef": "dev.git@1.0.0",
+    "license": "CC0-1.0",
+    "attribution": "Simple Icons, CC0-1.0 - https://github.com/simple-icons/simple-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z",
+            "animate": {
+              "ty": {
+                "wave": "sin",
+                "amp": 0.48,
+                "periodFrames": 72,
+                "phase": 0,
+                "base": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "dev-ecosystem",
+      "motionPreset": "float",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:ef8cd622d82d71520ef9d6fc4ffce43a88d778c5bc7017f33d35189cff347d08",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:55.363Z"
+  }
+}

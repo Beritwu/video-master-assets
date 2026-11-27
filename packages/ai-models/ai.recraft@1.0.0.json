@@ -1,0 +1,80 @@
+{
+  "pin": {
+    "id": "ai.recraft",
+    "version": "1.0.0",
+    "digest": "sha256:5758278c206e392ae9b85c11faf7a79363e88fb818e8ac0974ddd9a29fafee96"
+  },
+  "kind": "recipe",
+  "title": "Recraft",
+  "description": "Recraft mark for brand-safe image generation.",
+  "tags": [
+    "ai",
+    "recraft",
+    "image",
+    "design"
+  ],
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/recraft.svg",
+    "upstreamRef": "ai.recraft@1.0.0",
+    "license": "MIT",
+    "attribution": "LobeHub Lobe Icons, MIT License - https://github.com/lobehub/lobe-icons"
+  },
+  "requires": {
+    "adapterId": "remotion",
+    "rigFamily": "vm-humanoid-v1"
+  },
+  "payload": {
+    "schemaVersion": 1,
+    "capabilityId": "vcg.vector.scene",
+    "defaultParams": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 720,
+      "opacity": 1,
+      "scene": {
+        "viewBoxWidth": 24,
+        "viewBoxHeight": 24,
+        "background": "transparent",
+        "nodes": [
+          {
+            "id": "path-1",
+            "kind": "path",
+            "d": "M18.937 16.017h-6.42c4.293-1.067 6.45-3.727 6.45-7.435C18.968 4.01 15.322 1 10.997 1 7.69 1 5.125 3.966 5.125 8.725c0 1.514.309 3.152.71 4.45H3.488L1.201 23h8.598v-6.982L13.906 23H22.8zm-8.366-2.929c-1.064 0-2.09-1.806-2.09-4.41 0-2.465 1.026-4.202 2.09-4.202s2.09 1.736 2.09 4.202c0 2.604-1.026 4.41-2.09 4.41",
+            "animate": {
+              "rotateDeg": {
+                "wave": "sin",
+                "amp": 5,
+                "periodFrames": 84,
+                "phase": 0,
+                "base": 0
+              },
+              "pivotX": 12,
+              "pivotY": 12
+            }
+          }
+        ]
+      }
+    },
+    "dependencies": [],
+    "metadata": {
+      "category": "ai-models",
+      "motionPreset": "sway",
+      "strippedTags": [],
+      "elementCount": 0
+    }
+  },
+  "proof": {
+    "candidateDigest": "sha256:5758278c206e392ae9b85c11faf7a79363e88fb818e8ac0974ddd9a29fafee96",
+    "passed": true,
+    "checks": [
+      "svg-sanitizer",
+      "vcg.vector.scene-schema",
+      "permissive-license"
+    ],
+    "verifiedAt": "2026-11-27T15:49:53.818Z"
+  }
+}
