@@ -1,0 +1,243 @@
+{
+  "pin": {
+    "id": "art-deco.gatsby-gold",
+    "version": "1.0.0",
+    "digest": "sha256:1ba37047533e97c8dfbb208190d3ec3406249ecec1b68b12d8fd990fb280ab10"
+  },
+  "kind": "style-pack",
+  "title": "Gatsby Gold (vcg.art.art-deco)",
+  "description": "1920s art-deco title card with gold sunrays, stepped arches and a black-tie Gatsby luxury mood.",
+  "tags": [
+    "style-pack",
+    "native-art",
+    "art-deco",
+    "gatsby gold"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/style-algorithms/art-deco.gatsby-gold",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master native art style variant art-deco.gatsby-gold (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-native",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "THE GREAT GATSBY",
+      "description": "Display title."
+    },
+    {
+      "name": "subtitle",
+      "type": "string",
+      "required": false,
+      "defaultValue": "LONG ISLAND · 1926",
+      "description": "Secondary line."
+    },
+    {
+      "name": "rayCount",
+      "type": "number",
+      "required": false,
+      "defaultValue": 36,
+      "description": "Sunray count."
+    },
+    {
+      "name": "archLayers",
+      "type": "number",
+      "required": false,
+      "defaultValue": 5,
+      "description": "Stepped arch layers."
+    },
+    {
+      "name": "sheenSpeed",
+      "type": "number",
+      "required": false,
+      "defaultValue": 1.1,
+      "description": "Gold sheen speed."
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "required": false,
+      "defaultValue": 1,
+      "description": "Motion tempo multiplier."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "1920s art-deco title card with gold sunrays, stepped arches and a black-tie Gatsby luxury mood.",
+    "domains": [
+      "art-deco",
+      "luxury",
+      "title-card",
+      "brand"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      48,
+      240
+    ],
+    "capacity": {
+      "textSlots": 2,
+      "maxHeadlineChars": 26,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "balanced",
+    "negativeUseCases": [
+      "playful kids explainer",
+      "neon cyberpunk montage",
+      "dense analytics UI"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "style-pack",
+    "requires": {
+      "adapterId": "renderer-native",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "THE GREAT GATSBY",
+        "description": "Display title."
+      },
+      {
+        "name": "subtitle",
+        "type": "string",
+        "required": false,
+        "defaultValue": "LONG ISLAND · 1926",
+        "description": "Secondary line."
+      },
+      {
+        "name": "rayCount",
+        "type": "number",
+        "required": false,
+        "defaultValue": 36,
+        "description": "Sunray count."
+      },
+      {
+        "name": "archLayers",
+        "type": "number",
+        "required": false,
+        "defaultValue": 5,
+        "description": "Stepped arch layers."
+      },
+      {
+        "name": "sheenSpeed",
+        "type": "number",
+        "required": false,
+        "defaultValue": 1.1,
+        "description": "Gold sheen speed."
+      },
+      {
+        "name": "tempo",
+        "type": "number",
+        "required": false,
+        "defaultValue": 1,
+        "description": "Motion tempo multiplier."
+      }
+    ],
+    "content": {
+      "kind": "style-pack",
+      "packId": "art-deco.gatsby-gold",
+      "algorithmId": "vcg.art.art-deco",
+      "variantId": "art-deco.gatsby-gold",
+      "label": "Gatsby Gold",
+      "palette": {
+        "backdrop": "#0b0b10",
+        "gold": "#d4af37",
+        "brass": "#8c6d1f",
+        "accent": "#f5e6a8",
+        "ink": "#05050a"
+      },
+      "data": {
+        "title": "THE GREAT GATSBY",
+        "subtitle": "LONG ISLAND · 1926",
+        "palette": {
+          "backdrop": "#0b0b10",
+          "gold": "#d4af37",
+          "brass": "#8c6d1f",
+          "accent": "#f5e6a8",
+          "ink": "#05050a"
+        },
+        "rayCount": 36,
+        "archLayers": 5,
+        "sheenSpeed": 1.1,
+        "tempo": 1
+      },
+      "starterInstances": []
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/style-algorithms/art-deco.gatsby-gold",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master native art style variant art-deco.gatsby-gold (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "1920s art-deco title card with gold sunrays, stepped arches and a black-tie Gatsby luxury mood.",
+      "domains": [
+        "art-deco",
+        "luxury",
+        "title-card",
+        "brand"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        48,
+        240
+      ],
+      "capacity": {
+        "textSlots": 2,
+        "maxHeadlineChars": 26,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "balanced",
+      "negativeUseCases": [
+        "playful kids explainer",
+        "neon cyberpunk montage",
+        "dense analytics UI"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "algorithmId": "vcg.art.art-deco",
+      "variantId": "art-deco.gatsby-gold",
+      "pureData": true,
+      "templateInstances": "none — pure-data native art variant",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

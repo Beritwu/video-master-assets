@@ -1,0 +1,243 @@
+{
+  "pin": {
+    "id": "art-deco.emerald-metropolis",
+    "version": "1.0.0",
+    "digest": "sha256:b22f977bf5f7df7e2af3831513f2c59b8e74efa7ec0574adc03634ddea3d7d29"
+  },
+  "kind": "style-pack",
+  "title": "Emerald Metropolis (vcg.art.art-deco)",
+  "description": "Emerald art-deco metropolis card with green-gold rays and stepped arches for architectural sci-fi branding.",
+  "tags": [
+    "style-pack",
+    "native-art",
+    "art-deco",
+    "emerald metropolis"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/style-algorithms/art-deco.emerald-metropolis",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master native art style variant art-deco.emerald-metropolis (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-native",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "METROPOLIS",
+      "description": "Display title."
+    },
+    {
+      "name": "subtitle",
+      "type": "string",
+      "required": false,
+      "defaultValue": "EMERALD CITY · 1927",
+      "description": "Secondary line."
+    },
+    {
+      "name": "rayCount",
+      "type": "number",
+      "required": false,
+      "defaultValue": 28,
+      "description": "Sunray count."
+    },
+    {
+      "name": "archLayers",
+      "type": "number",
+      "required": false,
+      "defaultValue": 4,
+      "description": "Stepped arch layers."
+    },
+    {
+      "name": "sheenSpeed",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.8,
+      "description": "Emerald sheen speed."
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.9,
+      "description": "Motion tempo multiplier."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "Emerald art-deco metropolis card with green-gold rays and stepped arches for architectural sci-fi branding.",
+    "domains": [
+      "art-deco",
+      "architecture",
+      "sci-fi",
+      "brand"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      48,
+      240
+    ],
+    "capacity": {
+      "textSlots": 2,
+      "maxHeadlineChars": 26,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "balanced",
+    "negativeUseCases": [
+      "warm storybook kids content",
+      "hand-drawn ukiyo-e",
+      "sports highlight reel"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "style-pack",
+    "requires": {
+      "adapterId": "renderer-native",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "METROPOLIS",
+        "description": "Display title."
+      },
+      {
+        "name": "subtitle",
+        "type": "string",
+        "required": false,
+        "defaultValue": "EMERALD CITY · 1927",
+        "description": "Secondary line."
+      },
+      {
+        "name": "rayCount",
+        "type": "number",
+        "required": false,
+        "defaultValue": 28,
+        "description": "Sunray count."
+      },
+      {
+        "name": "archLayers",
+        "type": "number",
+        "required": false,
+        "defaultValue": 4,
+        "description": "Stepped arch layers."
+      },
+      {
+        "name": "sheenSpeed",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.8,
+        "description": "Emerald sheen speed."
+      },
+      {
+        "name": "tempo",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.9,
+        "description": "Motion tempo multiplier."
+      }
+    ],
+    "content": {
+      "kind": "style-pack",
+      "packId": "art-deco.emerald-metropolis",
+      "algorithmId": "vcg.art.art-deco",
+      "variantId": "art-deco.emerald-metropolis",
+      "label": "Emerald Metropolis",
+      "palette": {
+        "backdrop": "#04140f",
+        "gold": "#2fbf8f",
+        "brass": "#146b4c",
+        "accent": "#a7f3d0",
+        "ink": "#010805"
+      },
+      "data": {
+        "title": "METROPOLIS",
+        "subtitle": "EMERALD CITY · 1927",
+        "palette": {
+          "backdrop": "#04140f",
+          "gold": "#2fbf8f",
+          "brass": "#146b4c",
+          "accent": "#a7f3d0",
+          "ink": "#010805"
+        },
+        "rayCount": 28,
+        "archLayers": 4,
+        "sheenSpeed": 0.8,
+        "tempo": 0.9
+      },
+      "starterInstances": []
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/style-algorithms/art-deco.emerald-metropolis",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master native art style variant art-deco.emerald-metropolis (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Emerald art-deco metropolis card with green-gold rays and stepped arches for architectural sci-fi branding.",
+      "domains": [
+        "art-deco",
+        "architecture",
+        "sci-fi",
+        "brand"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        48,
+        240
+      ],
+      "capacity": {
+        "textSlots": 2,
+        "maxHeadlineChars": 26,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "balanced",
+      "negativeUseCases": [
+        "warm storybook kids content",
+        "hand-drawn ukiyo-e",
+        "sports highlight reel"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "algorithmId": "vcg.art.art-deco",
+      "variantId": "art-deco.emerald-metropolis",
+      "pureData": true,
+      "templateInstances": "none — pure-data native art variant",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

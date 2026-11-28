@@ -1,0 +1,206 @@
+{
+  "pin": {
+    "id": "skill.S-05-voice-and-rhythm",
+    "version": "1.0.0",
+    "digest": "sha256:42f07217f76ac6717c1b71879f866239e34f78769e7f75436892c114c6d06c85"
+  },
+  "kind": "skill",
+  "title": "Voice and Rhythm",
+  "description": "Write for the ear, respect locale rate budgets and lead each spoken word with a 1–2 frame visual cue.",
+  "tags": [
+    "skill",
+    "director-skill",
+    "S-05",
+    "voice"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/director-skills/skill.S-05-voice-and-rhythm",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master director-skill specification S-05 (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "core-director-skills"
+  },
+  "slots": [],
+  "selectionMeta": {
+    "intentSummary": "Trim narration to picture-additive copy, hold locale rate budgets and sync each word with a 1–2 frame visual lead.",
+    "domains": [
+      "voice",
+      "narration",
+      "rhythm",
+      "captions"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      30,
+      1800
+    ],
+    "capacity": {
+      "textSlots": 0,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "measured",
+    "negativeUseCases": [
+      "silent visual-only shots",
+      "motion easing selection",
+      "style pack selection"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "skill",
+    "requires": {
+      "adapterId": "core-director-skills"
+    },
+    "dependencies": [],
+    "parameters": [],
+    "content": {
+      "kind": "skill",
+      "skillCode": "S-05",
+      "stage": "voice",
+      "version": "1.0.0",
+      "title": "Voice and Rhythm",
+      "summary": "Write for the ear, respect locale rate budgets and lead each spoken word with a 1–2 frame visual cue.",
+      "rules": [
+        {
+          "id": "S-05-R1",
+          "rule": "Trim spoken copy to what the picture cannot already show; write for the ear, not the page.",
+          "rationale": "Narration should add meaning, not duplicate captions."
+        },
+        {
+          "id": "S-05-R2",
+          "rule": "Respect locale rate budgets instead of racing the narrator.",
+          "rationale": "Overspeed narration is the fastest way to sound synthetic."
+        },
+        {
+          "id": "S-05-R3",
+          "rule": "Lead each spoken word with a 1–2 frame `@word:` visual cue so text and voice land together.",
+          "rationale": "A tiny visual lead makes sync feel intentional."
+        },
+        {
+          "id": "S-05-R4",
+          "rule": "Break sentences at breathing points and keep captions identical to the spoken copy.",
+          "rationale": "Mismatched captions break trust immediately."
+        }
+      ],
+      "antiSlopChecks": [
+        {
+          "id": "S-05-A1",
+          "check": "Narration stays inside the locale rate",
+          "failWhen": "the spoken rate exceeds the locale budget"
+        },
+        {
+          "id": "S-05-A2",
+          "check": "Visual cue leads by 1–2 frames",
+          "failWhen": "the `@word:` cue lags the audio or leads by more than 2 frames"
+        },
+        {
+          "id": "S-05-A3",
+          "check": "Captions mirror speech",
+          "failWhen": "caption text differs from the spoken copy"
+        },
+        {
+          "id": "S-05-A4",
+          "check": "Sentences breathe",
+          "failWhen": "a single sentence runs longer than 6 seconds without a pause"
+        }
+      ],
+      "numericBudgets": [
+        {
+          "key": "visualLeadMinFrames",
+          "value": 1,
+          "unit": "frames",
+          "description": "Minimum `@word:` visual lead."
+        },
+        {
+          "key": "visualLeadMaxFrames",
+          "value": 2,
+          "unit": "frames",
+          "description": "Maximum `@word:` visual lead."
+        },
+        {
+          "key": "zhCjkCharsPerSecond",
+          "value": 5,
+          "unit": "chars/s",
+          "description": "Comfortable Mandarin narration rate."
+        },
+        {
+          "key": "enWordsPerSecond",
+          "value": 2.8,
+          "unit": "words/s",
+          "description": "Comfortable English narration rate."
+        },
+        {
+          "key": "maxSentenceSeconds",
+          "value": 6,
+          "unit": "seconds",
+          "description": "Longest sentence before a breath."
+        }
+      ]
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/director-skills/skill.S-05-voice-and-rhythm",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master director-skill specification S-05 (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Trim narration to picture-additive copy, hold locale rate budgets and sync each word with a 1–2 frame visual lead.",
+      "domains": [
+        "voice",
+        "narration",
+        "rhythm",
+        "captions"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        30,
+        1800
+      ],
+      "capacity": {
+        "textSlots": 0,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "measured",
+      "negativeUseCases": [
+        "silent visual-only shots",
+        "motion easing selection",
+        "style pack selection"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "skillCode": "S-05",
+      "stage": "voice",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975",
+      "pureData": true
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

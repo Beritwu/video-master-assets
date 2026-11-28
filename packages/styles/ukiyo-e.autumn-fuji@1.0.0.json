@@ -1,0 +1,262 @@
+{
+  "pin": {
+    "id": "ukiyo-e.autumn-fuji",
+    "version": "1.0.0",
+    "digest": "sha256:ff9953f60e6e444fec58a93495d22304d7ec943217450d439c372a53e8322f4b"
+  },
+  "kind": "style-pack",
+  "title": "Autumn Fuji (vcg.art.ukiyo-e)",
+  "description": "Calm ukiyo-e Mount Fuji card at dusk with warm paper grain and a low-contrast woodblock palette.",
+  "tags": [
+    "style-pack",
+    "native-art",
+    "ukiyo-e",
+    "autumn fuji"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/style-algorithms/ukiyo-e.autumn-fuji",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master native art style variant ukiyo-e.autumn-fuji (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-native",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "AUTUMN FUJI",
+      "description": "Display title."
+    },
+    {
+      "name": "subtitle",
+      "type": "string",
+      "required": false,
+      "defaultValue": "MT. FUJI AT DUSK",
+      "description": "Secondary line."
+    },
+    {
+      "name": "hankoText",
+      "type": "string",
+      "required": false,
+      "defaultValue": "富",
+      "description": "Hanko seal glyph."
+    },
+    {
+      "name": "waveLayers",
+      "type": "number",
+      "required": false,
+      "defaultValue": 3,
+      "description": "Layered wave count."
+    },
+    {
+      "name": "sunElevation",
+      "type": "number",
+      "required": false,
+      "defaultValue": 48,
+      "description": "Sun elevation in degrees."
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.7,
+      "description": "Motion tempo multiplier."
+    },
+    {
+      "name": "paperGrain",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.65,
+      "description": "Paper grain strength."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "Calm ukiyo-e Mount Fuji card at dusk with warm paper grain and a low-contrast woodblock palette.",
+    "domains": [
+      "ukiyo-e",
+      "traditional",
+      "calm",
+      "documentary"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      60,
+      300
+    ],
+    "capacity": {
+      "textSlots": 2,
+      "maxHeadlineChars": 24,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "measured",
+    "negativeUseCases": [
+      "fast action trailer",
+      "neon nightlife montage",
+      "enterprise analytics"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "style-pack",
+    "requires": {
+      "adapterId": "renderer-native",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "AUTUMN FUJI",
+        "description": "Display title."
+      },
+      {
+        "name": "subtitle",
+        "type": "string",
+        "required": false,
+        "defaultValue": "MT. FUJI AT DUSK",
+        "description": "Secondary line."
+      },
+      {
+        "name": "hankoText",
+        "type": "string",
+        "required": false,
+        "defaultValue": "富",
+        "description": "Hanko seal glyph."
+      },
+      {
+        "name": "waveLayers",
+        "type": "number",
+        "required": false,
+        "defaultValue": 3,
+        "description": "Layered wave count."
+      },
+      {
+        "name": "sunElevation",
+        "type": "number",
+        "required": false,
+        "defaultValue": 48,
+        "description": "Sun elevation in degrees."
+      },
+      {
+        "name": "tempo",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.7,
+        "description": "Motion tempo multiplier."
+      },
+      {
+        "name": "paperGrain",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.65,
+        "description": "Paper grain strength."
+      }
+    ],
+    "content": {
+      "kind": "style-pack",
+      "packId": "ukiyo-e.autumn-fuji",
+      "algorithmId": "vcg.art.ukiyo-e",
+      "variantId": "ukiyo-e.autumn-fuji",
+      "label": "Autumn Fuji",
+      "palette": {
+        "paper": "#f7ecd0",
+        "indigo": "#2c4a6e",
+        "prussian": "#1e3550",
+        "foam": "#fdf8ec",
+        "sun": "#d97742",
+        "vermilion": "#b23a2c",
+        "ink": "#1a2430"
+      },
+      "data": {
+        "title": "AUTUMN FUJI",
+        "subtitle": "MT. FUJI AT DUSK",
+        "hankoText": "富",
+        "palette": {
+          "paper": "#f7ecd0",
+          "indigo": "#2c4a6e",
+          "prussian": "#1e3550",
+          "foam": "#fdf8ec",
+          "sun": "#d97742",
+          "vermilion": "#b23a2c",
+          "ink": "#1a2430"
+        },
+        "waveLayers": 3,
+        "sunElevation": 48,
+        "tempo": 0.7,
+        "paperGrain": 0.65
+      },
+      "starterInstances": []
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/style-algorithms/ukiyo-e.autumn-fuji",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master native art style variant ukiyo-e.autumn-fuji (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Calm ukiyo-e Mount Fuji card at dusk with warm paper grain and a low-contrast woodblock palette.",
+      "domains": [
+        "ukiyo-e",
+        "traditional",
+        "calm",
+        "documentary"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        60,
+        300
+      ],
+      "capacity": {
+        "textSlots": 2,
+        "maxHeadlineChars": 24,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "measured",
+      "negativeUseCases": [
+        "fast action trailer",
+        "neon nightlife montage",
+        "enterprise analytics"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "algorithmId": "vcg.art.ukiyo-e",
+      "variantId": "ukiyo-e.autumn-fuji",
+      "pureData": true,
+      "templateInstances": "none — pure-data native art variant",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

@@ -1,5 +1,17 @@
 #!/usr/bin/env node
 /**
+ * @deprecated LOSSY V1 INGESTER — do not use for new assets.
+ *
+ * This script fabricated `waves` motion arrays that the V1 runtime never
+ * executed and wrote bare `passed: true` proof booleans without any frame-hash
+ * evidence (see `catalog/INVENTORY-130.md`).
+ *
+ * Superseded by the 5-step lossless pipeline:
+ *   node scripts/ingest-v2-pipeline.mjs --help
+ *
+ * Retained only to reproduce the frozen 130-package `2c3da8d` baseline.
+ */
+/**
  * Ingest real multi-layer AI-generated animated SVG scenes, mascots, suites & banners
  * from `imMamdouhaboammar/vibe-svgs` (MIT) into `packages/ai-animated-scenes/`.
  *

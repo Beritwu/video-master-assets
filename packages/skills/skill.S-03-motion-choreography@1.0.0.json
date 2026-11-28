@@ -1,0 +1,206 @@
+{
+  "pin": {
+    "id": "skill.S-03-motion-choreography",
+    "version": "1.0.0",
+    "digest": "sha256:ab1daeeeea3af2ec323efe851f6a915d0f9fab91421ead554746e69a7097a621"
+  },
+  "kind": "skill",
+  "title": "Motion Choreography",
+  "description": "Snappy entrances, faster exits, tight stagger and at most one elastic bounce per shot.",
+  "tags": [
+    "skill",
+    "director-skill",
+    "S-03",
+    "motion"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/director-skills/skill.S-03-motion-choreography",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master director-skill specification S-03 (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "core-director-skills"
+  },
+  "slots": [],
+  "selectionMeta": {
+    "intentSummary": "Choreograph short-shot entrances and exits with 3–5 frame stagger and at most one hero elastic bounce.",
+    "domains": [
+      "motion",
+      "choreography",
+      "animation",
+      "pacing"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      12,
+      240
+    ],
+    "capacity": {
+      "textSlots": 0,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "snappy",
+    "negativeUseCases": [
+      "story spine planning",
+      "static poster layout",
+      "narration rate budgeting"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "skill",
+    "requires": {
+      "adapterId": "core-director-skills"
+    },
+    "dependencies": [],
+    "parameters": [],
+    "content": {
+      "kind": "skill",
+      "skillCode": "S-03",
+      "stage": "motion",
+      "version": "1.0.0",
+      "title": "Motion Choreography",
+      "summary": "Snappy entrances, faster exits, tight stagger and at most one elastic bounce per shot.",
+      "rules": [
+        {
+          "id": "S-03-R1",
+          "rule": "Enter fast and leave faster: set the exit duration to roughly 70% of the entrance duration.",
+          "rationale": "Exits that linger steal attention from the next beat."
+        },
+        {
+          "id": "S-03-R2",
+          "rule": "Stagger sibling elements by 3–5 frames; never animate a whole group in perfect unison.",
+          "rationale": "A small stagger reads as intentional choreography."
+        },
+        {
+          "id": "S-03-R3",
+          "rule": "Allow at most one explicit elastic/spring bounce per shot, and only on the hero element.",
+          "rationale": "Repeated bounce is the most recognizable AI-slop tell."
+        },
+        {
+          "id": "S-03-R4",
+          "rule": "Tie every motion to hierarchy or causality; remove motion that carries no meaning.",
+          "rationale": "Motion is information, not decoration."
+        }
+      ],
+      "antiSlopChecks": [
+        {
+          "id": "S-03-A1",
+          "check": "Exit is faster than entrance",
+          "failWhen": "exit duration is >= entrance duration"
+        },
+        {
+          "id": "S-03-A2",
+          "check": "Stagger is in range",
+          "failWhen": "stagger is below 3 frames or above 5 frames"
+        },
+        {
+          "id": "S-03-A3",
+          "check": "At most one elastic bounce",
+          "failWhen": "two or more elements use spring/elastic easing in one shot"
+        },
+        {
+          "id": "S-03-A4",
+          "check": "Every element moves for a reason",
+          "failWhen": "decorative motion is applied to non-hierarchical or background elements"
+        }
+      ],
+      "numericBudgets": [
+        {
+          "key": "exitSpeedupRatio",
+          "value": 0.7,
+          "unit": "ratio",
+          "description": "Exit duration is ~30% shorter than the entrance."
+        },
+        {
+          "key": "staggerMinFrames",
+          "value": 3,
+          "unit": "frames",
+          "description": "Minimum sibling stagger."
+        },
+        {
+          "key": "staggerMaxFrames",
+          "value": 5,
+          "unit": "frames",
+          "description": "Maximum sibling stagger."
+        },
+        {
+          "key": "maxElasticBouncesPerShot",
+          "value": 1,
+          "unit": "bounce",
+          "description": "One explicit elastic bounce at most."
+        },
+        {
+          "key": "snappyEnterFrames",
+          "value": 10,
+          "unit": "frames",
+          "description": "Target entrance length for a snappy reveal."
+        }
+      ]
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/director-skills/skill.S-03-motion-choreography",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master director-skill specification S-03 (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Choreograph short-shot entrances and exits with 3–5 frame stagger and at most one hero elastic bounce.",
+      "domains": [
+        "motion",
+        "choreography",
+        "animation",
+        "pacing"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        12,
+        240
+      ],
+      "capacity": {
+        "textSlots": 0,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "snappy",
+      "negativeUseCases": [
+        "story spine planning",
+        "static poster layout",
+        "narration rate budgeting"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "skillCode": "S-03",
+      "stage": "motion",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975",
+      "pureData": true
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

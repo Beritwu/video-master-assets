@@ -1,5 +1,19 @@
 #!/usr/bin/env node
 /**
+ * @deprecated LOSSY V1 INGESTER — do not use for new assets.
+ *
+ * This script only extracts palette colours from Remotion `.tsx` sources and
+ * paints them into generic rect/circle previews. The resulting 39 packages are
+ * NOT native art algorithms and were never render-verified (see
+ * `catalog/INVENTORY-130.md`).
+ *
+ * Superseded by the 5-step lossless pipeline:
+ *   node scripts/ingest-v2-pipeline.mjs --help
+ *   node scripts/seed-v2-packages.mjs
+ *
+ * Retained only to reproduce the frozen 130-package `2c3da8d` baseline.
+ */
+/**
  * Extract all 39 Remotion code-drawn animation styles from `deenukhan/animation-styles` (MIT)
  * into Video Master `style-pack` envelopes (`packages/style-packs/style.<slug>@1.0.0.json`).
  *

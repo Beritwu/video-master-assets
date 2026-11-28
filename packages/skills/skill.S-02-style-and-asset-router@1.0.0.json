@@ -1,0 +1,210 @@
+{
+  "pin": {
+    "id": "skill.S-02-style-and-asset-router",
+    "version": "1.0.0",
+    "digest": "sha256:63cd516289531c6e095ae4123b59b22f72424e7dddbf33595602344d904a001d"
+  },
+  "kind": "skill",
+  "title": "Style and Asset Router",
+  "description": "Lock one StylePack per film, compose environment + layout + subject, and route honestly through the three-stage selector.",
+  "tags": [
+    "skill",
+    "director-skill",
+    "S-02",
+    "asset-route"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/director-skills/skill.S-02-style-and-asset-router",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master director-skill specification S-02 (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "core-director-skills"
+  },
+  "slots": [],
+  "selectionMeta": {
+    "intentSummary": "Lock a single StylePack, compose environment/layout/subject, then route every asset decision through the three-stage selector and its gap tickets.",
+    "domains": [
+      "asset-selection",
+      "style",
+      "routing",
+      "governance"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      30,
+      1800
+    ],
+    "capacity": {
+      "textSlots": 0,
+      "acceptsMediaSlot": true
+    },
+    "tempo": "measured",
+    "negativeUseCases": [
+      "authoring a single visual asset",
+      "mixing multiple style systems in one film",
+      "forcing an asset when selector confidence is low"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "skill",
+    "requires": {
+      "adapterId": "core-director-skills"
+    },
+    "dependencies": [],
+    "parameters": [],
+    "content": {
+      "kind": "skill",
+      "skillCode": "S-02",
+      "stage": "asset-route",
+      "version": "1.0.0",
+      "title": "Style and Asset Router",
+      "summary": "Lock one StylePack per film, compose environment + layout + subject, and route honestly through the three-stage selector.",
+      "rules": [
+        {
+          "id": "S-02-R1",
+          "rule": "Lock exactly one StylePack for the whole film; never mix two visual systems in one piece.",
+          "rationale": "A single palette/type system is the cheapest signal of craft."
+        },
+        {
+          "id": "S-02-R2",
+          "rule": "Compose environment, layout and subject explicitly before choosing any library component.",
+          "rationale": "Component choice must serve a planned composition, not replace it."
+        },
+        {
+          "id": "S-02-R3",
+          "rule": "Run Stage 1 hard filter → Stage 2 recall → Stage 3 SelectorPort and accept only a pin returned by the library.",
+          "rationale": "Never invent or hand-type a library pin."
+        },
+        {
+          "id": "S-02-R4",
+          "rule": "When selector confidence is below 0.65, respect the typed AssetGapTicket instead of forcing a bad match.",
+          "rationale": "An honest gap is cheaper than a wrong asset."
+        },
+        {
+          "id": "S-02-R5",
+          "rule": "Route photoreal B-roll/audio gaps to aigc-media and procedural effect/layout gaps to frontier-pack-authoring.",
+          "rationale": "The gap route names the only two legitimate remediation tracks."
+        }
+      ],
+      "antiSlopChecks": [
+        {
+          "id": "S-02-A1",
+          "check": "One locked StylePack",
+          "failWhen": "two or more palettes or font systems appear in one film"
+        },
+        {
+          "id": "S-02-A2",
+          "check": "Pins come from the selector",
+          "failWhen": "a pin is fabricated, guessed or copied from a description string"
+        },
+        {
+          "id": "S-02-A3",
+          "check": "Gap tickets are respected",
+          "failWhen": "a low-confidence gap is ignored and an unrelated asset is forced"
+        },
+        {
+          "id": "S-02-A4",
+          "check": "Selection metadata is concrete",
+          "failWhen": "intentSummary is boilerplate such as \"Community SVG\""
+        },
+        {
+          "id": "S-02-A5",
+          "check": "Licenses are allowed",
+          "failWhen": "a candidate is used outside the caller's allowedLicenses"
+        }
+      ],
+      "numericBudgets": [
+        {
+          "key": "stylePacksPerFilm",
+          "value": 1,
+          "unit": "pack",
+          "description": "A film locks one StylePack from first to last shot."
+        },
+        {
+          "key": "confidenceThreshold",
+          "value": 0.65,
+          "unit": "probability",
+          "description": "Minimum Stage-3 confidence before locking a pin."
+        },
+        {
+          "key": "selectorTopK",
+          "value": 15,
+          "unit": "candidates",
+          "description": "Stage-2 recall size handed to the SelectorPort."
+        },
+        {
+          "key": "maxDistinctFontFamilies",
+          "value": 2,
+          "unit": "families",
+          "description": "Heading + body at most; no third display face."
+        }
+      ]
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/director-skills/skill.S-02-style-and-asset-router",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master director-skill specification S-02 (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Lock a single StylePack, compose environment/layout/subject, then route every asset decision through the three-stage selector and its gap tickets.",
+      "domains": [
+        "asset-selection",
+        "style",
+        "routing",
+        "governance"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        30,
+        1800
+      ],
+      "capacity": {
+        "textSlots": 0,
+        "acceptsMediaSlot": true
+      },
+      "tempo": "measured",
+      "negativeUseCases": [
+        "authoring a single visual asset",
+        "mixing multiple style systems in one film",
+        "forcing an asset when selector confidence is low"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "skillCode": "S-02",
+      "stage": "asset-route",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975",
+      "pureData": true
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

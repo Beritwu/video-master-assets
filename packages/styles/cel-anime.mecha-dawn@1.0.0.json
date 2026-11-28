@@ -1,0 +1,231 @@
+{
+  "pin": {
+    "id": "cel-anime.mecha-dawn",
+    "version": "1.0.0",
+    "digest": "sha256:4315bed7ed3f5ecf790d1180426cbe2406e25fa3ab1c5cfec13e9ed22d44584a"
+  },
+  "kind": "style-pack",
+  "title": "Mecha Dawn (vcg.art.cel-anime)",
+  "description": "Mecha-dawn cel-anime card with a navy-to-amber sky, sakura particles and a disciplined pilot-briefing tone.",
+  "tags": [
+    "style-pack",
+    "native-art",
+    "cel-anime",
+    "mecha dawn"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/style-algorithms/cel-anime.mecha-dawn",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master native art style variant cel-anime.mecha-dawn (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-native",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "IRON DAWN",
+      "description": "Display title."
+    },
+    {
+      "name": "subtitle",
+      "type": "string",
+      "required": false,
+      "defaultValue": "MECHA DIVISION // PILOT 07",
+      "description": "Secondary line."
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.85,
+      "description": "Motion tempo multiplier."
+    },
+    {
+      "name": "particleCount",
+      "type": "number",
+      "required": false,
+      "defaultValue": 36,
+      "description": "Sakura particle count."
+    },
+    {
+      "name": "halationIntensity",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.35,
+      "description": "Glow halation strength."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "Mecha-dawn cel-anime card with a navy-to-amber sky, sakura particles and a disciplined pilot-briefing tone.",
+    "domains": [
+      "anime",
+      "mecha",
+      "sci-fi",
+      "trailer"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      48,
+      240
+    ],
+    "capacity": {
+      "textSlots": 2,
+      "maxHeadlineChars": 30,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "balanced",
+    "negativeUseCases": [
+      "soft lifestyle brand film",
+      "financial data dashboard",
+      "minimal editorial layout"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "style-pack",
+    "requires": {
+      "adapterId": "renderer-native",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "IRON DAWN",
+        "description": "Display title."
+      },
+      {
+        "name": "subtitle",
+        "type": "string",
+        "required": false,
+        "defaultValue": "MECHA DIVISION // PILOT 07",
+        "description": "Secondary line."
+      },
+      {
+        "name": "tempo",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.85,
+        "description": "Motion tempo multiplier."
+      },
+      {
+        "name": "particleCount",
+        "type": "number",
+        "required": false,
+        "defaultValue": 36,
+        "description": "Sakura particle count."
+      },
+      {
+        "name": "halationIntensity",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.35,
+        "description": "Glow halation strength."
+      }
+    ],
+    "content": {
+      "kind": "style-pack",
+      "packId": "cel-anime.mecha-dawn",
+      "algorithmId": "vcg.art.cel-anime",
+      "variantId": "cel-anime.mecha-dawn",
+      "label": "Mecha Dawn",
+      "palette": {
+        "skyTop": "#0b1d3a",
+        "skyBottom": "#f4a259",
+        "ink": "#0a0f1c",
+        "accent": "#ff7b00",
+        "highlight": "#fff3b0",
+        "shadow": "#1b263b"
+      },
+      "data": {
+        "title": "IRON DAWN",
+        "subtitle": "MECHA DIVISION // PILOT 07",
+        "palette": {
+          "skyTop": "#0b1d3a",
+          "skyBottom": "#f4a259",
+          "ink": "#0a0f1c",
+          "accent": "#ff7b00",
+          "highlight": "#fff3b0",
+          "shadow": "#1b263b"
+        },
+        "motif": "sakura",
+        "particleCount": 36,
+        "tempo": 0.85,
+        "halationIntensity": 0.35
+      },
+      "starterInstances": []
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/style-algorithms/cel-anime.mecha-dawn",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master native art style variant cel-anime.mecha-dawn (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Mecha-dawn cel-anime card with a navy-to-amber sky, sakura particles and a disciplined pilot-briefing tone.",
+      "domains": [
+        "anime",
+        "mecha",
+        "sci-fi",
+        "trailer"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        48,
+        240
+      ],
+      "capacity": {
+        "textSlots": 2,
+        "maxHeadlineChars": 30,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "balanced",
+      "negativeUseCases": [
+        "soft lifestyle brand film",
+        "financial data dashboard",
+        "minimal editorial layout"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "algorithmId": "vcg.art.cel-anime",
+      "variantId": "cel-anime.mecha-dawn",
+      "pureData": true,
+      "templateInstances": "none — pure-data native art variant",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

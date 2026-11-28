@@ -1,0 +1,213 @@
+{
+  "pin": {
+    "id": "skill.S-01-director-storyboard",
+    "version": "1.0.0",
+    "digest": "sha256:af6a921718b059d402cbdde1b002dcd8d558a76073b8bed4565cfd569145864f"
+  },
+  "kind": "skill",
+  "title": "Director Storyboard",
+  "description": "Lock a three-second hook, alternate shot scale and make every shot carry exactly one thesis before authoring.",
+  "tags": [
+    "skill",
+    "director-skill",
+    "S-01",
+    "storyboard"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/director-skills/skill.S-01-director-storyboard",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master director-skill specification S-01 (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "core-director-skills"
+  },
+  "slots": [],
+  "selectionMeta": {
+    "intentSummary": "Plan a film's shot spine: land a three-second hook, alternate shot scale and give every shot one thesis before authoring.",
+    "domains": [
+      "storyboard",
+      "narrative",
+      "planning",
+      "directing"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      30,
+      1800
+    ],
+    "capacity": {
+      "textSlots": 0,
+      "maxHeadlineChars": 22,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "balanced",
+    "negativeUseCases": [
+      "single-shot motion asset authoring",
+      "rendering or encoding a finished film",
+      "caption timing edits"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "skill",
+    "requires": {
+      "adapterId": "core-director-skills"
+    },
+    "dependencies": [],
+    "parameters": [],
+    "content": {
+      "kind": "skill",
+      "skillCode": "S-01",
+      "stage": "storyboard",
+      "version": "1.0.0",
+      "title": "Director Storyboard",
+      "summary": "Lock a three-second hook, alternate shot scale and make every shot carry exactly one thesis before authoring.",
+      "rules": [
+        {
+          "id": "S-01-R1",
+          "rule": "Open on a concrete subject or problem: the hero must be visible by frame 0, never a solid black or empty poster frame.",
+          "rationale": "The first three seconds decide whether the audience keeps watching."
+        },
+        {
+          "id": "S-01-R2",
+          "rule": "Alternate shot scale (wide establishing → focused detail → proof) and never repeat the same framing three shots in a row.",
+          "rationale": "Identical scale reads as a slide deck, not a film."
+        },
+        {
+          "id": "S-01-R3",
+          "rule": "Give every shot exactly one thesis and keep the headline at or below 22 CJK characters.",
+          "rationale": "One idea per shot is what a low-cost model can execute reliably."
+        },
+        {
+          "id": "S-01-R4",
+          "rule": "Assign every shot a narrative role (hook / turn / proof / payoff) and an explicit seam handoff to the next shot.",
+          "rationale": "Continuity is planned, not improvised in the prompt."
+        },
+        {
+          "id": "S-01-R5",
+          "rule": "End on a clean payoff and cap the final static hold at 42 frames.",
+          "rationale": "A long dead hold makes the film feel unfinished."
+        }
+      ],
+      "antiSlopChecks": [
+        {
+          "id": "S-01-A1",
+          "check": "Frame 0 shows the hero, title or real evidence",
+          "failWhen": "frame 0 is empty, solid black or a generic logo card"
+        },
+        {
+          "id": "S-01-A2",
+          "check": "Shot scale alternates",
+          "failWhen": "the same framing repeats for three consecutive shots"
+        },
+        {
+          "id": "S-01-A3",
+          "check": "Headline is one thesis",
+          "failWhen": "the headline exceeds 22 CJK characters or stacks two ideas"
+        },
+        {
+          "id": "S-01-A4",
+          "check": "Payoff closes cleanly",
+          "failWhen": "the final hold exceeds 42 frames or ends mid-motion"
+        }
+      ],
+      "numericBudgets": [
+        {
+          "key": "hookSeconds",
+          "value": 3,
+          "unit": "seconds",
+          "description": "Maximum time to land the concrete hook."
+        },
+        {
+          "key": "hookFrames",
+          "value": 90,
+          "unit": "frames@30fps",
+          "description": "Frame equivalent of the three-second hook."
+        },
+        {
+          "key": "maxHeadlineCjkChars",
+          "value": 22,
+          "unit": "characters",
+          "description": "Hard cap for a single CJK headline thesis."
+        },
+        {
+          "key": "thesesPerShot",
+          "value": 1,
+          "unit": "thesis",
+          "description": "Exactly one argument per shot."
+        },
+        {
+          "key": "endHoldMaxFrames",
+          "value": 42,
+          "unit": "frames@30fps",
+          "description": "Maximum final static hold."
+        }
+      ]
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/director-skills/skill.S-01-director-storyboard",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master director-skill specification S-01 (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Plan a film's shot spine: land a three-second hook, alternate shot scale and give every shot one thesis before authoring.",
+      "domains": [
+        "storyboard",
+        "narrative",
+        "planning",
+        "directing"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        30,
+        1800
+      ],
+      "capacity": {
+        "textSlots": 0,
+        "maxHeadlineChars": 22,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "balanced",
+      "negativeUseCases": [
+        "single-shot motion asset authoring",
+        "rendering or encoding a finished film",
+        "caption timing edits"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "skillCode": "S-01",
+      "stage": "storyboard",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975",
+      "pureData": true
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

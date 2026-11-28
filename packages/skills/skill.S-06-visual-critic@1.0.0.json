@@ -1,0 +1,194 @@
+{
+  "pin": {
+    "id": "skill.S-06-visual-critic",
+    "version": "1.0.0",
+    "digest": "sha256:6e429351715c9c733be088774efe5acdad15ae5f71de3c4136b260bd5fea7f9a"
+  },
+  "kind": "skill",
+  "title": "Visual Critic",
+  "description": "Review a contact sheet against a fixed checklist and remediate only the failing shots with targeted update_shot calls.",
+  "tags": [
+    "skill",
+    "director-skill",
+    "S-06",
+    "critic"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/director-skills/skill.S-06-visual-critic",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master director-skill specification S-06 (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "core-director-skills"
+  },
+  "slots": [],
+  "selectionMeta": {
+    "intentSummary": "Audit a film's contact sheet against a fixed checklist and repair only failing shots with targeted, evidence-backed patches.",
+    "domains": [
+      "review",
+      "quality",
+      "critique",
+      "remediation"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      30,
+      1800
+    ],
+    "capacity": {
+      "textSlots": 0,
+      "acceptsMediaSlot": true
+    },
+    "tempo": "measured",
+    "negativeUseCases": [
+      "authoring new shots",
+      "approving a film from one poster frame",
+      "full re-authoring for a single defect"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "skill",
+    "requires": {
+      "adapterId": "core-director-skills"
+    },
+    "dependencies": [],
+    "parameters": [],
+    "content": {
+      "kind": "skill",
+      "skillCode": "S-06",
+      "stage": "critic",
+      "version": "1.0.0",
+      "title": "Visual Critic",
+      "summary": "Review a contact sheet against a fixed checklist and remediate only the failing shots with targeted update_shot calls.",
+      "rules": [
+        {
+          "id": "S-06-R1",
+          "rule": "Review a contact sheet of at least four key frames before approving any film.",
+          "rationale": "A poster-frame glance cannot catch continuity or legibility defects."
+        },
+        {
+          "id": "S-06-R2",
+          "rule": "Run the fixed checklist: non-empty frame 0, visible proof, readable headline, coherent palette, honest motion, safe captions.",
+          "rationale": "The same checklist every review keeps findings comparable."
+        },
+        {
+          "id": "S-06-R3",
+          "rule": "Remediate with targeted `update_shot` patches, never a full re-authoring for one defect.",
+          "rationale": "Bounded repair preserves what already works."
+        },
+        {
+          "id": "S-06-R4",
+          "rule": "Attach frame/timecode evidence to every finding and re-render only the affected shots.",
+          "rationale": "Evidence makes the repair reviewable and the cost bounded."
+        }
+      ],
+      "antiSlopChecks": [
+        {
+          "id": "S-06-A1",
+          "check": "Contact sheet exists",
+          "failWhen": "a film is approved without a contact-sheet review"
+        },
+        {
+          "id": "S-06-A2",
+          "check": "Findings are specific",
+          "failWhen": "a finding says only \"looks bad\" with no evidence ref or timecode"
+        },
+        {
+          "id": "S-06-A3",
+          "check": "Repair is bounded",
+          "failWhen": "one defect triggers a full re-authoring of every shot"
+        },
+        {
+          "id": "S-06-A4",
+          "check": "Unmeasured checks are not passes",
+          "failWhen": "a check with no producer measurement is reported as passing"
+        }
+      ],
+      "numericBudgets": [
+        {
+          "key": "contactSheetMinFrames",
+          "value": 4,
+          "unit": "frames",
+          "description": "Minimum key frames in a review contact sheet."
+        },
+        {
+          "key": "evidenceRefsPerFinding",
+          "value": 1,
+          "unit": "ref",
+          "description": "At least one evidence reference per finding."
+        },
+        {
+          "key": "maxRemediationShotsPerFinding",
+          "value": 1,
+          "unit": "shot",
+          "description": "One targeted shot patch per finding."
+        }
+      ]
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/director-skills/skill.S-06-visual-critic",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master director-skill specification S-06 (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Audit a film's contact sheet against a fixed checklist and repair only failing shots with targeted, evidence-backed patches.",
+      "domains": [
+        "review",
+        "quality",
+        "critique",
+        "remediation"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        30,
+        1800
+      ],
+      "capacity": {
+        "textSlots": 0,
+        "acceptsMediaSlot": true
+      },
+      "tempo": "measured",
+      "negativeUseCases": [
+        "authoring new shots",
+        "approving a film from one poster frame",
+        "full re-authoring for a single defect"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "skillCode": "S-06",
+      "stage": "critic",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975",
+      "pureData": true
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

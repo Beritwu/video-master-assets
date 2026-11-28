@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "scripts/ingest-v2-pipeline.mjs",
+  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "totalCount": 15,
+  "categories": {
+    "styles": 6,
+    "environments": 3,
+    "skills": 6
+  },
+  "items": [
+    {
+      "pin": {
+        "id": "art-deco.emerald-metropolis",
+        "version": "1.0.0",
+        "digest": "sha256:b22f977bf5f7df7e2af3831513f2c59b8e74efa7ec0574adc03634ddea3d7d29"
+      },
+      "id": "art-deco.emerald-metropolis",
+      "version": "1.0.0",
+      "digest": "sha256:b22f977bf5f7df7e2af3831513f2c59b8e74efa7ec0574adc03634ddea3d7d29",
+      "kind": "style-pack",
+      "category": "styles",
+      "title": "Emerald Metropolis (vcg.art.art-deco)",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          48,
+          240
+        ],
+        "tempo": "balanced"
+      },
+      "path": "packages/styles/art-deco.emerald-metropolis@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "art-deco.gatsby-gold",
+        "version": "1.0.0",
+        "digest": "sha256:1ba37047533e97c8dfbb208190d3ec3406249ecec1b68b12d8fd990fb280ab10"
+      },
+      "id": "art-deco.gatsby-gold",
+      "version": "1.0.0",
+      "digest": "sha256:1ba37047533e97c8dfbb208190d3ec3406249ecec1b68b12d8fd990fb280ab10",
+      "kind": "style-pack",
+      "category": "styles",
+      "title": "Gatsby Gold (vcg.art.art-deco)",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          48,
+          240
+        ],
+        "tempo": "balanced"
+      },
+      "path": "packages/styles/art-deco.gatsby-gold@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "blender.frosted-glass-showcase",
+        "version": "1.0.0",
+        "digest": "sha256:6c53d6adf2eafc00f14d336d97e103b7ae840f9c3f3d730d7a5a33f035f571e2"
+      },
+      "id": "blender.frosted-glass-showcase",
+      "version": "1.0.0",
+      "digest": "sha256:6c53d6adf2eafc00f14d336d97e103b7ae840f9c3f3d730d7a5a33f035f571e2",
+      "kind": "environment",
+      "category": "environments",
+      "title": "Frosted Glass Showcase",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          48,
+          240
+        ],
+        "tempo": "balanced"
+      },
+      "path": "packages/environments/blender.frosted-glass-showcase@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "blender.obsidian-metal-data-stage",
+        "version": "1.0.0",
+        "digest": "sha256:23027e8bec0f1efd4a0bd74d5d8a567baab249d9b7a285a01cb0fcb95e653d13"
+      },
+      "id": "blender.obsidian-metal-data-stage",
+      "version": "1.0.0",
+      "digest": "sha256:23027e8bec0f1efd4a0bd74d5d8a567baab249d9b7a285a01cb0fcb95e653d13",
+      "kind": "environment",
+      "category": "environments",
+      "title": "Obsidian Metal Data Stage",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          60,
+          300
+        ],
+        "tempo": "measured"
+      },
+      "path": "packages/environments/blender.obsidian-metal-data-stage@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "blender.storybook-miniature-diorama",
+        "version": "1.0.0",
+        "digest": "sha256:e3f65a3f5718f785f28f066d0768924507c311a75d0b140f88f54762d567791d"
+      },
+      "id": "blender.storybook-miniature-diorama",
+      "version": "1.0.0",
+      "digest": "sha256:e3f65a3f5718f785f28f066d0768924507c311a75d0b140f88f54762d567791d",
+      "kind": "environment",
+      "category": "environments",
+      "title": "Storybook Miniature Diorama",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          36,
+          180
+        ],
+        "tempo": "snappy"
+      },
+      "path": "packages/environments/blender.storybook-miniature-diorama@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "cel-anime.cyber-sunset",
+        "version": "1.0.0",
+        "digest": "sha256:a56c5d5363a1ff87710558d3c564ffcec18ef5c835a465d449bfec9715735440"
+      },
+      "id": "cel-anime.cyber-sunset",
+      "version": "1.0.0",
+      "digest": "sha256:a56c5d5363a1ff87710558d3c564ffcec18ef5c835a465d449bfec9715735440",
+      "kind": "style-pack",
+      "category": "styles",
+      "title": "Cyber Sunset (vcg.art.cel-anime)",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          36,
+          180
+        ],
+        "tempo": "snappy"
+      },
+      "path": "packages/styles/cel-anime.cyber-sunset@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "cel-anime.mecha-dawn",
+        "version": "1.0.0",
+        "digest": "sha256:4315bed7ed3f5ecf790d1180426cbe2406e25fa3ab1c5cfec13e9ed22d44584a"
+      },
+      "id": "cel-anime.mecha-dawn",
+      "version": "1.0.0",
+      "digest": "sha256:4315bed7ed3f5ecf790d1180426cbe2406e25fa3ab1c5cfec13e9ed22d44584a",
+      "kind": "style-pack",
+      "category": "styles",
+      "title": "Mecha Dawn (vcg.art.cel-anime)",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          48,
+          240
+        ],
+        "tempo": "balanced"
+      },
+      "path": "packages/styles/cel-anime.mecha-dawn@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "skill.S-01-director-storyboard",
+        "version": "1.0.0",
+        "digest": "sha256:af6a921718b059d402cbdde1b002dcd8d558a76073b8bed4565cfd569145864f"
+      },
+      "id": "skill.S-01-director-storyboard",
+      "version": "1.0.0",
+      "digest": "sha256:af6a921718b059d402cbdde1b002dcd8d558a76073b8bed4565cfd569145864f",
+      "kind": "skill",
+      "category": "skills",
+      "title": "Director Storyboard",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          30,
+          1800
+        ],
+        "tempo": "balanced"
+      },
+      "path": "packages/skills/skill.S-01-director-storyboard@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "skill.S-02-style-and-asset-router",
+        "version": "1.0.0",
+        "digest": "sha256:63cd516289531c6e095ae4123b59b22f72424e7dddbf33595602344d904a001d"
+      },
+      "id": "skill.S-02-style-and-asset-router",
+      "version": "1.0.0",
+      "digest": "sha256:63cd516289531c6e095ae4123b59b22f72424e7dddbf33595602344d904a001d",
+      "kind": "skill",
+      "category": "skills",
+      "title": "Style and Asset Router",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          30,
+          1800
+        ],
+        "tempo": "measured"
+      },
+      "path": "packages/skills/skill.S-02-style-and-asset-router@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "skill.S-03-motion-choreography",
+        "version": "1.0.0",
+        "digest": "sha256:ab1daeeeea3af2ec323efe851f6a915d0f9fab91421ead554746e69a7097a621"
+      },
+      "id": "skill.S-03-motion-choreography",
+      "version": "1.0.0",
+      "digest": "sha256:ab1daeeeea3af2ec323efe851f6a915d0f9fab91421ead554746e69a7097a621",
+      "kind": "skill",
+      "category": "skills",
+      "title": "Motion Choreography",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          12,
+          240
+        ],
+        "tempo": "snappy"
+      },
+      "path": "packages/skills/skill.S-03-motion-choreography@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "skill.S-04-cinematic-ui-dp",
+        "version": "1.0.0",
+        "digest": "sha256:069e4ee3329664f1a94e1775cf4761d7fcf6819ab4bc7b93a7b3143e848a4972"
+      },
+      "id": "skill.S-04-cinematic-ui-dp",
+      "version": "1.0.0",
+      "digest": "sha256:069e4ee3329664f1a94e1775cf4761d7fcf6819ab4bc7b93a7b3143e848a4972",
+      "kind": "skill",
+      "category": "skills",
+      "title": "Cinematic UI Director of Photography",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          24,
+          300
+        ],
+        "tempo": "balanced"
+      },
+      "path": "packages/skills/skill.S-04-cinematic-ui-dp@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "skill.S-05-voice-and-rhythm",
+        "version": "1.0.0",
+        "digest": "sha256:42f07217f76ac6717c1b71879f866239e34f78769e7f75436892c114c6d06c85"
+      },
+      "id": "skill.S-05-voice-and-rhythm",
+      "version": "1.0.0",
+      "digest": "sha256:42f07217f76ac6717c1b71879f866239e34f78769e7f75436892c114c6d06c85",
+      "kind": "skill",
+      "category": "skills",
+      "title": "Voice and Rhythm",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          30,
+          1800
+        ],
+        "tempo": "measured"
+      },
+      "path": "packages/skills/skill.S-05-voice-and-rhythm@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "skill.S-06-visual-critic",
+        "version": "1.0.0",
+        "digest": "sha256:6e429351715c9c733be088774efe5acdad15ae5f71de3c4136b260bd5fea7f9a"
+      },
+      "id": "skill.S-06-visual-critic",
+      "version": "1.0.0",
+      "digest": "sha256:6e429351715c9c733be088774efe5acdad15ae5f71de3c4136b260bd5fea7f9a",
+      "kind": "skill",
+      "category": "skills",
+      "title": "Visual Critic",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          30,
+          1800
+        ],
+        "tempo": "measured"
+      },
+      "path": "packages/skills/skill.S-06-visual-critic@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "ukiyo-e.autumn-fuji",
+        "version": "1.0.0",
+        "digest": "sha256:ff9953f60e6e444fec58a93495d22304d7ec943217450d439c372a53e8322f4b"
+      },
+      "id": "ukiyo-e.autumn-fuji",
+      "version": "1.0.0",
+      "digest": "sha256:ff9953f60e6e444fec58a93495d22304d7ec943217450d439c372a53e8322f4b",
+      "kind": "style-pack",
+      "category": "styles",
+      "title": "Autumn Fuji (vcg.art.ukiyo-e)",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          60,
+          300
+        ],
+        "tempo": "measured"
+      },
+      "path": "packages/styles/ukiyo-e.autumn-fuji@1.0.0.json"
+    },
+    {
+      "pin": {
+        "id": "ukiyo-e.great-wave",
+        "version": "1.0.0",
+        "digest": "sha256:ce99efad836f69bc4fa240d945e970ad9bb233de087fb01573002e3b4874750f"
+      },
+      "id": "ukiyo-e.great-wave",
+      "version": "1.0.0",
+      "digest": "sha256:ce99efad836f69bc4fa240d945e970ad9bb233de087fb01573002e3b4874750f",
+      "kind": "style-pack",
+      "category": "styles",
+      "title": "Great Wave (vcg.art.ukiyo-e)",
+      "license": "Apache-2.0",
+      "originTier": "frontier-distilled",
+      "lifecycleStage": "compiled",
+      "verificationStatus": "unverified",
+      "selectionMeta": {
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": [
+          48,
+          240
+        ],
+        "tempo": "balanced"
+      },
+      "path": "packages/styles/ukiyo-e.great-wave@1.0.0.json"
+    }
+  ]
+}

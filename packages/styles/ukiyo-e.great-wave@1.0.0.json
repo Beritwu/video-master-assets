@@ -1,0 +1,262 @@
+{
+  "pin": {
+    "id": "ukiyo-e.great-wave",
+    "version": "1.0.0",
+    "digest": "sha256:ce99efad836f69bc4fa240d945e970ad9bb233de087fb01573002e3b4874750f"
+  },
+  "kind": "style-pack",
+  "title": "Great Wave (vcg.art.ukiyo-e)",
+  "description": "Ukiyo-e Great Wave title card with indigo layered seas, vermilion accents and woodblock paper grain.",
+  "tags": [
+    "style-pack",
+    "native-art",
+    "ukiyo-e",
+    "great wave"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/style-algorithms/ukiyo-e.great-wave",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master native art style variant ukiyo-e.great-wave (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-native",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "THE GREAT WAVE",
+      "description": "Display title."
+    },
+    {
+      "name": "subtitle",
+      "type": "string",
+      "required": false,
+      "defaultValue": "OFF KANAGAWA",
+      "description": "Secondary line."
+    },
+    {
+      "name": "hankoText",
+      "type": "string",
+      "required": false,
+      "defaultValue": "波",
+      "description": "Hanko seal glyph."
+    },
+    {
+      "name": "waveLayers",
+      "type": "number",
+      "required": false,
+      "defaultValue": 5,
+      "description": "Layered wave count."
+    },
+    {
+      "name": "sunElevation",
+      "type": "number",
+      "required": false,
+      "defaultValue": 22,
+      "description": "Sun elevation in degrees."
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "required": false,
+      "defaultValue": 1,
+      "description": "Motion tempo multiplier."
+    },
+    {
+      "name": "paperGrain",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.5,
+      "description": "Paper grain strength."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "Ukiyo-e Great Wave title card with indigo layered seas, vermilion accents and woodblock paper grain.",
+    "domains": [
+      "ukiyo-e",
+      "traditional",
+      "title-card",
+      "documentary"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      48,
+      240
+    ],
+    "capacity": {
+      "textSlots": 2,
+      "maxHeadlineChars": 24,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "balanced",
+    "negativeUseCases": [
+      "neon cyberpunk montage",
+      "corporate SaaS dashboard",
+      "photoreal product shot"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "style-pack",
+    "requires": {
+      "adapterId": "renderer-native",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "THE GREAT WAVE",
+        "description": "Display title."
+      },
+      {
+        "name": "subtitle",
+        "type": "string",
+        "required": false,
+        "defaultValue": "OFF KANAGAWA",
+        "description": "Secondary line."
+      },
+      {
+        "name": "hankoText",
+        "type": "string",
+        "required": false,
+        "defaultValue": "波",
+        "description": "Hanko seal glyph."
+      },
+      {
+        "name": "waveLayers",
+        "type": "number",
+        "required": false,
+        "defaultValue": 5,
+        "description": "Layered wave count."
+      },
+      {
+        "name": "sunElevation",
+        "type": "number",
+        "required": false,
+        "defaultValue": 22,
+        "description": "Sun elevation in degrees."
+      },
+      {
+        "name": "tempo",
+        "type": "number",
+        "required": false,
+        "defaultValue": 1,
+        "description": "Motion tempo multiplier."
+      },
+      {
+        "name": "paperGrain",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.5,
+        "description": "Paper grain strength."
+      }
+    ],
+    "content": {
+      "kind": "style-pack",
+      "packId": "ukiyo-e.great-wave",
+      "algorithmId": "vcg.art.ukiyo-e",
+      "variantId": "ukiyo-e.great-wave",
+      "label": "Great Wave",
+      "palette": {
+        "paper": "#f4e4c1",
+        "indigo": "#1b3a5c",
+        "prussian": "#0f2a44",
+        "foam": "#f8f4e6",
+        "sun": "#e8c07d",
+        "vermilion": "#c1352a",
+        "ink": "#14212e"
+      },
+      "data": {
+        "title": "THE GREAT WAVE",
+        "subtitle": "OFF KANAGAWA",
+        "hankoText": "波",
+        "palette": {
+          "paper": "#f4e4c1",
+          "indigo": "#1b3a5c",
+          "prussian": "#0f2a44",
+          "foam": "#f8f4e6",
+          "sun": "#e8c07d",
+          "vermilion": "#c1352a",
+          "ink": "#14212e"
+        },
+        "waveLayers": 5,
+        "sunElevation": 22,
+        "tempo": 1,
+        "paperGrain": 0.5
+      },
+      "starterInstances": []
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/style-algorithms/ukiyo-e.great-wave",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master native art style variant ukiyo-e.great-wave (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Ukiyo-e Great Wave title card with indigo layered seas, vermilion accents and woodblock paper grain.",
+      "domains": [
+        "ukiyo-e",
+        "traditional",
+        "title-card",
+        "documentary"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        48,
+        240
+      ],
+      "capacity": {
+        "textSlots": 2,
+        "maxHeadlineChars": 24,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "balanced",
+      "negativeUseCases": [
+        "neon cyberpunk montage",
+        "corporate SaaS dashboard",
+        "photoreal product shot"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "algorithmId": "vcg.art.ukiyo-e",
+      "variantId": "ukiyo-e.great-wave",
+      "pureData": true,
+      "templateInstances": "none — pure-data native art variant",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

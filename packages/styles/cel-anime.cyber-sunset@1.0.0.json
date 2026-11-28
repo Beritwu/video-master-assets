@@ -1,0 +1,231 @@
+{
+  "pin": {
+    "id": "cel-anime.cyber-sunset",
+    "version": "1.0.0",
+    "digest": "sha256:a56c5d5363a1ff87710558d3c564ffcec18ef5c835a465d449bfec9715735440"
+  },
+  "kind": "style-pack",
+  "title": "Cyber Sunset (vcg.art.cel-anime)",
+  "description": "Retro-futurist cel-anime title card with a violet-to-pink sunset, speed lines and neon halation.",
+  "tags": [
+    "style-pack",
+    "native-art",
+    "cel-anime",
+    "cyber sunset"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/style-algorithms/cel-anime.cyber-sunset",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master native art style variant cel-anime.cyber-sunset (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-native",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "NEON VELOCITY",
+      "description": "Display title."
+    },
+    {
+      "name": "subtitle",
+      "type": "string",
+      "required": false,
+      "defaultValue": "CYBER SUNSET // 1986",
+      "description": "Secondary line."
+    },
+    {
+      "name": "tempo",
+      "type": "number",
+      "required": false,
+      "defaultValue": 1.2,
+      "description": "Motion tempo multiplier."
+    },
+    {
+      "name": "particleCount",
+      "type": "number",
+      "required": false,
+      "defaultValue": 48,
+      "description": "Speed-line particle count."
+    },
+    {
+      "name": "halationIntensity",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.55,
+      "description": "Neon halation strength."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "Retro-futurist cel-anime title card with a violet-to-pink sunset, speed lines and neon halation.",
+    "domains": [
+      "anime",
+      "title-card",
+      "retro-futurism",
+      "music-video"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      36,
+      180
+    ],
+    "capacity": {
+      "textSlots": 2,
+      "maxHeadlineChars": 28,
+      "acceptsMediaSlot": false
+    },
+    "tempo": "snappy",
+    "negativeUseCases": [
+      "corporate data dashboard",
+      "photoreal product shot",
+      "minimal white editorial"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "style-pack",
+    "requires": {
+      "adapterId": "renderer-native",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "NEON VELOCITY",
+        "description": "Display title."
+      },
+      {
+        "name": "subtitle",
+        "type": "string",
+        "required": false,
+        "defaultValue": "CYBER SUNSET // 1986",
+        "description": "Secondary line."
+      },
+      {
+        "name": "tempo",
+        "type": "number",
+        "required": false,
+        "defaultValue": 1.2,
+        "description": "Motion tempo multiplier."
+      },
+      {
+        "name": "particleCount",
+        "type": "number",
+        "required": false,
+        "defaultValue": 48,
+        "description": "Speed-line particle count."
+      },
+      {
+        "name": "halationIntensity",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.55,
+        "description": "Neon halation strength."
+      }
+    ],
+    "content": {
+      "kind": "style-pack",
+      "packId": "cel-anime.cyber-sunset",
+      "algorithmId": "vcg.art.cel-anime",
+      "variantId": "cel-anime.cyber-sunset",
+      "label": "Cyber Sunset",
+      "palette": {
+        "skyTop": "#2b1055",
+        "skyBottom": "#ff6b9d",
+        "ink": "#12041f",
+        "accent": "#ff2e88",
+        "highlight": "#ffe66d",
+        "shadow": "#4a044e"
+      },
+      "data": {
+        "title": "NEON VELOCITY",
+        "subtitle": "CYBER SUNSET // 1986",
+        "palette": {
+          "skyTop": "#2b1055",
+          "skyBottom": "#ff6b9d",
+          "ink": "#12041f",
+          "accent": "#ff2e88",
+          "highlight": "#ffe66d",
+          "shadow": "#4a044e"
+        },
+        "motif": "speedlines",
+        "particleCount": 48,
+        "tempo": 1.2,
+        "halationIntensity": 0.55
+      },
+      "starterInstances": []
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/style-algorithms/cel-anime.cyber-sunset",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/style-algorithms/variants.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master native art style variant cel-anime.cyber-sunset (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Retro-futurist cel-anime title card with a violet-to-pink sunset, speed lines and neon halation.",
+      "domains": [
+        "anime",
+        "title-card",
+        "retro-futurism",
+        "music-video"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        36,
+        180
+      ],
+      "capacity": {
+        "textSlots": 2,
+        "maxHeadlineChars": 28,
+        "acceptsMediaSlot": false
+      },
+      "tempo": "snappy",
+      "negativeUseCases": [
+        "corporate data dashboard",
+        "photoreal product shot",
+        "minimal white editorial"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "algorithmId": "vcg.art.cel-anime",
+      "variantId": "cel-anime.cyber-sunset",
+      "pureData": true,
+      "templateInstances": "none — pure-data native art variant",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

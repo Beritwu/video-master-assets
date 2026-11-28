@@ -1,0 +1,339 @@
+{
+  "pin": {
+    "id": "blender.storybook-miniature-diorama",
+    "version": "1.0.0",
+    "digest": "sha256:e3f65a3f5718f785f28f066d0768924507c311a75d0b140f88f54762d567791d"
+  },
+  "kind": "environment",
+  "title": "Storybook Miniature Diorama",
+  "description": "A warm tilt-shift miniature diorama for education, onboarding and narrative explainers.",
+  "tags": [
+    "environment",
+    "blender",
+    "pbr",
+    "stage-pack",
+    "storybook-miniature-diorama"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/renderer-blender/v2-stage-packs#blender.storybook-miniature-diorama",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/renderer-blender/src/v2-stage-packs.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master Blender V2 stage pack blender.storybook-miniature-diorama (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-blender",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "Storybook Miniature Diorama",
+      "description": "Hero title in the diorama scene."
+    },
+    {
+      "name": "accentColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#fb7185",
+      "description": "Accent prop colour."
+    },
+    {
+      "name": "primaryColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#fbbf24",
+      "description": "Warm key-light colour."
+    },
+    {
+      "name": "secondaryColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#34d399",
+      "description": "Foliage and secondary prop colour."
+    },
+    {
+      "name": "values",
+      "type": "string",
+      "required": false,
+      "defaultValue": "0.3,0.55,0.7,0.45",
+      "description": "Comma-separated number list (numberList in the Blender descriptor)."
+    },
+    {
+      "name": "lightIntensity",
+      "type": "number",
+      "required": false,
+      "defaultValue": 5,
+      "description": "Studio light intensity."
+    },
+    {
+      "name": "roughness",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.55,
+      "description": "Material roughness."
+    },
+    {
+      "name": "metallic",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.05,
+      "description": "Metallic weight."
+    },
+    {
+      "name": "cameraPreset",
+      "type": "enum",
+      "required": false,
+      "defaultValue": "static-hero",
+      "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
+    },
+    {
+      "name": "focalLengthMm",
+      "type": "number",
+      "required": false,
+      "defaultValue": 85,
+      "description": "Focal length in millimetres."
+    },
+    {
+      "name": "fStop",
+      "type": "number",
+      "required": false,
+      "defaultValue": 5.6,
+      "description": "Aperture f-stop."
+    },
+    {
+      "name": "transparentBackground",
+      "type": "boolean",
+      "required": false,
+      "defaultValue": false,
+      "description": "Render with an alpha background."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "Charming tilt-shift miniature diorama with warm storybook lighting for narrative explainers.",
+    "domains": [
+      "education",
+      "storytelling",
+      "kids",
+      "onboarding"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      36,
+      180
+    ],
+    "capacity": {
+      "textSlots": 3,
+      "maxHeadlineChars": 52,
+      "acceptsMediaSlot": true
+    },
+    "tempo": "snappy",
+    "negativeUseCases": [
+      "enterprise data dashboards",
+      "photoreal product photography",
+      "dark cinematic thriller"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "environment",
+    "requires": {
+      "adapterId": "renderer-blender",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "Storybook Miniature Diorama",
+        "description": "Hero title in the diorama scene."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#fb7185",
+        "description": "Accent prop colour."
+      },
+      {
+        "name": "primaryColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#fbbf24",
+        "description": "Warm key-light colour."
+      },
+      {
+        "name": "secondaryColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#34d399",
+        "description": "Foliage and secondary prop colour."
+      },
+      {
+        "name": "values",
+        "type": "string",
+        "required": false,
+        "defaultValue": "0.3,0.55,0.7,0.45",
+        "description": "Comma-separated number list (numberList in the Blender descriptor)."
+      },
+      {
+        "name": "lightIntensity",
+        "type": "number",
+        "required": false,
+        "defaultValue": 5,
+        "description": "Studio light intensity."
+      },
+      {
+        "name": "roughness",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.55,
+        "description": "Material roughness."
+      },
+      {
+        "name": "metallic",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.05,
+        "description": "Metallic weight."
+      },
+      {
+        "name": "cameraPreset",
+        "type": "enum",
+        "required": false,
+        "defaultValue": "static-hero",
+        "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
+      },
+      {
+        "name": "focalLengthMm",
+        "type": "number",
+        "required": false,
+        "defaultValue": 85,
+        "description": "Focal length in millimetres."
+      },
+      {
+        "name": "fStop",
+        "type": "number",
+        "required": false,
+        "defaultValue": 5.6,
+        "description": "Aperture f-stop."
+      },
+      {
+        "name": "transparentBackground",
+        "type": "boolean",
+        "required": false,
+        "defaultValue": false,
+        "description": "Render with an alpha background."
+      }
+    ],
+    "content": {
+      "kind": "environment",
+      "engine": "blender",
+      "stagePackId": "blender.storybook-miniature-diorama",
+      "stage": "storybook-miniature-diorama",
+      "descriptorVersion": "2.0.0",
+      "defaultSamples": 32,
+      "pbr": {
+        "roughness": 0.55,
+        "metallic": 0.05,
+        "transmission": 0
+      },
+      "cameraPresets": [
+        "hero-dolly-in",
+        "orbit-reveal",
+        "static-hero"
+      ],
+      "blenderSelectionMeta": {
+        "intentSummary": "Charming tilt-shift miniature diorama with warm storybook lighting for narrative explainers.",
+        "domains": [
+          "education",
+          "storytelling",
+          "kids",
+          "onboarding"
+        ],
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": {
+          "min": 36,
+          "max": 180
+        },
+        "tempo": "energetic",
+        "negativeUseCases": [
+          "enterprise data dashboards",
+          "photoreal product photography",
+          "dark cinematic thriller"
+        ]
+      }
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/renderer-blender/v2-stage-packs#blender.storybook-miniature-diorama",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/renderer-blender/src/v2-stage-packs.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master Blender V2 stage pack blender.storybook-miniature-diorama (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Charming tilt-shift miniature diorama with warm storybook lighting for narrative explainers.",
+      "domains": [
+        "education",
+        "storytelling",
+        "kids",
+        "onboarding"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        36,
+        180
+      ],
+      "capacity": {
+        "textSlots": 3,
+        "maxHeadlineChars": 52,
+        "acceptsMediaSlot": true
+      },
+      "tempo": "snappy",
+      "negativeUseCases": [
+        "enterprise data dashboards",
+        "photoreal product photography",
+        "dark cinematic thriller"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "engine": "blender",
+      "stage": "storybook-miniature-diorama",
+      "blenderTempo": "energetic",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

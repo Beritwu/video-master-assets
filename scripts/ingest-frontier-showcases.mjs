@@ -1,5 +1,18 @@
 #!/usr/bin/env node
 /**
+ * @deprecated LOSSY V1 INGESTER — do not use for new assets.
+ *
+ * This script injected synthesized per-node `sin` waves into every scene and
+ * recorded a bare `passed: true` proof without real frame hashes, so the 130
+ * legacy packages cannot be represented as verified (see
+ * `catalog/INVENTORY-130.md`).
+ *
+ * Superseded by the 5-step lossless pipeline:
+ *   node scripts/ingest-v2-pipeline.mjs --help
+ *
+ * Retained only to reproduce the frozen 130-package `2c3da8d` baseline.
+ */
+/**
  * Frontier-Model SVG Showcase Harvester
  *
  * Extracts *real* multi-layer SVG scenes — standalone `.svg` files or inline

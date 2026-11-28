@@ -1,0 +1,215 @@
+{
+  "pin": {
+    "id": "skill.S-04-cinematic-ui-dp",
+    "version": "1.0.0",
+    "digest": "sha256:069e4ee3329664f1a94e1775cf4761d7fcf6819ab4bc7b93a7b3143e848a4972"
+  },
+  "kind": "skill",
+  "title": "Cinematic UI Director of Photography",
+  "description": "Give the proof zone most of the frame, keep type legible and stage hover/click response into a cut on action.",
+  "tags": [
+    "skill",
+    "director-skill",
+    "S-04",
+    "ui-dp"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/director-skills/skill.S-04-cinematic-ui-dp",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master director-skill specification S-04 (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "core-director-skills"
+  },
+  "slots": [],
+  "selectionMeta": {
+    "intentSummary": "Compose UI proof shots with a dominant proof zone, legible type and a staged hover→click→response cut on action.",
+    "domains": [
+      "ui",
+      "product",
+      "cinematography",
+      "layout"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      24,
+      300
+    ],
+    "capacity": {
+      "textSlots": 4,
+      "maxHeadlineChars": 60,
+      "maxDataItems": 8,
+      "acceptsMediaSlot": true
+    },
+    "tempo": "balanced",
+    "negativeUseCases": [
+      "abstract art title cards",
+      "voice-over script trimming",
+      "ornamental HUD clutter"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "skill",
+    "requires": {
+      "adapterId": "core-director-skills"
+    },
+    "dependencies": [],
+    "parameters": [],
+    "content": {
+      "kind": "skill",
+      "skillCode": "S-04",
+      "stage": "ui-dp",
+      "version": "1.0.0",
+      "title": "Cinematic UI Director of Photography",
+      "summary": "Give the proof zone most of the frame, keep type legible and stage hover/click response into a cut on action.",
+      "rules": [
+        {
+          "id": "S-04-R1",
+          "rule": "Allocate at least 55% of frame width to the proof zone (real UI, code, chart or terminal).",
+          "rationale": "Proof is the product; chrome is support."
+        },
+        {
+          "id": "S-04-R2",
+          "rule": "Keep body text at or above 4% of frame height and preserve safe margins.",
+          "rationale": "Unreadable text is a failed shot regardless of motion quality."
+        },
+        {
+          "id": "S-04-R3",
+          "rule": "Stage interaction as 6-frame hover → 3-frame click → visible response → cut on action.",
+          "rationale": "A response the viewer sees makes the action believable."
+        },
+        {
+          "id": "S-04-R4",
+          "rule": "Motivate camera moves with subject or proof focus; never drift without a target.",
+          "rationale": "Unmotivated camera motion reads as stock filler."
+        },
+        {
+          "id": "S-04-R5",
+          "rule": "Cut on action, not after the action has visibly finished.",
+          "rationale": "Cutting before the settle keeps energy across the seam."
+        }
+      ],
+      "antiSlopChecks": [
+        {
+          "id": "S-04-A1",
+          "check": "Proof zone dominates",
+          "failWhen": "the proof zone is narrower than 55% of frame width"
+        },
+        {
+          "id": "S-04-A2",
+          "check": "Text is legible",
+          "failWhen": "body text is below 4% of frame height"
+        },
+        {
+          "id": "S-04-A3",
+          "check": "Interaction has a visible response",
+          "failWhen": "the click fires but no response is shown before the cut"
+        },
+        {
+          "id": "S-04-A4",
+          "check": "No fake HUD clutter",
+          "failWhen": "decorative REC dots, timestamps or page counters appear"
+        }
+      ],
+      "numericBudgets": [
+        {
+          "key": "proofZoneMinWidthRatio",
+          "value": 0.55,
+          "unit": "ratio",
+          "description": "Minimum proof-zone width share."
+        },
+        {
+          "key": "minTextHeightRatio",
+          "value": 0.04,
+          "unit": "ratio",
+          "description": "Minimum body-text height share."
+        },
+        {
+          "key": "hoverFrames",
+          "value": 6,
+          "unit": "frames",
+          "description": "Hover dwell before click."
+        },
+        {
+          "key": "clickFrames",
+          "value": 3,
+          "unit": "frames",
+          "description": "Click-to-response window."
+        },
+        {
+          "key": "safeMarginRatio",
+          "value": 0.05,
+          "unit": "ratio",
+          "description": "Minimum inset from every frame edge."
+        }
+      ]
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/director-skills/skill.S-04-cinematic-ui-dp",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/core/src/director-skills/catalog.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master director-skill specification S-04 (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Compose UI proof shots with a dominant proof zone, legible type and a staged hover→click→response cut on action.",
+      "domains": [
+        "ui",
+        "product",
+        "cinematography",
+        "layout"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        24,
+        300
+      ],
+      "capacity": {
+        "textSlots": 4,
+        "maxHeadlineChars": 60,
+        "maxDataItems": 8,
+        "acceptsMediaSlot": true
+      },
+      "tempo": "balanced",
+      "negativeUseCases": [
+        "abstract art title cards",
+        "voice-over script trimming",
+        "ornamental HUD clutter"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "skillCode": "S-04",
+      "stage": "ui-dp",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975",
+      "pureData": true
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "pin": {
+    "id": "blender.obsidian-metal-data-stage",
+    "version": "1.0.0",
+    "digest": "sha256:23027e8bec0f1efd4a0bd74d5d8a567baab249d9b7a285a01cb0fcb95e653d13"
+  },
+  "kind": "environment",
+  "title": "Obsidian Metal Data Stage",
+  "description": "Polished obsidian and brushed-metal data plinths for enterprise dashboards and financial storytelling.",
+  "tags": [
+    "environment",
+    "blender",
+    "pbr",
+    "stage-pack",
+    "obsidian-metal-data-stage"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/renderer-blender/v2-stage-packs#blender.obsidian-metal-data-stage",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/renderer-blender/src/v2-stage-packs.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master Blender V2 stage pack blender.obsidian-metal-data-stage (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-blender",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "Obsidian Metal Data Stage",
+      "description": "Hero title on the data plinth."
+    },
+    {
+      "name": "accentColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#f59e0b",
+      "description": "Accent light and chart highlight."
+    },
+    {
+      "name": "primaryColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#0b0f19",
+      "description": "Obsidian base colour."
+    },
+    {
+      "name": "secondaryColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#1f2937",
+      "description": "Metal plinth colour."
+    },
+    {
+      "name": "values",
+      "type": "string",
+      "required": false,
+      "defaultValue": "0.9,0.65,0.4,0.8,0.25",
+      "description": "Comma-separated number list (numberList in the Blender descriptor)."
+    },
+    {
+      "name": "lightIntensity",
+      "type": "number",
+      "required": false,
+      "defaultValue": 3,
+      "description": "Studio light intensity."
+    },
+    {
+      "name": "roughness",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.22,
+      "description": "Brushed-metal roughness."
+    },
+    {
+      "name": "metallic",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.95,
+      "description": "Metallic weight."
+    },
+    {
+      "name": "cameraPreset",
+      "type": "enum",
+      "required": false,
+      "defaultValue": "orbit-reveal",
+      "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
+    },
+    {
+      "name": "focalLengthMm",
+      "type": "number",
+      "required": false,
+      "defaultValue": 35,
+      "description": "Focal length in millimetres."
+    },
+    {
+      "name": "fStop",
+      "type": "number",
+      "required": false,
+      "defaultValue": 4,
+      "description": "Aperture f-stop."
+    },
+    {
+      "name": "transparentBackground",
+      "type": "boolean",
+      "required": false,
+      "defaultValue": false,
+      "description": "Render with an alpha background."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "High-contrast obsidian/metal data stage with an orbiting hero camera for analytics and finance narratives.",
+    "domains": [
+      "data",
+      "finance",
+      "enterprise",
+      "dashboard"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      60,
+      300
+    ],
+    "capacity": {
+      "textSlots": 4,
+      "maxHeadlineChars": 48,
+      "maxDataItems": 6,
+      "acceptsMediaSlot": true
+    },
+    "tempo": "measured",
+    "negativeUseCases": [
+      "playful kids content",
+      "warm lifestyle b-roll",
+      "hand-drawn illustration"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "environment",
+    "requires": {
+      "adapterId": "renderer-blender",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "Obsidian Metal Data Stage",
+        "description": "Hero title on the data plinth."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#f59e0b",
+        "description": "Accent light and chart highlight."
+      },
+      {
+        "name": "primaryColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#0b0f19",
+        "description": "Obsidian base colour."
+      },
+      {
+        "name": "secondaryColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#1f2937",
+        "description": "Metal plinth colour."
+      },
+      {
+        "name": "values",
+        "type": "string",
+        "required": false,
+        "defaultValue": "0.9,0.65,0.4,0.8,0.25",
+        "description": "Comma-separated number list (numberList in the Blender descriptor)."
+      },
+      {
+        "name": "lightIntensity",
+        "type": "number",
+        "required": false,
+        "defaultValue": 3,
+        "description": "Studio light intensity."
+      },
+      {
+        "name": "roughness",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.22,
+        "description": "Brushed-metal roughness."
+      },
+      {
+        "name": "metallic",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.95,
+        "description": "Metallic weight."
+      },
+      {
+        "name": "cameraPreset",
+        "type": "enum",
+        "required": false,
+        "defaultValue": "orbit-reveal",
+        "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
+      },
+      {
+        "name": "focalLengthMm",
+        "type": "number",
+        "required": false,
+        "defaultValue": 35,
+        "description": "Focal length in millimetres."
+      },
+      {
+        "name": "fStop",
+        "type": "number",
+        "required": false,
+        "defaultValue": 4,
+        "description": "Aperture f-stop."
+      },
+      {
+        "name": "transparentBackground",
+        "type": "boolean",
+        "required": false,
+        "defaultValue": false,
+        "description": "Render with an alpha background."
+      }
+    ],
+    "content": {
+      "kind": "environment",
+      "engine": "blender",
+      "stagePackId": "blender.obsidian-metal-data-stage",
+      "stage": "obsidian-metal-data-stage",
+      "descriptorVersion": "2.0.0",
+      "defaultSamples": 48,
+      "pbr": {
+        "roughness": 0.22,
+        "metallic": 0.95,
+        "transmission": 0
+      },
+      "cameraPresets": [
+        "hero-dolly-in",
+        "orbit-reveal",
+        "static-hero"
+      ],
+      "blenderSelectionMeta": {
+        "intentSummary": "High-contrast obsidian/metal data stage with an orbiting hero camera for analytics and finance narratives.",
+        "domains": [
+          "data",
+          "finance",
+          "enterprise",
+          "dashboard"
+        ],
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": {
+          "min": 60,
+          "max": 300
+        },
+        "tempo": "calm",
+        "negativeUseCases": [
+          "playful kids content",
+          "warm lifestyle b-roll",
+          "hand-drawn illustration"
+        ]
+      }
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/renderer-blender/v2-stage-packs#blender.obsidian-metal-data-stage",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/renderer-blender/src/v2-stage-packs.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master Blender V2 stage pack blender.obsidian-metal-data-stage (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "High-contrast obsidian/metal data stage with an orbiting hero camera for analytics and finance narratives.",
+      "domains": [
+        "data",
+        "finance",
+        "enterprise",
+        "dashboard"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        60,
+        300
+      ],
+      "capacity": {
+        "textSlots": 4,
+        "maxHeadlineChars": 48,
+        "maxDataItems": 6,
+        "acceptsMediaSlot": true
+      },
+      "tempo": "measured",
+      "negativeUseCases": [
+        "playful kids content",
+        "warm lifestyle b-roll",
+        "hand-drawn illustration"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "engine": "blender",
+      "stage": "obsidian-metal-data-stage",
+      "blenderTempo": "calm",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}

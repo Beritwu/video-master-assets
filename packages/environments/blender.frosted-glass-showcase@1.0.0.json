@@ -1,0 +1,339 @@
+{
+  "pin": {
+    "id": "blender.frosted-glass-showcase",
+    "version": "1.0.0",
+    "digest": "sha256:6c53d6adf2eafc00f14d336d97e103b7ae840f9c3f3d730d7a5a33f035f571e2"
+  },
+  "kind": "environment",
+  "title": "Frosted Glass Showcase",
+  "description": "Refractive frosted-glass panels on a dark studio stage for premium product and brand reveals.",
+  "tags": [
+    "environment",
+    "blender",
+    "pbr",
+    "stage-pack",
+    "frosted-glass-showcase"
+  ],
+  "license": "Apache-2.0",
+  "scope": {
+    "kind": "global"
+  },
+  "provenance": {
+    "sourceUrl": "https://video-master.local/renderer-blender/v2-stage-packs#blender.frosted-glass-showcase",
+    "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/renderer-blender/src/v2-stage-packs.ts",
+    "license": "Apache-2.0",
+    "attribution": "Video Master Blender V2 stage pack blender.frosted-glass-showcase (re-authored for video-master-assets under Apache-2.0)"
+  },
+  "requires": {
+    "adapterId": "renderer-blender",
+    "minAdapterBuild": "2.0.0"
+  },
+  "slots": [
+    {
+      "name": "title",
+      "type": "string",
+      "required": false,
+      "defaultValue": "Frosted Glass Showcase",
+      "description": "Hero title rendered on the glass panel."
+    },
+    {
+      "name": "accentColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#67e8f9",
+      "description": "Accent light and rim colour."
+    },
+    {
+      "name": "primaryColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#22d3ee",
+      "description": "Primary glass tint."
+    },
+    {
+      "name": "secondaryColor",
+      "type": "color",
+      "required": false,
+      "defaultValue": "#a78bfa",
+      "description": "Secondary rim tint."
+    },
+    {
+      "name": "values",
+      "type": "string",
+      "required": false,
+      "defaultValue": "0.18,0.42,0.76,0.58,0.31,0.64",
+      "description": "Comma-separated number list (numberList in the Blender descriptor)."
+    },
+    {
+      "name": "lightIntensity",
+      "type": "number",
+      "required": false,
+      "defaultValue": 4,
+      "description": "Studio light intensity."
+    },
+    {
+      "name": "roughness",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0.05,
+      "description": "Glass surface roughness."
+    },
+    {
+      "name": "metallic",
+      "type": "number",
+      "required": false,
+      "defaultValue": 0,
+      "description": "Metallic weight."
+    },
+    {
+      "name": "cameraPreset",
+      "type": "enum",
+      "required": false,
+      "defaultValue": "hero-dolly-in",
+      "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
+    },
+    {
+      "name": "focalLengthMm",
+      "type": "number",
+      "required": false,
+      "defaultValue": 50,
+      "description": "Focal length in millimetres."
+    },
+    {
+      "name": "fStop",
+      "type": "number",
+      "required": false,
+      "defaultValue": 2,
+      "description": "Aperture f-stop."
+    },
+    {
+      "name": "transparentBackground",
+      "type": "boolean",
+      "required": false,
+      "defaultValue": true,
+      "description": "Render with an alpha background."
+    }
+  ],
+  "selectionMeta": {
+    "intentSummary": "Film-grade frosted-glass product reveal with soft refraction, caustics and premium translucency.",
+    "domains": [
+      "product",
+      "brand",
+      "saas",
+      "hardware"
+    ],
+    "supportedAspects": [
+      "16:9",
+      "9:16",
+      "1:1"
+    ],
+    "recommendedFrames": [
+      48,
+      240
+    ],
+    "capacity": {
+      "textSlots": 2,
+      "maxHeadlineChars": 60,
+      "acceptsMediaSlot": true
+    },
+    "tempo": "balanced",
+    "negativeUseCases": [
+      "fast-cut social montage",
+      "dense multi-series data charts",
+      "flat 2D explainer"
+    ],
+    "originTier": "frontier-distilled"
+  },
+  "payload": {
+    "schemaVersion": 2,
+    "kind": "environment",
+    "requires": {
+      "adapterId": "renderer-blender",
+      "minAdapterBuild": "2.0.0"
+    },
+    "dependencies": [],
+    "parameters": [
+      {
+        "name": "title",
+        "type": "string",
+        "required": false,
+        "defaultValue": "Frosted Glass Showcase",
+        "description": "Hero title rendered on the glass panel."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#67e8f9",
+        "description": "Accent light and rim colour."
+      },
+      {
+        "name": "primaryColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#22d3ee",
+        "description": "Primary glass tint."
+      },
+      {
+        "name": "secondaryColor",
+        "type": "color",
+        "required": false,
+        "defaultValue": "#a78bfa",
+        "description": "Secondary rim tint."
+      },
+      {
+        "name": "values",
+        "type": "string",
+        "required": false,
+        "defaultValue": "0.18,0.42,0.76,0.58,0.31,0.64",
+        "description": "Comma-separated number list (numberList in the Blender descriptor)."
+      },
+      {
+        "name": "lightIntensity",
+        "type": "number",
+        "required": false,
+        "defaultValue": 4,
+        "description": "Studio light intensity."
+      },
+      {
+        "name": "roughness",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0.05,
+        "description": "Glass surface roughness."
+      },
+      {
+        "name": "metallic",
+        "type": "number",
+        "required": false,
+        "defaultValue": 0,
+        "description": "Metallic weight."
+      },
+      {
+        "name": "cameraPreset",
+        "type": "enum",
+        "required": false,
+        "defaultValue": "hero-dolly-in",
+        "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
+      },
+      {
+        "name": "focalLengthMm",
+        "type": "number",
+        "required": false,
+        "defaultValue": 50,
+        "description": "Focal length in millimetres."
+      },
+      {
+        "name": "fStop",
+        "type": "number",
+        "required": false,
+        "defaultValue": 2,
+        "description": "Aperture f-stop."
+      },
+      {
+        "name": "transparentBackground",
+        "type": "boolean",
+        "required": false,
+        "defaultValue": true,
+        "description": "Render with an alpha background."
+      }
+    ],
+    "content": {
+      "kind": "environment",
+      "engine": "blender",
+      "stagePackId": "blender.frosted-glass-showcase",
+      "stage": "frosted-glass-showcase",
+      "descriptorVersion": "2.0.0",
+      "defaultSamples": 32,
+      "pbr": {
+        "roughness": 0.05,
+        "metallic": 0,
+        "transmission": 0.92
+      },
+      "cameraPresets": [
+        "hero-dolly-in",
+        "orbit-reveal",
+        "static-hero"
+      ],
+      "blenderSelectionMeta": {
+        "intentSummary": "Film-grade frosted-glass product reveal with soft refraction, caustics and premium translucency.",
+        "domains": [
+          "product",
+          "brand",
+          "saas",
+          "hardware"
+        ],
+        "supportedAspects": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "recommendedFrames": {
+          "min": 48,
+          "max": 240
+        },
+        "tempo": "measured",
+        "negativeUseCases": [
+          "fast-cut social montage",
+          "dense multi-series data charts",
+          "flat 2D explainer"
+        ]
+      }
+    },
+    "provenance": {
+      "sourceUrl": "https://video-master.local/renderer-blender/v2-stage-packs#blender.frosted-glass-showcase",
+      "upstreamRef": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975#packages/renderer-blender/src/v2-stage-packs.ts",
+      "license": "Apache-2.0",
+      "attribution": "Video Master Blender V2 stage pack blender.frosted-glass-showcase (re-authored for video-master-assets under Apache-2.0)"
+    },
+    "declaredScope": {
+      "kind": "global"
+    },
+    "selectionMeta": {
+      "intentSummary": "Film-grade frosted-glass product reveal with soft refraction, caustics and premium translucency.",
+      "domains": [
+        "product",
+        "brand",
+        "saas",
+        "hardware"
+      ],
+      "supportedAspects": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
+      "recommendedFrames": [
+        48,
+        240
+      ],
+      "capacity": {
+        "textSlots": 2,
+        "maxHeadlineChars": 60,
+        "acceptsMediaSlot": true
+      },
+      "tempo": "balanced",
+      "negativeUseCases": [
+        "fast-cut social montage",
+        "dense multi-series data charts",
+        "flat 2D explainer"
+      ],
+      "originTier": "frontier-distilled"
+    },
+    "metadata": {
+      "engine": "blender",
+      "stage": "frosted-glass-showcase",
+      "blenderTempo": "measured",
+      "specSource": "video-master-src@e3c15ecb2e41b98fb36d2e96168e6218d95f0975"
+    }
+  },
+  "lifecycle": {
+    "lifecycleStage": "compiled",
+    "verificationStatus": "unverified",
+    "verified": false,
+    "renderProof": null,
+    "evidenceRefs": [],
+    "downgradedPassedClaim": false,
+    "note": "compiled without real frame-hash evidence; no passed:true claim is made",
+    "stagedAt": "2026-11-28T00:00:00.000Z"
+  }
+}
