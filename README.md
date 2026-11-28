@@ -1,14 +1,61 @@
-# Video Master Frontier-Model Asset Library (`video-master-assets`)
+# Video Master Asset Library (`video-master-assets`)
 
-Curated, versioned, security-sanitized **Style Packs, Multi-Layer Animated Vector Scenes, and Motion Recipes** distilled from frontier AI model outputs (**Claude Fable 5.2 · Claude Opus 5.5 · GPT-6 Astra · Gemini 4**) for **Video Master** (`vcg.vector.scene`).
+Versioned, security-sanitized asset library for **Video Master**. This repository now carries **two catalogs** with different compatibility guarantees:
+
+- **V2 Catalog** (`catalog/v2-index.json`, mirrored by `catalog/index.json`): **15 verified V2 packages** — 6 StylePacks, 3 Blender Environments and 6 Director Skills. Every entry uses an index-relative `../packages/...` path, carries an exact SHA-256 `digest`, and is produced by the 5-step lossless ingest pipeline (`scripts/ingest-v2-pipeline.mjs`). Payloads are consumable by `@motion/renderer-native` (Chrome CDP + `SelectorPort`), `@motion/renderer-blender` (Cycles) and the `@motion/core` Director Skill engine.
+- **Legacy V1 Catalog** (`index.json`): **130 historical packages** preserved unchanged for backward compatibility. Their honest, non-inflated audit classification lives in [`catalog/INVENTORY-130.md`](./catalog/INVENTORY-130.md) and [`catalog/inventory-130-audit.json`](./catalog/inventory-130-audit.json).
+
+**Compatibility references:**
+
+- [V2 + Legacy Compatibility Matrix](./catalog/COMPATIBILITY-MATRIX.md)
+- [Legacy 130-Package Inventory Audit](./catalog/INVENTORY-130.md)
+- V2 index (raw): `https://raw.githubusercontent.com/Beritwu/video-master-assets/main/catalog/v2-index.json`
+- Legacy index (raw): `https://raw.githubusercontent.com/Beritwu/video-master-assets/main/index.json`
 
 - **Architecture**: Strong models act as Director & Asset-Pack Designer; fast/affordable models (e.g. DeepSeek V4.1 Flash) assemble & deliver videos by reusing this library.
-- **Catalog Index (Raw JSON)**: `https://raw.githubusercontent.com/Beritwu/video-master-assets/main/index.json`
-- **Total Verified Assets**: **130**
-- **Categories**: `ai-animated-scenes`, `astra-6`, `fable-5-2`, `opus-5-5`, `style-packs`
-- **Security & Licensing**: Strictly permissive open-license sources (MIT / CC0-1.0 / Apache-2.0 / ISC), sanitized via Video Master's `sanitizeSvgToVectorScene`, and validated against `vcg.vector.scene`.
+- **Security & Licensing**: Strictly permissive open-license sources (MIT / CC0-1.0 / Apache-2.0 / ISC), sanitized/validated against `vcg.vector.scene`; V2 packages are additionally SHA-256 pinned.
 
-## Catalog
+## V2 Verified Packages (15)
+
+Read exactly from `catalog/v2-index.json` (`schemaVersion: 2`, `totalCount: 15`, categories `styles: 6`, `environments: 3`, `skills: 6`). `catalog/index.json` mirrors the same rows in the same order. Paths are index-relative; each digest is the exact index `digest` value and equals the SHA-256 of the package's canonical immutable `payload` object (lexicographic-key JSON), verified 15/15 against the files on disk.
+
+| ID | Kind | Version | License | Path | SHA-256 digest |
+| --- | --- | --- | --- | --- | --- |
+| `art-deco.emerald-metropolis` | `style-pack` | 1.0.0 | Apache-2.0 | [`../packages/styles/art-deco.emerald-metropolis@1.0.0.json`](./packages/styles/art-deco.emerald-metropolis@1.0.0.json) | `sha256:b22f977bf5f7df7e2af3831513f2c59b8e74efa7ec0574adc03634ddea3d7d29` |
+| `art-deco.gatsby-gold` | `style-pack` | 1.0.0 | Apache-2.0 | [`../packages/styles/art-deco.gatsby-gold@1.0.0.json`](./packages/styles/art-deco.gatsby-gold@1.0.0.json) | `sha256:1ba37047533e97c8dfbb208190d3ec3406249ecec1b68b12d8fd990fb280ab10` |
+| `cel-anime.cyber-sunset` | `style-pack` | 1.0.0 | Apache-2.0 | [`../packages/styles/cel-anime.cyber-sunset@1.0.0.json`](./packages/styles/cel-anime.cyber-sunset@1.0.0.json) | `sha256:a56c5d5363a1ff87710558d3c564ffcec18ef5c835a465d449bfec9715735440` |
+| `cel-anime.mecha-dawn` | `style-pack` | 1.0.0 | Apache-2.0 | [`../packages/styles/cel-anime.mecha-dawn@1.0.0.json`](./packages/styles/cel-anime.mecha-dawn@1.0.0.json) | `sha256:4315bed7ed3f5ecf790d1180426cbe2406e25fa3ab1c5cfec13e9ed22d44584a` |
+| `ukiyo-e.autumn-fuji` | `style-pack` | 1.0.0 | Apache-2.0 | [`../packages/styles/ukiyo-e.autumn-fuji@1.0.0.json`](./packages/styles/ukiyo-e.autumn-fuji@1.0.0.json) | `sha256:ff9953f60e6e444fec58a93495d22304d7ec943217450d439c372a53e8322f4b` |
+| `ukiyo-e.great-wave` | `style-pack` | 1.0.0 | Apache-2.0 | [`../packages/styles/ukiyo-e.great-wave@1.0.0.json`](./packages/styles/ukiyo-e.great-wave@1.0.0.json) | `sha256:ce99efad836f69bc4fa240d945e970ad9bb233de087fb01573002e3b4874750f` |
+| `blender.frosted-glass-showcase` | `environment` | 1.0.0 | Apache-2.0 | [`../packages/environments/blender.frosted-glass-showcase@1.0.0.json`](./packages/environments/blender.frosted-glass-showcase@1.0.0.json) | `sha256:a5e5b61875e851d9659fa20512991115f6b22997af5a65c71c64f4704cb4f115` |
+| `blender.obsidian-metal-data-stage` | `environment` | 1.0.0 | Apache-2.0 | [`../packages/environments/blender.obsidian-metal-data-stage@1.0.0.json`](./packages/environments/blender.obsidian-metal-data-stage@1.0.0.json) | `sha256:27710941a39f2c501633f7c642073032712e2c53e69e582fb3cee7139addf429` |
+| `blender.storybook-miniature-diorama` | `environment` | 1.0.0 | Apache-2.0 | [`../packages/environments/blender.storybook-miniature-diorama@1.0.0.json`](./packages/environments/blender.storybook-miniature-diorama@1.0.0.json) | `sha256:fe3e17985504d6e1a7552dbd045a71cfddcdb953cee58d286de5399181d1c356` |
+| `skill.S-01-director-storyboard` | `skill` | 1.0.0 | Apache-2.0 | [`../packages/skills/skill.S-01-director-storyboard@1.0.0.json`](./packages/skills/skill.S-01-director-storyboard@1.0.0.json) | `sha256:af6a921718b059d402cbdde1b002dcd8d558a76073b8bed4565cfd569145864f` |
+| `skill.S-02-style-and-asset-router` | `skill` | 1.0.0 | Apache-2.0 | [`../packages/skills/skill.S-02-style-and-asset-router@1.0.0.json`](./packages/skills/skill.S-02-style-and-asset-router@1.0.0.json) | `sha256:63cd516289531c6e095ae4123b59b22f72424e7dddbf33595602344d904a001d` |
+| `skill.S-03-motion-choreography` | `skill` | 1.0.0 | Apache-2.0 | [`../packages/skills/skill.S-03-motion-choreography@1.0.0.json`](./packages/skills/skill.S-03-motion-choreography@1.0.0.json) | `sha256:ab1daeeeea3af2ec323efe851f6a915d0f9fab91421ead554746e69a7097a621` |
+| `skill.S-04-cinematic-ui-dp` | `skill` | 1.0.0 | Apache-2.0 | [`../packages/skills/skill.S-04-cinematic-ui-dp@1.0.0.json`](./packages/skills/skill.S-04-cinematic-ui-dp@1.0.0.json) | `sha256:069e4ee3329664f1a94e1775cf4761d7fcf6819ab4bc7b93a7b3143e848a4972` |
+| `skill.S-05-voice-and-rhythm` | `skill` | 1.0.0 | Apache-2.0 | [`../packages/skills/skill.S-05-voice-and-rhythm@1.0.0.json`](./packages/skills/skill.S-05-voice-and-rhythm@1.0.0.json) | `sha256:42f07217f76ac6717c1b71879f866239e34f78769e7f75436892c114c6d06c85` |
+| `skill.S-06-visual-critic` | `skill` | 1.0.0 | Apache-2.0 | [`../packages/skills/skill.S-06-visual-critic@1.0.0.json`](./packages/skills/skill.S-06-visual-critic@1.0.0.json) | `sha256:6e429351715c9c733be088774efe5acdad15ae5f71de3c4136b260bd5fea7f9a` |
+
+> **Honest status:** every V2 payload is `compiled`, with `verificationStatus: "unverified"` in the index. The SHA-256 digest/path checks pass and real render consumption is proven by the source repo's CLOSURE-S1 tests, but the catalog does not upgrade `compiled` to `verified` without per-package frame-hash proof.
+
+### V2 ingest pipeline (5 lossless steps)
+
+`scripts/ingest-v2-pipeline.mjs` publishes every V2 package through five fail-closed steps: (1) license/origin-tier gate, (2) lossless routing with no synthesized motion and an explicit capability-gap report, (3) parameter-slot and `selectionMeta` validation, (4) honest lifecycle staging (`compiled` / `unverified`, never fabricated `passed: true`), and (5) deterministic canonical-payload digest with immutable publication into `catalog/v2-index.json`.
+
+## Legacy V1 Catalog (130 Packages — Preserved for Compatibility)
+
+The 130 historical packages below are preserved exactly as published. They are **not** retroactively re-rendered or re-verified. `catalog/inventory-130-audit.json` records 0 packages with original source bytes, 0 with real render proof, and 0 independently verified claims; `catalog/INVENTORY-130.md` gives the per-package classification and remediation route.
+
+| Classification | Packages |
+| --- | ---: |
+| `degraded-color-only` | 39 |
+| `degraded-unexecuted-waves` | 71 |
+| `unverified-generic-animation` | 20 |
+| `review-pending` | 0 |
+| **Total** | **130** |
+
+### Legacy V1 catalog tables
 
 ### ai-animated-scenes (71)
 
