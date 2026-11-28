@@ -2,7 +2,7 @@
   "pin": {
     "id": "blender.frosted-glass-showcase",
     "version": "1.0.0",
-    "digest": "sha256:6c53d6adf2eafc00f14d336d97e103b7ae840f9c3f3d730d7a5a33f035f571e2"
+    "digest": "sha256:a5e5b61875e851d9659fa20512991115f6b22997af5a65c71c64f4704cb4f115"
   },
   "kind": "environment",
   "title": "Frosted Glass Showcase",
@@ -90,6 +90,11 @@
       "type": "enum",
       "required": false,
       "defaultValue": "hero-dolly-in",
+      "enum": [
+        "hero-dolly-in",
+        "orbit-reveal",
+        "static-hero"
+      ],
       "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
     },
     {
@@ -214,6 +219,11 @@
         "type": "enum",
         "required": false,
         "defaultValue": "hero-dolly-in",
+        "enum": [
+          "hero-dolly-in",
+          "orbit-reveal",
+          "static-hero"
+        ],
         "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
       },
       {

@@ -2,7 +2,7 @@
   "pin": {
     "id": "blender.storybook-miniature-diorama",
     "version": "1.0.0",
-    "digest": "sha256:e3f65a3f5718f785f28f066d0768924507c311a75d0b140f88f54762d567791d"
+    "digest": "sha256:fe3e17985504d6e1a7552dbd045a71cfddcdb953cee58d286de5399181d1c356"
   },
   "kind": "environment",
   "title": "Storybook Miniature Diorama",
@@ -90,6 +90,11 @@
       "type": "enum",
       "required": false,
       "defaultValue": "static-hero",
+      "enum": [
+        "hero-dolly-in",
+        "orbit-reveal",
+        "static-hero"
+      ],
       "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
     },
     {
@@ -214,6 +219,11 @@
         "type": "enum",
         "required": false,
         "defaultValue": "static-hero",
+        "enum": [
+          "hero-dolly-in",
+          "orbit-reveal",
+          "static-hero"
+        ],
         "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
       },
       {

@@ -37,7 +37,8 @@
         ],
         "tempo": "balanced"
       },
-      "path": "packages/styles/art-deco.emerald-metropolis@1.0.0.json"
+      "path": "../packages/styles/art-deco.emerald-metropolis@1.0.0.json",
+      "repoPath": "packages/styles/art-deco.emerald-metropolis@1.0.0.json"
     },
     {
       "pin": {
@@ -67,17 +68,18 @@
         ],
         "tempo": "balanced"
       },
-      "path": "packages/styles/art-deco.gatsby-gold@1.0.0.json"
+      "path": "../packages/styles/art-deco.gatsby-gold@1.0.0.json",
+      "repoPath": "packages/styles/art-deco.gatsby-gold@1.0.0.json"
     },
     {
       "pin": {
         "id": "blender.frosted-glass-showcase",
         "version": "1.0.0",
-        "digest": "sha256:6c53d6adf2eafc00f14d336d97e103b7ae840f9c3f3d730d7a5a33f035f571e2"
+        "digest": "sha256:a5e5b61875e851d9659fa20512991115f6b22997af5a65c71c64f4704cb4f115"
       },
       "id": "blender.frosted-glass-showcase",
       "version": "1.0.0",
-      "digest": "sha256:6c53d6adf2eafc00f14d336d97e103b7ae840f9c3f3d730d7a5a33f035f571e2",
+      "digest": "sha256:a5e5b61875e851d9659fa20512991115f6b22997af5a65c71c64f4704cb4f115",
       "kind": "environment",
       "category": "environments",
       "title": "Frosted Glass Showcase",
@@ -97,17 +99,18 @@
         ],
         "tempo": "balanced"
       },
-      "path": "packages/environments/blender.frosted-glass-showcase@1.0.0.json"
+      "path": "../packages/environments/blender.frosted-glass-showcase@1.0.0.json",
+      "repoPath": "packages/environments/blender.frosted-glass-showcase@1.0.0.json"
     },
     {
       "pin": {
         "id": "blender.obsidian-metal-data-stage",
         "version": "1.0.0",
-        "digest": "sha256:23027e8bec0f1efd4a0bd74d5d8a567baab249d9b7a285a01cb0fcb95e653d13"
+        "digest": "sha256:27710941a39f2c501633f7c642073032712e2c53e69e582fb3cee7139addf429"
       },
       "id": "blender.obsidian-metal-data-stage",
       "version": "1.0.0",
-      "digest": "sha256:23027e8bec0f1efd4a0bd74d5d8a567baab249d9b7a285a01cb0fcb95e653d13",
+      "digest": "sha256:27710941a39f2c501633f7c642073032712e2c53e69e582fb3cee7139addf429",
       "kind": "environment",
       "category": "environments",
       "title": "Obsidian Metal Data Stage",
@@ -127,17 +130,18 @@
         ],
         "tempo": "measured"
       },
-      "path": "packages/environments/blender.obsidian-metal-data-stage@1.0.0.json"
+      "path": "../packages/environments/blender.obsidian-metal-data-stage@1.0.0.json",
+      "repoPath": "packages/environments/blender.obsidian-metal-data-stage@1.0.0.json"
     },
     {
       "pin": {
         "id": "blender.storybook-miniature-diorama",
         "version": "1.0.0",
-        "digest": "sha256:e3f65a3f5718f785f28f066d0768924507c311a75d0b140f88f54762d567791d"
+        "digest": "sha256:fe3e17985504d6e1a7552dbd045a71cfddcdb953cee58d286de5399181d1c356"
       },
       "id": "blender.storybook-miniature-diorama",
       "version": "1.0.0",
-      "digest": "sha256:e3f65a3f5718f785f28f066d0768924507c311a75d0b140f88f54762d567791d",
+      "digest": "sha256:fe3e17985504d6e1a7552dbd045a71cfddcdb953cee58d286de5399181d1c356",
       "kind": "environment",
       "category": "environments",
       "title": "Storybook Miniature Diorama",
@@ -157,7 +161,8 @@
         ],
         "tempo": "snappy"
       },
-      "path": "packages/environments/blender.storybook-miniature-diorama@1.0.0.json"
+      "path": "../packages/environments/blender.storybook-miniature-diorama@1.0.0.json",
+      "repoPath": "packages/environments/blender.storybook-miniature-diorama@1.0.0.json"
     },
     {
       "pin": {
@@ -187,7 +192,8 @@
         ],
         "tempo": "snappy"
       },
-      "path": "packages/styles/cel-anime.cyber-sunset@1.0.0.json"
+      "path": "../packages/styles/cel-anime.cyber-sunset@1.0.0.json",
+      "repoPath": "packages/styles/cel-anime.cyber-sunset@1.0.0.json"
     },
     {
       "pin": {
@@ -217,7 +223,8 @@
         ],
         "tempo": "balanced"
       },
-      "path": "packages/styles/cel-anime.mecha-dawn@1.0.0.json"
+      "path": "../packages/styles/cel-anime.mecha-dawn@1.0.0.json",
+      "repoPath": "packages/styles/cel-anime.mecha-dawn@1.0.0.json"
     },
     {
       "pin": {
@@ -247,7 +254,8 @@
         ],
         "tempo": "balanced"
       },
-      "path": "packages/skills/skill.S-01-director-storyboard@1.0.0.json"
+      "path": "../packages/skills/skill.S-01-director-storyboard@1.0.0.json",
+      "repoPath": "packages/skills/skill.S-01-director-storyboard@1.0.0.json"
     },
     {
       "pin": {
@@ -277,7 +285,8 @@
         ],
         "tempo": "measured"
       },
-      "path": "packages/skills/skill.S-02-style-and-asset-router@1.0.0.json"
+      "path": "../packages/skills/skill.S-02-style-and-asset-router@1.0.0.json",
+      "repoPath": "packages/skills/skill.S-02-style-and-asset-router@1.0.0.json"
     },
     {
       "pin": {
@@ -307,7 +316,8 @@
         ],
         "tempo": "snappy"
       },
-      "path": "packages/skills/skill.S-03-motion-choreography@1.0.0.json"
+      "path": "../packages/skills/skill.S-03-motion-choreography@1.0.0.json",
+      "repoPath": "packages/skills/skill.S-03-motion-choreography@1.0.0.json"
     },
     {
       "pin": {
@@ -337,7 +347,8 @@
         ],
         "tempo": "balanced"
       },
-      "path": "packages/skills/skill.S-04-cinematic-ui-dp@1.0.0.json"
+      "path": "../packages/skills/skill.S-04-cinematic-ui-dp@1.0.0.json",
+      "repoPath": "packages/skills/skill.S-04-cinematic-ui-dp@1.0.0.json"
     },
     {
       "pin": {
@@ -367,7 +378,8 @@
         ],
         "tempo": "measured"
       },
-      "path": "packages/skills/skill.S-05-voice-and-rhythm@1.0.0.json"
+      "path": "../packages/skills/skill.S-05-voice-and-rhythm@1.0.0.json",
+      "repoPath": "packages/skills/skill.S-05-voice-and-rhythm@1.0.0.json"
     },
     {
       "pin": {
@@ -397,7 +409,8 @@
         ],
         "tempo": "measured"
       },
-      "path": "packages/skills/skill.S-06-visual-critic@1.0.0.json"
+      "path": "../packages/skills/skill.S-06-visual-critic@1.0.0.json",
+      "repoPath": "packages/skills/skill.S-06-visual-critic@1.0.0.json"
     },
     {
       "pin": {
@@ -427,7 +440,8 @@
         ],
         "tempo": "measured"
       },
-      "path": "packages/styles/ukiyo-e.autumn-fuji@1.0.0.json"
+      "path": "../packages/styles/ukiyo-e.autumn-fuji@1.0.0.json",
+      "repoPath": "packages/styles/ukiyo-e.autumn-fuji@1.0.0.json"
     },
     {
       "pin": {
@@ -457,7 +471,8 @@
         ],
         "tempo": "balanced"
       },
-      "path": "packages/styles/ukiyo-e.great-wave@1.0.0.json"
+      "path": "../packages/styles/ukiyo-e.great-wave@1.0.0.json",
+      "repoPath": "packages/styles/ukiyo-e.great-wave@1.0.0.json"
     }
   ]
 }

@@ -974,6 +974,7 @@ export function readV2Index(root = DEFAULT_ROOT) {
 }
 
 export function indexEntryFor(envelope) {
+  const repoPath = packageRelativePath(envelope).split("\\").join("/");
   return {
     pin: envelope.pin,
     id: envelope.pin.id,
@@ -991,7 +992,11 @@ export function indexEntryFor(envelope) {
       recommendedFrames: envelope.selectionMeta.recommendedFrames,
       tempo: envelope.selectionMeta.tempo,
     },
-    path: packageRelativePath(envelope).split("\\").join("/"),
+    // `path` resolves relative to this index file (`catalog/v2-index.json`), so
+    // `new URL(item.path, indexUrl)` lands on the real package file. `repoPath`
+    // is the same file expressed from the repository root for inspection tools.
+    path: `../${repoPath}`,
+    repoPath,
   };
 }
 
@@ -1025,9 +1030,13 @@ export function updateV2Index(root, envelopes, { now = new Date() } = {}) {
     categories,
     items: sorted,
   };
+  const text = `${JSON.stringify(next, null, 2)}\n`;
   const path = join(root, "catalog", "v2-index.json");
   mkdirSync(dirname(path), { recursive: true });
-  writeFileSync(path, `${JSON.stringify(next, null, 2)}\n`);
+  writeFileSync(path, text);
+  // `catalog/index.json` is the unified V2 catalog entrypoint. It mirrors
+  // `catalog/v2-index.json` byte-for-byte so either URL resolves identically.
+  writeFileSync(join(root, "catalog", "index.json"), text);
   return next;
 }
 

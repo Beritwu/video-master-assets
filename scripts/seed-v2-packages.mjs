@@ -484,7 +484,13 @@ function skillCandidate(skill) {
 /* -------------------------------------------------------- 3 × environments */
 
 function envSlot(name, type, defaultValue, description) {
-  return { name, type, required: false, defaultValue, description };
+  const slot = { name, type, required: false, defaultValue, description };
+  // `cameraPreset` is an enum: declare its closed value domain so the canonical
+  // Library V2 parameter validator can enforce it instead of accepting any string.
+  if (name === "cameraPreset") {
+    slot.enum = ["hero-dolly-in", "orbit-reveal", "static-hero"];
+  }
+  return slot;
 }
 
 const ENVIRONMENTS = [

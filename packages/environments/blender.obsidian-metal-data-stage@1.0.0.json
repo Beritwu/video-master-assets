@@ -2,7 +2,7 @@
   "pin": {
     "id": "blender.obsidian-metal-data-stage",
     "version": "1.0.0",
-    "digest": "sha256:23027e8bec0f1efd4a0bd74d5d8a567baab249d9b7a285a01cb0fcb95e653d13"
+    "digest": "sha256:27710941a39f2c501633f7c642073032712e2c53e69e582fb3cee7139addf429"
   },
   "kind": "environment",
   "title": "Obsidian Metal Data Stage",
@@ -90,6 +90,11 @@
       "type": "enum",
       "required": false,
       "defaultValue": "orbit-reveal",
+      "enum": [
+        "hero-dolly-in",
+        "orbit-reveal",
+        "static-hero"
+      ],
       "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
     },
     {
@@ -215,6 +220,11 @@
         "type": "enum",
         "required": false,
         "defaultValue": "orbit-reveal",
+        "enum": [
+          "hero-dolly-in",
+          "orbit-reveal",
+          "static-hero"
+        ],
         "description": "Camera rig preset: hero-dolly-in | orbit-reveal | static-hero."
       },
       {
